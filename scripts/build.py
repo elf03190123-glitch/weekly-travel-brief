@@ -61,6 +61,15 @@ def check_edition(E):
             if x.get('s') not in SLOTS: e(f"{c}: 고객사 칸은 A–E 만 가능: {x.get('s')}")
         if it.get('cl') and it.get('sec') in ('s1', 's4', 's2'):
             e(f'{c}: 공통 섹션(01–03) 기사에는 cl 을 붙이지 않는다')
+        kf = it.get('kf')
+        if kf is not None:
+            if not isinstance(kf, list) or len(kf) > 3: e(f'{c}: kf(핵심 수치)는 최대 3개 목록')
+            for f in (kf if isinstance(kf, list) else []):
+                if not isinstance(f, dict) or not f.get('k') or not f.get('v') or not f.get('ke'):
+                    e(f'{c}: kf 항목에는 k·v·ke 가 있어야 함 {f}'); continue
+                if HANGUL.search(f.get('ke', '') + f.get('ve', '') + f.get('de', '')): e(f'{c}: kf 영문(ke·ve·de)에 한글')
+                if HANGUL.search(f['v']) and not f.get('ve'): e(f"{c}: kf 값에 한글이 있으면 영문 값 ve 필요: {f['v']}")
+                if f.get('d') and not f.get('de'): e(f"{c}: kf 변화 d 에는 영문 de 필요: {f['d']}")
         for s in it.get('src', []):
             if len(s) != 4: e(f'{c}: 출처는 [매체, 날짜, URL, 제목] 4개여야 함'); continue
             out = s[0]
@@ -69,8 +78,9 @@ def check_edition(E):
                 e(f'{c}: OUTEN 에 없는 매체 "{out}" (템플릿 OUTEN 에 영문명 추가 필요)')
             if not str(s[2]).startswith('http'): e(f'{c}: 출처 URL 형식 오류')
             if not re.match(r'^\d{4}\.\d{2}\.\d{2}$', str(s[1])): e(f'{c}: 출처 날짜 형식(YYYY.MM.DD) 오류 {s[1]}')
-    for k in (E.get('clientNotes') or {}):
+    for k, v in (E.get('clientNotes') or {}).items():
         if k not in CLIENTS: e(f'clientNotes: 알 수 없는 고객사 id {k}')
+        if 'soDraft' in v and not isinstance(v['soDraft'], str): e(f'clientNotes.{k}.soDraft 는 문자열')
     if E.get('issue', {}).get('count') not in (None, len(E.get('items', []))):
         e(f"issue.count({E['issue']['count']}) ≠ 기사 수({len(E.get('items', []))})")
     return errs
@@ -84,6 +94,14 @@ for E in eds:
     for m in errs: print(lvl, m)
     if E is latest: problems = len(errs)
 print(f'판본 {len(eds)}개 검사 · 최신 {latest["key"]} 오류 {problems}건')
+# 기사 카드 품질 (오류 아님 — 보고용)
+_its = latest.get('items', [])
+def _ev(i):
+    o = {re.sub(r'\s*보도자료.*$', '', s[0]) for s in i.get('src', []) if '1차 출처' not in s[0]}
+    return 'p' if any('1차 출처' in s[0] for s in i.get('src', [])) else ('c' if len(o) >= 2 else 's')
+_c = {k: sum(1 for i in _its if _ev(i) == k) for k in 'pcs'}
+print(f"기사 카드: 핵심 수치 2개 이상 {sum(1 for i in _its if len(i.get('kf') or []) >= 2)}/{len(_its)}건 · "
+      f"근거 1차 자료 {_c['p']} · 복수 매체 {_c['c']} · 단일 매체 {_c['s']}")
 
 if problems:
     sys.exit('최신 판본 오류가 있어 빌드를 멈춥니다.')

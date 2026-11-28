@@ -11358,7 +11358,7 @@
     ],
     [
      "작성",
-     "EJ Park"
+     "AVIAREPS Korea"
     ]
    ],
    "ind": [
@@ -11378,14 +11378,14 @@
     {
      "k": "소비자심리지수 (CCSI)",
      "ken": "Consumer Sentiment Index (CCSI)",
-     "v": "103.1",
+     "v": "106.6",
      "u": "",
-     "sub": "2026년 11월 · 전월 대비 2.3p 하락, 두 달 연속 하락 (11.24 발표)",
-     "suben": "November 2026 · down 2.3 points, second straight monthly decline (released Nov 24)",
+     "sub": "2026년 9월 · 수집 기사에 신규 발표 없어 직전 값 유지",
+     "suben": "September 2026 · no new release in collected feeds, prior value retained",
      "src": [
-      "한국은행 「2026년 11월 소비자동향조사 결과」",
-      "2026.11.24",
-      "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066918&menuNo=201264"
+      "한국은행 소비자동향조사 (머니투데이 보도)",
+      "2026.09.23",
+      "https://www.mt.co.kr/economy/2026/09/23/2026092217321423880"
      ]
     }
    ],
@@ -11518,7 +11518,29 @@
        "달러 19개월만에 최고치 또 경신…환율 1,330원대 후반으로 상승"
       ]
      ],
-     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목과 open.er-api.com 값으로 작성했습니다."
+     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목과 open.er-api.com 값으로 작성했습니다.",
+     "kf": [
+      {
+       "k": "원/달러 종가 (11/20)",
+       "v": "1,336.2원",
+       "ke": "KRW/USD close (Nov 20)",
+       "ve": "KRW 1,336.2",
+       "d": "전일 대비 +6.2원",
+       "de": "+6.2 day on day"
+      },
+      {
+       "k": "시장 중간환율 (11/23)",
+       "v": "1,343.6원",
+       "ke": "Mid-market rate (Nov 23)",
+       "ve": "KRW 1,343.6"
+      },
+      {
+       "k": "달러 가치",
+       "v": "19개월 만의 최고",
+       "ke": "US dollar",
+       "ve": "19-month high"
+      }
+     ]
     },
     {
      "code": "PE-02",
@@ -11544,6 +11566,30 @@
        "https://www.newsis.com/view/NISX20261121_0003877515",
        "국제 유가 3주 연속 주간 하락세"
       ]
+     ],
+     "kf": [
+      {
+       "k": "브렌트유 (11/20)",
+       "v": "92.22달러",
+       "ke": "Brent (Nov 20)",
+       "ve": "USD 92.22",
+       "d": "주간 약 -4%",
+       "de": "approx. -4% week on week"
+      },
+      {
+       "k": "WTI 12월물 (11/20)",
+       "v": "84.09달러",
+       "ke": "WTI Dec contract (Nov 20)",
+       "ve": "USD 84.09",
+       "d": "주간 약 -5%",
+       "de": "approx. -5% week on week"
+      },
+      {
+       "k": "주간 하락",
+       "v": "3주 연속",
+       "ke": "Weekly declines",
+       "ve": "3 in a row"
+      }
      ]
     },
     {
@@ -11577,7 +11623,26 @@
        "할리우드 너머, 진짜 ‘L.A’는 동네에 있다"
       ]
      ],
-     "note": "표본 1,000명은 스카이스캐너 조사 기준입니다. 아고다 조사의 표본 수는 기사에 없습니다."
+     "note": "표본 1,000명은 스카이스캐너 조사 기준입니다. 아고다 조사의 표본 수는 기사에 없습니다.",
+     "kf": [
+      {
+       "k": "2027년 같거나 더 여행",
+       "v": "80%",
+       "ke": "Plan same or more travel in 2027",
+       "d": "한국인 1,000명 조사",
+       "de": "survey of 1,000 Koreans"
+      },
+      {
+       "k": "한정 굿즈 사러 특정 장소 방문",
+       "v": "61%",
+       "ke": "Visited a place for exclusive goods"
+      },
+      {
+       "k": "숙소 고를 때 피트니스 고려",
+       "v": "31%",
+       "ke": "Consider fitness facilities when booking"
+      }
+     ]
     },
     {
      "code": "OB-01",
@@ -11620,7 +11685,33 @@
        "내년 초 장거리 상품, 유류할증료 인하에 기대감↑"
       ]
      ],
-     "note": "샌프란시스코·스페인·하와이 구간 금액은 유류할증료 탭의 12월 대한항공 구간표 값입니다. 아시아나 12월 금액은 기사에 없습니다."
+     "note": "샌프란시스코·스페인·하와이 구간 금액은 유류할증료 탭의 12월 대한항공 구간표 값입니다. 아시아나 12월 금액은 기사에 없습니다.",
+     "kf": [
+      {
+       "k": "12월 유류할증료",
+       "v": "25단계",
+       "ke": "December fuel surcharge",
+       "ve": "Level 25",
+       "d": "11월 27단계 → -2단계",
+       "de": "down 2 from Level 27"
+      },
+      {
+       "k": "대한항공 인천–뉴욕 편도",
+       "v": "37만7,800원",
+       "ke": "Korean Air Incheon–New York one-way",
+       "ve": "KRW 377,800",
+       "d": "-3만300원",
+       "de": "-KRW 30,300"
+      },
+      {
+       "k": "대한항공 하와이 구간 편도",
+       "v": "23만1,000원",
+       "ke": "Korean Air Hawaii zone one-way",
+       "ve": "KRW 231,000",
+       "d": "-2만3,900원",
+       "de": "-KRW 23,900"
+      }
+     ]
     },
     {
      "code": "OB-02",
@@ -11656,6 +11747,32 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=259208",
        "제주항공, 1~10월 탑승객 1132만명…국적 LCC 1위"
       ]
+     ],
+     "kf": [
+      {
+       "k": "방일 한국인 1~10월",
+       "v": "929만8,400명",
+       "ke": "Korean visitors to Japan, Jan–Oct",
+       "ve": "9,298,400",
+       "d": "전년 대비 +21.4%",
+       "de": "+21.4% YoY"
+      },
+      {
+       "k": "10월 방일 한국인",
+       "v": "103만5,800명",
+       "ke": "Korean visitors to Japan, October",
+       "ve": "1,035,800",
+       "d": "+19.4% · 10월 역대 최다",
+       "de": "+19.4% YoY · October record"
+      },
+      {
+       "k": "제주항공 일본 노선 탑승객 1~10월",
+       "v": "414만2,000명",
+       "ke": "Jeju Air Japan passengers, Jan–Oct",
+       "ve": "4,142,000",
+       "d": "+28.0%",
+       "de": "+28.0% YoY"
+      }
      ]
     },
     {
@@ -11691,6 +11808,30 @@
       {
        "c": "american-airlines",
        "s": "D"
+      }
+     ],
+     "kf": [
+      {
+       "k": "뉴어크 9월 공급석",
+       "v": "3만1,645석",
+       "ke": "Newark seats, September",
+       "ve": "31,645",
+       "d": "전월 대비 +57.5%",
+       "de": "+57.5% MoM"
+      },
+      {
+       "k": "JFK 탑승률 1~9월",
+       "v": "89.7%",
+       "ke": "JFK load factor, Jan–Sep",
+       "d": "대한항공 91.0% · 아시아나 88.3%",
+       "de": "Korean Air 91.0% · Asiana 88.3%"
+      },
+      {
+       "k": "뉴어크 탑승률 1~9월",
+       "v": "77.7%",
+       "ke": "Newark load factor, Jan–Sep",
+       "d": "7~9월 83.1%",
+       "de": "83.1% in Jul–Sep"
       }
      ]
     },
@@ -11751,6 +11892,30 @@
        "c": "american-airlines",
        "s": "B"
       }
+     ],
+     "kf": [
+      {
+       "k": "결항 (11/13~16)",
+       "v": "약 2만 편",
+       "ke": "Cancellations (Nov 13–16)",
+       "ve": "approx. 20,000",
+       "d": "결항률 33% → 9%",
+       "de": "rate 33% → 9%"
+      },
+      {
+       "k": "업계 손실 추정",
+       "v": "최대 11억 달러",
+       "ke": "Estimated industry loss",
+       "ve": "up to USD 1.1 billion"
+      },
+      {
+       "k": "델타 애틀랜타 지연 (11/22)",
+       "v": "997편",
+       "ke": "Delta Atlanta delays (Nov 22)",
+       "ve": "997 flights",
+       "d": "결항 26편",
+       "de": "26 cancelled"
+      }
      ]
     },
     {
@@ -11809,6 +11974,32 @@
        "c": "american-airlines",
        "s": "D"
       }
+     ],
+     "kf": [
+      {
+       "k": "파라타항공 인천–LA",
+       "v": "매일",
+       "ke": "Parata Air Incheon–Los Angeles",
+       "ve": "Daily",
+       "d": "2027.5.1~ · A330 260석",
+       "de": "from May 1, 2027 · A330, 260 seats"
+      },
+      {
+       "k": "엘알 인천–텔아비브",
+       "v": "주 3회",
+       "ke": "El Al Incheon–Tel Aviv",
+       "ve": "3 weekly",
+       "d": "2027.3.27~",
+       "de": "from Mar 27, 2027"
+      },
+      {
+       "k": "SAS 인천–코펜하겐",
+       "v": "주 7회",
+       "ke": "SAS Incheon–Copenhagen",
+       "ve": "7 weekly",
+       "d": "2027.5.9~",
+       "de": "from May 9, 2027"
+      }
      ]
     },
     {
@@ -11862,6 +12053,32 @@
        "c": "ascott-indonesia",
        "s": "B"
       }
+     ],
+     "kf": [
+      {
+       "k": "3분기 매출",
+       "v": "5,336억원",
+       "ke": "Q3 revenue",
+       "ve": "KRW 533.6 billion",
+       "d": "+18.6%",
+       "de": "+18.6% YoY"
+      },
+      {
+       "k": "3분기 영업손실",
+       "v": "419억원",
+       "ke": "Q3 operating loss",
+       "ve": "KRW 41.9 billion",
+       "d": "546억원 축소",
+       "de": "narrowed by KRW 54.6 billion"
+      },
+      {
+       "k": "1~9월 누적 매출",
+       "v": "1조6,156억원",
+       "ke": "Jan–Sep revenue",
+       "ve": "KRW 1.6156 trillion",
+       "d": "+26.7%",
+       "de": "+26.7% YoY"
+      }
      ]
     },
     {
@@ -11914,6 +12131,32 @@
        "c": "halekulani-okinawa",
        "s": "C"
       }
+     ],
+     "kf": [
+      {
+       "k": "한국 여행사 영업 허용 지역",
+       "v": "23곳",
+       "ke": "Regions open to Korean agencies",
+       "ve": "23",
+       "d": "시범지역 11 + 자유무역시험구 12",
+       "de": "11 pilot areas + 12 free trade zones"
+      },
+      {
+       "k": "중국인 방한 1~9월",
+       "v": "547만3,078명",
+       "ke": "Chinese visitors to Korea, Jan–Sep",
+       "ve": "5,473,078",
+       "d": "+29.2%",
+       "de": "+29.2% YoY"
+      },
+      {
+       "k": "중국인 1인 지출 (2025)",
+       "v": "1,504달러",
+       "ke": "Spend per Chinese visitor (2025)",
+       "ve": "USD 1,504",
+       "d": "전체 평균보다 13% 많음",
+       "de": "13% above the overall average"
+      }
      ]
     },
     {
@@ -11960,6 +12203,20 @@
       {
        "c": "azul",
        "s": "C"
+      }
+     ],
+     "kf": [
+      {
+       "k": "토파스 사용 국내 여행사",
+       "v": "약 4,000곳",
+       "ke": "Korean agencies on Topas",
+       "ve": "approx. 4,000"
+      },
+      {
+       "k": "유출 추정 기간",
+       "v": "2023.8~2026.9",
+       "ke": "Estimated exposure period",
+       "ve": "Aug 2023–Sep 2026"
       }
      ]
     },
@@ -12014,6 +12271,32 @@
        "c": "azul",
        "s": "C"
       }
+     ],
+     "kf": [
+      {
+       "k": "상장 4사 1~9월 매출",
+       "v": "6,690억원",
+       "ke": "Four listed agencies, Jan–Sep revenue",
+       "ve": "KRW 669.0 billion",
+       "d": "-4.2%",
+       "de": "-4.2% YoY"
+      },
+      {
+       "k": "상장 4사 1~9월 영업이익",
+       "v": "348억원",
+       "ke": "Operating profit, Jan–Sep",
+       "ve": "KRW 34.8 billion",
+       "d": "-20.7%",
+       "de": "-20.7% YoY"
+      },
+      {
+       "k": "노랑풍선 1~9월 영업이익",
+       "v": "36억원",
+       "ke": "Yellow Balloon operating profit, Jan–Sep",
+       "ve": "KRW 3.6 billion",
+       "d": "흑자 전환",
+       "de": "back to profit"
+      }
      ]
     },
     {
@@ -12051,6 +12334,30 @@
       {
        "c": "ascott-indonesia",
        "s": "C"
+      }
+     ],
+     "kf": [
+      {
+       "k": "놀(NOL) 월간 활성 사용자",
+       "v": "약 560만 명",
+       "ke": "NOL monthly active users",
+       "ve": "approx. 5.6 million"
+      },
+      {
+       "k": "야놀자 3분기 통합거래액",
+       "v": "13조8천억원",
+       "ke": "Yanolja Q3 TTV",
+       "ve": "KRW 13.8 trillion",
+       "d": "+16.0%",
+       "de": "+16.0% YoY"
+      },
+      {
+       "k": "위로드 첫 판매 일정",
+       "v": "7개",
+       "ke": "WeRoad first itineraries",
+       "ve": "7",
+       "d": "12월 초",
+       "de": "early December"
       }
      ]
     },
@@ -12110,6 +12417,31 @@
        "c": "regal-hk",
        "s": "D"
       }
+     ],
+     "kf": [
+      {
+       "k": "하나LIVE 5년 누적 예약",
+       "v": "13만3,000명",
+       "ke": "HanaLIVE bookings over five years",
+       "ve": "133,000",
+       "d": "방영 1,055회",
+       "de": "1,055 broadcasts"
+      },
+      {
+       "k": "단일 방송 최고 (괌 에어텔)",
+       "v": "3,683명",
+       "ke": "Top single show (Guam air + hotel)",
+       "ve": "3,683 bookings",
+       "d": "매출 25억원",
+       "de": "KRW 2.5 billion in sales"
+      },
+      {
+       "k": "3분기 중국 기획상품 이용객",
+       "v": "+12%",
+       "ke": "Q3 China package travellers",
+       "d": "기획상품 중 중국 비중 +5%p",
+       "de": "China share of packages +5 pp"
+      }
      ]
     },
     {
@@ -12158,6 +12490,28 @@
        "c": "halekulani-okinawa",
        "s": "C"
       }
+     ],
+     "kf": [
+      {
+       "k": "공급 숙소",
+       "v": "470만 개+",
+       "ke": "Properties available",
+       "ve": "4.7 million+",
+       "d": "숙박 목록 3,300만 개+",
+       "de": "33 million+ listings"
+      },
+      {
+       "k": "공급 항공사",
+       "v": "500개+",
+       "ke": "Airlines available",
+       "ve": "500+"
+      },
+      {
+       "k": "사업부 운영 시작",
+       "v": "2027년 1월",
+       "ke": "Unit launch",
+       "ve": "January 2027"
+      }
      ]
     },
     {
@@ -12196,6 +12550,22 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=259436",
        "롯데관광개발, 코스타 크루즈 한국 독점 판매권 확보"
       ]
+     ],
+     "kf": [
+      {
+       "k": "한국 독점 총판 시작",
+       "v": "2027년",
+       "ke": "Exclusive Korea GSA from",
+       "ve": "2027"
+      },
+      {
+       "k": "롯데관광–코스타 전세선 협력",
+       "v": "17년",
+       "ke": "Lotte Tour–Costa charter partnership",
+       "ve": "17 years",
+       "d": "2010년~",
+       "de": "since 2010"
+      }
      ]
     },
     {
@@ -12266,7 +12636,17 @@
        "백두산부터 블라디보스토크까지 7일 패키지여행 등장"
       ]
      ],
-     "note": "출발일·가격은 기사에 없습니다. TTL뉴스 제목은 7일, 트래블데일리 본문은 6일로 표기해 트래블데일리 기준으로 썼습니다."
+     "note": "출발일·가격은 기사에 없습니다. TTL뉴스 제목은 7일, 트래블데일리 본문은 6일로 표기해 트래블데일리 기준으로 썼습니다.",
+     "kf": [
+      {
+       "k": "일정",
+       "v": "6일",
+       "ke": "Duration",
+       "ve": "6 days",
+       "d": "노쇼핑·노옵션",
+       "de": "no shopping, no options"
+      }
+     ]
     },
     {
      "code": "CD-01",
@@ -12302,6 +12682,30 @@
        "c": "mandarin-oriental",
        "s": "A"
       }
+     ],
+     "kf": [
+      {
+       "k": "행사 기간",
+       "v": "11/18~1/5",
+       "ke": "Festival dates",
+       "ve": "Nov 18–Jan 5"
+      },
+      {
+       "k": "한국 간편결제 혜택",
+       "v": "100종+",
+       "ke": "Offers via Korean e-wallets",
+       "ve": "100+",
+       "d": "카카오페이·네이버페이·토스페이",
+       "de": "KakaoPay, Naver Pay, Toss Pay"
+      },
+      {
+       "k": "조명 쇼 랜드마크",
+       "v": "9곳",
+       "ke": "Landmark light shows",
+       "ve": "9",
+       "d": "매일 저녁",
+       "de": "nightly"
+      }
      ]
     },
     {
@@ -12334,6 +12738,30 @@
        "http://www.ttlnews.com/news/articleView.html?idxno=3163532",
        "다시 열린 '젖과 꿀의 땅' 이스라엘, 한국인 관광객 위한 전방위 지원 발표"
       ]
+     ],
+     "kf": [
+      {
+       "k": "한국인 방문 1~10월",
+       "v": "약 6,700명",
+       "ke": "Korean visitors, Jan–Oct",
+       "ve": "approx. 6,700",
+       "d": "+42.6%",
+       "de": "+42.6% YoY"
+      },
+      {
+       "k": "2019년 한국인 방문",
+       "v": "약 6만 명",
+       "ke": "Korean visitors in 2019",
+       "ve": "approx. 60,000"
+      },
+      {
+       "k": "엘알 인천 직항",
+       "v": "주 3회",
+       "ke": "El Al Incheon nonstop",
+       "ve": "3 weekly",
+       "d": "2027.3.27~",
+       "de": "from Mar 27, 2027"
+      }
      ]
     },
     {
@@ -12376,6 +12804,20 @@
       {
        "c": "las-vegas",
        "s": "D"
+      }
+     ],
+     "kf": [
+      {
+       "k": "솔트레이크시티 공항 일일 출발",
+       "v": "320편+",
+       "ke": "Salt Lake City daily departures",
+       "ve": "320+"
+      },
+      {
+       "k": "공항 → 주요 리조트",
+       "v": "33~45분",
+       "ke": "Airport to major resorts",
+       "ve": "33–45 min"
       }
      ]
     },
@@ -12426,6 +12868,28 @@
        "c": "ascott-vietnam",
        "s": "D"
       }
+     ],
+     "kf": [
+      {
+       "k": "12월 우선 개장",
+       "v": "427실",
+       "ke": "Opening in December",
+       "ve": "427 rooms"
+      },
+      {
+       "k": "전체 객실",
+       "v": "1,490실",
+       "ke": "Total rooms",
+       "ve": "1,490",
+       "d": "스위트 321실 포함",
+       "de": "incl. 321 suites"
+      },
+      {
+       "k": "식음 시설",
+       "v": "27곳",
+       "ke": "F&B outlets",
+       "ve": "27"
+      }
      ]
     },
     {
@@ -12469,6 +12933,28 @@
       {
        "c": "new-york",
        "s": "E"
+      }
+     ],
+     "kf": [
+      {
+       "k": "캠페인 시장",
+       "v": "19개국",
+       "ke": "Campaign markets",
+       "ve": "19",
+       "d": "~2027.6",
+       "de": "through June 2027"
+      },
+      {
+       "k": "지난해 뉴욕 방문객",
+       "v": "약 6,500만 명",
+       "ke": "NYC visitors last year",
+       "ve": "approx. 65 million"
+      },
+      {
+       "k": "지난해 직접 지출",
+       "v": "556억 달러",
+       "ke": "Direct visitor spending last year",
+       "ve": "USD 55.6 billion"
       }
      ]
     },
@@ -12517,6 +13003,29 @@
       {
        "c": "american-airlines",
        "s": "A"
+      }
+     ],
+     "kf": [
+      {
+       "k": "올해 한국인 방문 전망",
+       "v": "45만2,000명",
+       "ke": "Korean visitors forecast, 2026",
+       "ve": "452,000",
+       "d": "+5%",
+       "de": "+5% YoY"
+      },
+      {
+       "k": "한국인 1인 평균 지출",
+       "v": "2,200달러",
+       "ke": "Spend per Korean visitor",
+       "ve": "USD 2,200",
+       "d": "해외 평균 1,600달러",
+       "de": "vs USD 1,600 overseas average"
+      },
+      {
+       "k": "2027 호텔 위크 할인",
+       "v": "25%",
+       "ke": "Hotel Week discount, 2027"
       }
      ]
     },
@@ -12575,6 +13084,24 @@
        "c": "las-vegas",
        "s": "D"
       }
+     ],
+     "kf": [
+      {
+       "k": "한국인 방문 1~9월",
+       "v": "20만9,144명",
+       "ke": "Korean visitors, Jan–Sep",
+       "ve": "209,144",
+       "d": "해외 송출 시장 7위",
+       "de": "7th overseas market"
+      },
+      {
+       "k": "참가 기관·업체",
+       "v": "20곳",
+       "ke": "Participating partners",
+       "ve": "20",
+       "d": "업계·미디어 약 150명 참석",
+       "de": "approx. 150 trade and media"
+      }
      ]
     },
     {
@@ -12611,6 +13138,24 @@
       {
        "c": "renaissance-honolulu",
        "s": "B"
+      }
+     ],
+     "kf": [
+      {
+       "k": "등록된 스케줄",
+       "v": "2027.2.28까지",
+       "ke": "Schedule filed",
+       "ve": "through Feb 28, 2027",
+       "d": "3월 이후 미제출",
+       "de": "nothing filed from March"
+      },
+      {
+       "k": "운항",
+       "v": "주 3~4회",
+       "ke": "Frequency",
+       "ve": "3–4 weekly",
+       "d": "B787-9",
+       "de": "B787-9"
       }
      ]
     },
@@ -12649,6 +13194,30 @@
        "c": "hawaii",
        "s": "D"
       }
+     ],
+     "kf": [
+      {
+       "k": "정전 일반 공개",
+       "v": "11월 23일",
+       "ke": "Main hall public opening",
+       "ve": "November 23",
+       "d": "30분 단위 사전 예약제",
+       "de": "timed reservations"
+      },
+      {
+       "k": "성인 입장료",
+       "v": "1,000엔",
+       "ke": "Adult admission",
+       "ve": "JPY 1,000"
+      },
+      {
+       "k": "재건",
+       "v": "7년",
+       "ke": "Rebuild",
+       "ve": "7 years",
+       "d": "2019년 10월 화재 이후",
+       "de": "after the October 2019 fire"
+      }
      ]
     },
     {
@@ -12686,6 +13255,24 @@
        "c": "airlink",
        "s": "A"
       }
+     ],
+     "kf": [
+      {
+       "k": "전세기 출발",
+       "v": "5회",
+       "ke": "Charter departures",
+       "ve": "5",
+       "d": "2027년 1월 매주 금요일",
+       "de": "Fridays in January 2027"
+      },
+      {
+       "k": "일정",
+       "v": "9일",
+       "ke": "Duration",
+       "ve": "9 days",
+       "d": "카이로–아스완 국내선 연결",
+       "de": "Cairo–Aswan domestic flight"
+      }
      ]
     },
     {
@@ -12712,6 +13299,24 @@
        "https://aviationweek.com/air-transport/airports-networks/routes-networks-latest-rolling-daily-updates-wc-nov-16-2026",
        "Routes & Networks Latest: Rolling Daily Updates (W/C Nov. 16, 2026)"
       ]
+     ],
+     "kf": [
+      {
+       "k": "이집트항공 카이로–마르세유",
+       "v": "주 5회",
+       "ke": "EgyptAir Cairo–Marseille",
+       "ve": "5 weekly",
+       "d": "2027.3.28~ · 737-8",
+       "de": "from Mar 28, 2027 · 737-8"
+      },
+      {
+       "k": "에어아라비아 이집트 카이로–알아인",
+       "v": "주 2회",
+       "ke": "Air Arabia Egypt Cairo–Al Ain",
+       "ve": "2 weekly",
+       "d": "12/2~",
+       "de": "from Dec 2"
+      }
      ]
     },
     {
@@ -12748,6 +13353,32 @@
        "c": "airlink",
        "s": "A"
       }
+     ],
+     "kf": [
+      {
+       "k": "1~9월 방문객",
+       "v": "1,570만 명",
+       "ke": "Arrivals, Jan–Sep",
+       "ve": "15.7 million",
+       "d": "+5%",
+       "de": "+5% YoY"
+      },
+      {
+       "k": "관광 수입 1~9월",
+       "v": "약 116억 달러",
+       "ke": "Tourism receipts, Jan–Sep",
+       "ve": "approx. USD 11.6 billion",
+       "d": "+12.1%",
+       "de": "+12.1% YoY"
+      },
+      {
+       "k": "진행 중 관광 프로젝트",
+       "v": "200건",
+       "ke": "Tourism projects under way",
+       "ve": "200",
+       "d": "약 35억 디르함",
+       "de": "approx. MAD 3.5 billion"
+      }
      ]
     }
    ],
@@ -12758,7 +13389,50 @@
        "AZUL",
        "아줄 브라질항공 — 3분기 실적·'절제된' 공급 운영(CAPA 11/13), 벨루오리존치–파르나이바 신규 취항(11/19), 아메리칸항공 지분 거래 후속 — 상시 모니터링 대상 · 이번 호 신규 없음"
       ]
-     ]
+     ],
+     "soDraft": "자사 신규 소식 미확보(CAPA 유료). 3분기 실적·AA 지분 거래 진행 상황 확인 필요."
+    },
+    "new-york": {
+     "soDraft": "한국인 45.2만 명(+5%)·1인 2,200달러 — 관광청이 '고부가 체류형'·5개 자치구 분산·2027 호텔 위크 25%를 밀고 있어, 뉴어크 신규 공급(2027.5)과 묶은 장기 체류 상품 공동 기획 시점(CW-02·AL-01).\n12월 유류할증료 3만 원 인하는 연초 판매 메시지로 활용 가능(OB-01). 美 항공대란·델타 장애로 연결편 리스크 안내 필요(AL-02)."
+    },
+    "san-francisco": {
+     "soDraft": "캘리포니아 관광청이 'LA 중심 → 지역 다변화'를 과제로 제시해 SF에 기회(CW-03).\n파라타항공 LA 매일 취항(2027.5)으로 서부 관문 경쟁이 커진다(AL-03)."
+    },
+    "las-vegas": {
+     "soDraft": "파라타항공 LA 매일 취항(2027.5)으로 서부 관문 경쟁 심화(AL-03).\n스키 유타가 겨울 서부 체류 상품으로 진입 — 라스베가스는 연말·동계 이벤트 중심 차별화 필요(CD-03)."
+    },
+    "hawaii": {
+     "soDraft": "에어프레미아 HNL 3월 이후 스케줄 미등록 → 2027 하계 직항 공급 공백 가능성 점검(CW-04).\n하나LIVE 최고 실적이 괌 에어텔(3,683명) — 라이브 커머스 공동 방송 검토(PL-03). 슈리성 재개장으로 오키나와 동계 홍보 강화 예상(CW-05)."
+    },
+    "renaissance-honolulu": {
+     "soDraft": "에어프레미아 HNL 3월 이후 스케줄 미등록 → 2027 하계 직항 공급 공백 가능성 점검(CW-04).\n하나LIVE 최고 실적이 괌 에어텔(3,683명) — 라이브 커머스 공동 방송 검토(PL-03)."
+    },
+    "spain": {
+     "soDraft": "직결 신규 없음. 2027 유럽 공급이 북유럽(SAS 매일)·이스라엘(엘알)로 늘어 하계 유럽 내 경쟁 심화(AL-03).\n트리니티항공 실적 개선(장거리 안정) — 바르셀로나 노선 공동 판촉 여지 확인(AL-04)."
+    },
+    "tahiti": {
+     "soDraft": "2주 연속 국적 패키지사 타히티 크루즈(한진트래블 NCL → 롯데관광 폴 고갱) — 동보항공 B2B 모객 지원(교육·팸) 제안 시점(PK-02)."
+    },
+    "regal-hk": {
+     "soDraft": "홍콩 윈터페스트 역대 최대(~1/5, 코즈웨이베이 요정 마을) — 연말 객실 패키지·간편결제 혜택 연계(CD-01).\n부킹 파트너 B2B(2027.1) 개시로 비여행 채널 요금 노출 점검(PL-04)."
+    },
+    "mandarin-oriental": {
+     "soDraft": "홍콩 윈터페스트 역대 최대(~1/5) — 연말 객실 패키지 연계(CD-01).\n부킹 파트너 B2B(2027.1) 개시로 비여행 채널 요금 노출 점검(PL-04)."
+    },
+    "ascott-vietnam": {
+     "soDraft": "릭소스 푸꾸옥 1,490실 올인클루시브가 한국 시장 직접 공략 — 장기체류·레지던스 가치로 차별화(CD-04).\n한중 FTA로 중국 내 한국 여행사가 동남아 상품 판매 가능해짐(중장기, TT-01)."
+    },
+    "ascott-indonesia": {
+     "soDraft": "한중 FTA로 중국 내 한국 여행사가 동남아 상품 판매 가능해짐(중장기, TT-01).\n놀유니버스×위로드 발리 일정 — OTA 큐레이션 채널 활용(PL-02)."
+    },
+    "halekulani-okinawa": {
+     "soDraft": "슈리성 정전 11/23 공개 — 문화 콘텐츠 결합 럭셔리 일정 제안(CW-05).\n방일 1,000만 명 돌파 임박으로 일본 내 차별화(럭셔리 리조트) 메시지 유효(OB-02)."
+    },
+    "american-airlines": {
+     "soDraft": "美 항공대란(손실 최대 11억 달러)·델타 장애 등 미국 운항 신뢰도 이슈(AL-02), 아마데우스 유출의 GDS 여파(TT-02), 패키지사 실적 둔화(PL-01)로 여행사 판매 인센티브 재검토 필요.\n뉴욕관광청이 항공사 파트너십을 찾고 있어 공동 캠페인 여지(CW-02)."
+    },
+    "airlink": {
+     "soDraft": "한진트래블 이집트 전세기 등 아프리카 고단가 상품이 이어짐 — 남부 아프리카 연계(사파리) 일정 제안 소재(AS-01).\n남부 아프리카 신규 노선 발표는 이번 주 없음(AS-02)."
     }
    },
    "gap": {
@@ -14105,7 +14779,9 @@
     "오키나와",
     "발리",
     "몰디브"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "new-york",
@@ -14134,7 +14810,9 @@
     "토론토",
     "런던",
     "파리"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "san-francisco",
@@ -14160,7 +14838,9 @@
     "시애틀",
     "밴쿠버",
     "캘리포니아"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "las-vegas",
@@ -14185,7 +14865,9 @@
     "미서부",
     "마카오",
     "두바이"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "spain",
@@ -14215,7 +14897,9 @@
     "프랑스",
     "튀르키예",
     "크로아티아"
-   ]
+   ],
+   "country": "스페인",
+   "countryEn": "Spain"
   },
   {
    "id": "tahiti",
@@ -14243,7 +14927,9 @@
     "뉴칼레도니아",
     "모리셔스",
     "발리"
-   ]
+   ],
+   "country": "프랑스령 폴리네시아",
+   "countryEn": "French Polynesia"
   },
   {
    "id": "regal-hk",
@@ -14267,7 +14953,9 @@
     "싱가포르",
     "대만",
     "홍콩 내 글로벌 체인 호텔"
-   ]
+   ],
+   "country": "홍콩",
+   "countryEn": "Hong Kong"
   },
   {
    "id": "ascott-vietnam",
@@ -14307,7 +14995,9 @@
     "빈펄",
     "메리어트",
     "아코르"
-   ]
+   ],
+   "country": "베트남",
+   "countryEn": "Vietnam"
   },
   {
    "id": "ascott-indonesia",
@@ -14343,7 +15033,9 @@
     "아코르",
     "메리어트",
     "하얏트"
-   ]
+   ],
+   "country": "인도네시아",
+   "countryEn": "Indonesia"
   },
   {
    "id": "renaissance-honolulu",
@@ -14366,7 +15058,9 @@
    ],
    "comp": [
     "와이키키·호놀룰루 내 경쟁 호텔"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "halekulani-okinawa",
@@ -14390,7 +15084,9 @@
     "하와이",
     "발리",
     "오키나와 럭셔리 리조트"
-   ]
+   ],
+   "country": "일본",
+   "countryEn": "Japan"
   },
   {
    "id": "mandarin-oriental",
@@ -14444,7 +15140,9 @@
     "유나이티드항공",
     "에어프레미아",
     "아시아나항공"
-   ]
+   ],
+   "country": "미국",
+   "countryEn": "United States"
   },
   {
    "id": "airlink",
@@ -14477,7 +15175,9 @@
     "에티오피아항공",
     "싱가포르항공",
     "캐세이퍼시픽"
-   ]
+   ],
+   "country": "남아프리카공화국",
+   "countryEn": "South Africa"
   },
   {
    "id": "azul",
@@ -14508,7 +15208,9 @@
     "델타",
     "에미레이트",
     "카타르항공"
-   ]
+   ],
+   "country": "브라질",
+   "countryEn": "Brazil"
   }
  ],
  "clientSlots": [
