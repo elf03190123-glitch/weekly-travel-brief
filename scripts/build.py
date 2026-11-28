@@ -100,8 +100,7 @@ def _ev(i):
     o = {re.sub(r'\s*보도자료.*$', '', s[0]) for s in i.get('src', []) if '1차 출처' not in s[0]}
     return 'p' if any('1차 출처' in s[0] for s in i.get('src', [])) else ('c' if len(o) >= 2 else 's')
 _c = {k: sum(1 for i in _its if _ev(i) == k) for k in 'pcs'}
-print(f"기사 카드: 핵심 수치 2개 이상 {sum(1 for i in _its if len(i.get('kf') or []) >= 2)}/{len(_its)}건 · "
-      f"근거 1차 자료 {_c['p']} · 복수 매체 {_c['c']} · 단일 매체 {_c['s']}")
+print(f"기사 카드: 근거 1차 자료 {_c['p']} · 복수 매체 {_c['c']} · 단일 매체 {_c['s']}")
 
 if problems:
     sys.exit('최신 판본 오류가 있어 빌드를 멈춥니다.')
