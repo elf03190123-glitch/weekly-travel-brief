@@ -4,7 +4,7 @@ name: weekly
 # 선택: 저장소 변수 BRIEF_MODEL (기본 claude-opus-5-5)
 on:
   schedule:
-    - cron: '0 1 * * 1'   # 01:00 UTC = 10:00 KST
+    - cron: '13 1 * * 1'  # 01:13 UTC = 10:13 KST. 정각은 GitHub 예약이 몰려 6~7시간 늦게 돌았다(11/16·11/23) — 정각을 피함 (2026-11-28)
   workflow_dispatch:
     inputs:
       end:

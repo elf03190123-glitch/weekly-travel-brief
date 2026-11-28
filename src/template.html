@@ -935,6 +935,8 @@ var OPT={acc:true,note:true,fn:false,code:false,secno:false,url:false,gen:false,
 var OPTS=[['acc','계정·시장 태그'],['note','편집 기준 안내문'],['fx','원/달러 환율'],['ccsi','소비자심리지수(CCSI)']];
 var FSEL={};
 
+// 지표 값+단위: 영문 내보내기는 ve/ue(있으면)를 쓴다 — 예: 출국자 226.8만 명 → 2.27M (2026-11-28)
+function indVal(x){var en=LANG==='en';var v=en&&x.ve?x.ve:x.v;var u=en&&x.ue!=null?x.ue:x.u;return v+(u?' '+u:'');}
 function indFiltered(E){
  if(!E.ind)return [];
  return E.ind.filter(function(x){
@@ -1157,7 +1159,7 @@ function buildDoc(E){
  var docInd=indFiltered(E);
  if(docInd.length){
   h.push('<div class="dind">'+docInd.map(function(x){
-   return '<div>'+esc(LANG==='en'?(x.ken||x.k):x.k)+'<b>'+esc(x.v)+(x.u?' '+esc(x.u):'')+'</b>'+
+   return '<div>'+esc(LANG==='en'?(x.ken||x.k):x.k)+'<b>'+esc(indVal(x))+'</b>'+
     esc(LANG==='en'?(x.suben||x.sub):x.sub)+'</div>';}).join('')+'</div>');}
  var docFuel=fuelRows(E);
  if(docFuel.length){
@@ -1265,10 +1267,10 @@ function buildMail(E){
  if(mailInd.length){
   h.push(mrow('<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse"><tr>'+
    mailInd.map(function(x,n){
-    return '<td width="50%" bgcolor="'+CBOX+'" style="padding:11px 15px;vertical-align:top;border:1px solid '+CLINE+
+    return '<td width="'+Math.floor(100/mailInd.length)+'%" bgcolor="'+CBOX+'" style="padding:11px 15px;vertical-align:top;border:1px solid '+CLINE+
      (n?';border-left:0':'')+'">'+
      msp(esc(LANG==='en'?(x.ken||x.k):x.k),'font-size:8.5pt;color:'+CMUT+';')+'<br>'+
-     msp(esc(x.v)+(x.u?' '+esc(x.u):''),'font-size:15pt;font-weight:bold;color:'+CHEAD+';')+'<br>'+
+     msp(esc(indVal(x)),'font-size:15pt;font-weight:bold;color:'+CHEAD+';')+'<br>'+
      msp(esc(LANG==='en'?(x.suben||x.sub):x.sub),'font-size:8pt;color:'+CMUT+';')+'</td>';}).join('')+
    '</tr></table>','16px 0 0 0'));}
  var mailFuel=fuelRows(E);
@@ -1401,7 +1403,7 @@ function buildDocx(E){
  if(dxInd.length){
   dxInd.forEach(function(x){
    body.push(dxP(dxRun((LANG==='en'?(x.ken||x.k):x.k)+': ',{b:1,sz:20})+
-    dxRun(x.v+(x.u?' '+x.u:'')+'  ',{b:1,sz:20})+
+    dxRun(indVal(x)+'  ',{b:1,sz:20})+
     dxRun('('+(LANG==='en'?(x.suben||x.sub):x.sub)+')',{sz:18,color:'5A6A76'}),{after:40}));});
   body.push(dxP('',{after:120}));}
  var dxFuel=fuelRows(E);

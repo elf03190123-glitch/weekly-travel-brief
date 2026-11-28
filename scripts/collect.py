@@ -10,9 +10,9 @@
 결과:
   data/inbox/items.jsonl   누적 기사(링크 기준 중복 제거)
   data/inbox/health.jsonl  실행별 소스 상태
-  runs/<label>/candidates.md / candidates.json / fx.json / ccsi.json
+  runs/<label>/candidates.md / candidates.json / fx.json / ccsi.json / outbound.json
 """
-import argparse, datetime as dt, email.utils, html, json, os, re, sys, urllib.request
+import argparse, datetime as dt, email.utils, html, json, os, re, sys, time, urllib.parse, urllib.request
 
 try:
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
@@ -45,6 +45,32 @@ SOURCES = [
     ('Hospitality Net', 'https://www.hospitalitynet.org/news/global.xml', 'rss', '글로벌 호텔 업계 · 고객사 관련만'),
     ('Skift', 'https://skift.com/feed/', 'rss', '글로벌 여행 업계 · 고객사 관련만'),
 ]
+# 고객사 브랜드 뉴스 (2026-11-28 EJ 승인): 호텔·항공 고객사 자체 소식이 업계지 RSS에 잘 안 잡혀 E칸이 비는 문제를 막는다.
+# 구글 뉴스 검색 RSS — (이름, 검색어, 언어, 제목에 있어야 하는 말). 링크는 news.google.com 경유 주소라 정독 때는 제목으로 원문을 찾는다.
+GNEWS = [
+    ('구글뉴스·Regal', '"Regal Hotel" OR "Regal Hotels" Hong Kong', 'en', ['Regal']),
+    ('구글뉴스·Ascott', '"Ascott" OR Citadines OR "Somerset Serviced" OR "lyf" (hotel OR residence OR serviced OR opening)', 'en',
+     ['Ascott', 'Citadines', 'Somerset Serviced', 'Oakwood Suites', 'lyf']),
+    ('구글뉴스·Renaissance Honolulu', '"Renaissance Honolulu" OR "Renaissance Ala Moana"', 'en', ['Renaissance']),
+    ('구글뉴스·Halekulani Okinawa', '"Halekulani Okinawa"', 'en', ['Halekulani']),
+    ('구글뉴스·Mandarin Oriental', '"Mandarin Oriental"', 'en', ['Mandarin Oriental']),
+    ('구글뉴스·American Airlines', '"American Airlines" (Korea OR Korean OR Seoul OR Incheon)', 'en', ['American']),
+    ('구글뉴스·Airlink', 'Airlink airline South Africa', 'en', ['Airlink', 'AirLink']),
+    ('구글뉴스·Azul', 'Azul airline Brazil', 'en', ['Azul']),
+    ('구글뉴스·호텔 고객사', '리갈 호텔 OR 어스콧 OR 할레쿨라니 OR "만다린 오리엔탈" OR "르네상스 호놀룰루"', 'ko',
+     ['리갈', '어스콧', '서머셋', '시타딘', '할레쿨라니', '만다린', '르네상스']),
+    ('구글뉴스·항공 고객사', '아메리칸항공 OR 에어링크 OR 아줄항공', 'ko', ['아메리칸항공', '에어링크', '아줄']),
+]
+GNEWS_MUST = {n: m for n, _, _, m in GNEWS}
+
+
+def gnews_url(q, lang):
+    p = {'q': q + ' when:7d', 'hl': 'ko', 'gl': 'KR', 'ceid': 'KR:ko'} if lang == 'ko' else         {'q': q + ' when:7d', 'hl': 'en-US', 'gl': 'US', 'ceid': 'US:en'}
+    return 'https://news.google.com/rss/search?' + urllib.parse.urlencode(p)
+
+
+SOURCES += [(n, gnews_url(q, l), 'gnews', '고객사 브랜드 · 구글 뉴스 검색 7일') for n, q, l, _ in GNEWS]
+
 # 종합지(연합·뉴시스·이데일리)는 여행·항공 관련 키워드가 제목에 있을 때만 보관
 GENERAL = {'연합뉴스', '뉴시스', '이데일리', 'Rio Times Online', 'Further Africa'}
 # 글로벌 업계지는 고객사·고객사 목적지·한국 관련 제목만 보관
@@ -155,8 +181,10 @@ def collect():
     health, new = [], 0
     for name, url, kind, memo in SOURCES:
         try:
+            if kind == 'gnews':
+                time.sleep(3)  # 연속 호출 시 429 방지
             body = fetch(url)
-            got = parse_rss(body) if kind == 'rss' else parse_gtn(body)
+            got = parse_gtn(body) if kind == 'gtn' else parse_rss(body)
             kept = 0
             for x in got:
                 if not x['link'] or not x['title']:
@@ -165,6 +193,8 @@ def collect():
                 if name in GENERAL and not any(k.lower() in tl for k in TRAVEL_KW + CLIENT_KW):
                     continue
                 if name in STRICT and not any(k.lower() in tl for k in CLIENT_KW + EN_DEST):
+                    continue
+                if kind == 'gnews' and not any(k.lower() in tl for k in GNEWS_MUST[name]):
                     continue
                 kept += 1
                 if x['link'] in items:
@@ -231,6 +261,39 @@ def ccsi():
         return {'error': f'{type(e).__name__}: {e}', 'src': BOK_MAIN}
 
 
+OUTBOUND_JSON = 'https://elf03190123-glitch.github.io/market-data/data/korea-outbound.json'
+MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def outbound():
+    """market-data 사이트(관광공사 데이터랩 기준)의 최신 월 국민 해외 출국자 → 주간 지표 카드(ind 항목 그대로)."""
+    try:
+        j = json.loads(fetch(OUTBOUND_JSON))
+        D, M = j['data'], j['meta']
+        months, tot = D['months'], D['total']
+        i = max(k for k, v in enumerate(tot) if v)
+        ym = months[i]; y, m = int(ym[:4]), int(ym[5:])
+        cur = tot[i]
+        prev = tot[i - 12] if i >= 12 else None
+        k19 = months.index(f'2019-{m:02d}') if f'2019-{m:02d}' in months else None
+        v19 = tot[k19] if k19 is not None else None
+        yoy = (cur / prev - 1) * 100 if prev else None
+        r19 = cur / v19 * 100 if v19 else None
+        sub = [f'{y}년 {m}월']
+        suben = [f'{MON_EN[m - 1]} {y}']
+        if yoy is not None:
+            sub.append(f'전년 동월 대비 {yoy:+.1f}%'); suben.append(f'{yoy:+.1f}% YoY')
+        if r19 is not None:
+            sub.append(f'2019년 같은 달의 {r19:.0f}%'); suben.append(f'{r19:.0f}% of {MON_EN[m - 1][:3]} 2019')
+        card = {'k': '국민 해외 출국자', 'ken': 'Korean Outbound Departures', 'v': f'{cur / 10000:,.1f}', 'u': '만 명',
+                've': f'{cur / 1e6:.2f}M', 'ue': '', 'sub': ' · '.join(sub), 'suben': ' · '.join(suben),
+                'src': ['한국관광공사 데이터랩 (법무부 국민 출국자)', (M.get('source_posted') or M.get('updated_at') or '').replace('-', '.'),
+                        M.get('source_post') or M.get('source_url') or OUTBOUND_JSON]}
+        return {'month': ym, 'value': cur, 'yoy': yoy, 'vs2019': r19, 'card': card, 'src': OUTBOUND_JSON}
+    except Exception as e:
+        return {'error': f'{type(e).__name__}: {e}', 'src': OUTBOUND_JSON}
+
+
 def window(items, start, end, label):
     s = dt.datetime.fromisoformat(start).replace(tzinfo=KST)
     e = dt.datetime.fromisoformat(end).replace(tzinfo=KST)
@@ -254,12 +317,15 @@ def window(items, start, end, label):
     json.dump(f, open(os.path.join(out, 'fx.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     c = ccsi()
     json.dump(c, open(os.path.join(out, 'ccsi.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    ob = outbound()
+    json.dump(ob, open(os.path.join(out, 'outbound.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     must = [x for x in sel + undated if x['flags']]
     lines = [f'# {label} 후보 기사', '', f'- 기간: {start} ~ {end} (KST)', f'- 후보 {len(sel)}건 + 날짜 없음 {len(undated)}건 (GTN 목록 등)',
              f'- 누락 금지 키워드 매칭 {len(must)}건 — 채택하지 않더라도 검토 기록을 남길 것',
              f"- 환율: {f.get('krw', '실패')} ({f.get('updated', f.get('error', ''))})",
              f"- CCSI(한국은행): " + (f"{c['year']}년 {c['month']}월 {c['value']} (전월 대비 {c['change']:+.1f}p, {c.get('released')} 공표) {c['src']}"
-                                     if 'value' in c else f"실패 — {c.get('error')}"), '']
+                                     if 'value' in c else f"실패 — {c.get('error')}"),
+             f"- 출국자(관광공사): " + (f"{ob['month']} {ob['value']:,}명 ({ob['card']['sub']})" if 'card' in ob else f"실패 — {ob.get('error')}"), '']
     by = {}
     for x in sel:
         by.setdefault(x['source'], []).append(x)

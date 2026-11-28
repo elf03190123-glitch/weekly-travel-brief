@@ -10,7 +10,7 @@
   - V1 아티팩트(9qyt3S…)는 건드리지 않는다. 새 아티팩트를 만들지 않는다(`url` 없이 발행 금지).
 - **저장소**: 공개 저장소 `elf03190123-glitch/weekly-travel-brief` — 수집·작성·유류할증료 처리용으로 계속 쓴다. 공개 범위는 사용자가 알고 정한 것이다.
 - **수집: GitHub Actions** (`.github/workflows/collect.yml`, 6시간마다).
-- **작성: GitHub Actions 안의 Claude Agent SDK** (`.github/workflows/weekly.yml` → `scripts/write_edition.py`, 매주 월 10:00 KST). 저장소 Secret `ANTHROPIC_API_KEY`를 쓴다. 이 키의 Console 조직에 Max 요금제 월 API 크레딧($100)이 연결돼 있다. 모델은 저장소 변수 `BRIEF_MODEL`(없으면 `claude-opus-5-5`).
+- **작성: GitHub Actions 안의 Claude Agent SDK** (`.github/workflows/weekly.yml` → `scripts/write_edition.py`, 매주 월 10:13 KST 예약 — 정각 예약은 GitHub가 6~7시간 늦게 돌려(11/16 16:28·11/23 17:25 시작) 2026-11-28 정각을 피했다. 그래도 늦을 수 있다). 저장소 Secret `ANTHROPIC_API_KEY`를 쓴다. 이 키의 Console 조직에 Max 요금제 월 API 크레딧($100)이 연결돼 있다. 모델은 저장소 변수 `BRIEF_MODEL`(없으면 `claude-opus-5-5`).
   - **claude-code-action(=Claude Code)을 쓰지 않는다.** Max 요금제 API 크레딧은 Claude Code에는 적용되지 않아 "Credit balance is too low"로 실패한다(2026-11-15 확인). Agent SDK는 크레딧 대상이다(같은 날 시험 실행 성공).
   - 크레딧이 바닥나면 다음 결제 주기까지 API가 멈춘다. 월 사용액은 `runs/<라벨>/agent-result.json`의 `total_cost_usd`(추정치)로 본다.
   - 수동 실행: Actions → weekly → Run workflow. `smoke`를 켜면 짧은 확인만 한다.
@@ -23,10 +23,10 @@
 | 자동화 | 어디서 | 일정 | 하는 일 |
 |---|---|---|---|
 | `collect` · `weekly` · `fuel` · `check` | GitHub Actions | 아래 각 절 | 수집·작성·유류할증료 반영·빌드 검사 (저장소에 커밋) |
-| 주간 브리프 아티팩트 재발행 | 이 PC의 Orca (`orca automations list`) | 매일 13:00 KST, 사전 점검 통과 시 | 지침 `automations/artifact-publish.md` |
+| 주간 브리프 아티팩트 재발행 | 이 PC의 Orca (`orca automations list`) | 매일 13:00·19:00 KST(cron `0 13,19 * * *`), 사전 점검 통과 시 | 지침 `automations/artifact-publish.md` |
 
 - **사전 점검** `python -I scripts/artifact_state.py --check`: `git pull` 후 마지막 발행 이후 `data/brief-data.json`·`src/template.html`·`scripts/build.py`가 바뀌었을 때만 실행(0 = 실행). 바뀐 게 없으면 Claude를 부르지 않아 비용이 없다. 발행 기록은 `.artifact-state.json`(저장소 제외). `--status`로 마지막 발행 이후 변경 커밋을 본다.
-- 월요일 10:00 weekly 작성이 1시간 안팎 걸리므로 13:00에 돈다. PC가 꺼져 있으면 다음 날 13:00에 따라잡는다.
+- weekly 작성은 10~20분 걸리지만 GitHub 예약 지연으로 월요일 오후 늦게 끝나는 일이 많아, 13:00에 더해 19:00에도 돈다(2026-11-28 EJ 승인). 바뀐 게 없으면 사전 점검에서 끝나 비용이 없다. PC가 꺼져 있으면 다음 실행 때 따라잡는다.
 
 ## 개인 정보
 
@@ -69,12 +69,13 @@ Python은 `python -I`(Actions에서는 `python3 -I`)로 실행한다.
 ## 주간 실행 (매주 월요일 10:00 KST · weekly.yml이 1~2단계를 미리 해 둔다)
 
 1. **기간과 라벨**: 직전 월요일 10:00 ~ 이번 월요일 10:00(KST). 라벨은 기간 시작일의 ISO 주차(`2026-W46`), 판본 key는 `w46`.
-2. **후보 목록**: `python3 -I scripts/collect.py --window <START> <END> --label <라벨>` → `runs/<라벨>/candidates.md`, `fx.json`.
+2. **후보 목록**: `python3 -I scripts/collect.py --window <START> <END> --label <라벨>` → `runs/<라벨>/candidates.md`, `fx.json`, `ccsi.json`, `outbound.json`.
 3. **보강 발견**: 후보에 없는 것만 WebSearch로 찾는다. Section 10(아프리카·남미)은 스킬 「1단계 · C」, 기관·관광청 본사는 「1단계 · B」. 접근 실패는 실패로 기록하고 다른 경로를 반복해서 찾지 않는다. ECOS는 호출하지 않는다(bok.or.kr 메인은 CCSI용으로만 `collect.py`가 읽는다).
 4. **선별·정독·작성**: 스킬 `korea-weekly-travel-report`의 「2단계 · 선별」「3단계 · 정독」「4단계 · 작성」「고정 표기」를 따른다(작성자 표기는 EJ Park). `candidates.md`에서 누락 금지 플래그가 붙은 기사는 채택하지 않더라도 `runs/<라벨>/report.md`에 검토 사유를 남긴다.
 5. **판본 JSON**: `runs/<라벨>/edition.json`. 형식은 직전 판본과 같다.
    - `key`, `label`, `sublabel`(예: `NOV 9–15`), `issue {no, range, count}`, `meta`(수록·수집·채택·제약·작성=EJ Park), `ind`, `fuel`, `board`, `items`, `gap`, `foot`
    - `ind`: 환율은 `fx.json` 값, `ken`·`suben` 필수. CCSI는 **한국은행 원자료 기준** (2026-11-24 EJ 지시): `collect.py`가 한국은행 홈페이지 메인의 최신 「<YYYY>년 <M>월 소비자동향조사 결과」 요약을 읽어 `runs/<라벨>/ccsi.json`(year·month·value·change·released·src=한은 보도자료 URL)에 남긴다. 그 달이 직전 값보다 새 달이면 그 값으로 바꾸고, 출처는 `["한국은행 「<YYYY>년 <M>월 소비자동향조사 결과」", "<공표일>", "<src>"]`. 새 달이 아니면 직전 값 유지. `ccsi.json`이 실패면 WebSearch로 「<YYYY>년 <M>월 소비자심리지수」 보도를 찾아 2곳 이상 수치가 같을 때만 쓰고, 출처를 「한국은행 소비자동향조사 (<매체> 보도)」로 적는다. ECOS는 쓰지 않는다. 경위: RSS 제목 키워드만 기다리다 10월분(10/27 공표)을 놓쳐 W46·W47이 9월 값으로 나갔다 → 11/24 W46=10월 105.4, W47=11월 103.1(한은 보도자료 확인)로 고침. 2026-08-29엔 bok.or.kr 접근이 안 됐지만 11/24 메인·보도자료 페이지는 HTML로 읽혔다.
+   - **출국자 지표 (2026-11-28 EJ 승인)**: `ind` 세 번째 카드 = `runs/<라벨>/outbound.json`의 `card`를 그대로 넣는다(국민 해외 출국자 최신 월, 전년 동월 대비, 2019년 대비 — market-data 사이트 `korea-outbound.json`, 관광공사 데이터랩 기준, 약 2달 늦음). 실패면 직전 호의 카드를 그대로 쓴다. 영문 내보내기는 `ve`·`ue`(예: 2.27M)를 쓴다. 손으로 값을 만들지 않는다.
    - `fuel`: `python3 -I scripts/fuel_apply.py --card` 출력을 그대로 쓴다(유류할증료 탭의 최신 월 기준 — 대한항공은 구간표, 아시아나는 계정별 값). `fuelTab`은 주간 실행에서 건드리지 않는다.
    - `board`: 6개 계정 모두. 수는 그 계정 `acc` 태그 기사 수.
    - 새 매체·태그는 최상위 `"outenx"`·`"tagenx"`에 영문명을 넣는다.
@@ -114,7 +115,7 @@ Python은 `python -I`(Actions에서는 `python3 -I`)로 실행한다.
   - **D 경쟁 동향** — 고객사의 `comp` 목록(경쟁 목적지·호텔·항공사)에 해당하는 기사
   - **E 고객사 소식** — 고객사 본사·브랜드·현지 파트너 발표, 고객사 목적지 홍보 콘텐츠
   - **F 시사점·액션** — 사람이 `clientNotes.<id>.so`에 확정. 확정 전에는 주간 작성 Claude의 초안 `soDraft`가 「초안 · 검수 전」으로 보인다(2026-11-28). 확정본이 있으면 확정본만 보인다
-- **찾는 범위**: `candidates.md`의 `고객사` 플래그 기사, 그리고 매주 WebSearch로 고객사 브랜드 소식(예: Regal Hotels Hong Kong, Ascott Vietnam/Indonesia(Somerset·Citadines·Oakwood·lyf), Renaissance Honolulu, Halekulani Okinawa, Mandarin Oriental 신규 오픈·한국 활동, American Airlines, Airlink, Azul)을 확인한다. 고객사마다 1건 이상이 목표지만, 억지로 채우지 않고 0건이면 `clientNotes` 워치리스트를 남긴다.
+- **찾는 범위**: `candidates.md`의 `고객사` 플래그 기사 — **`구글뉴스·<브랜드>` 소스(2026-11-28 EJ 승인)는 `collect.py`가 6시간마다 호텔 5곳·항공 3곳 브랜드를 구글 뉴스 검색 RSS(최근 7일, 제목에 브랜드명 있는 것만)로 모은 것이다. 링크가 news.google.com 경유라 정독 때는 제목·매체명으로 원문을 찾아 원문 URL을 출처로 단다** — 그리고 매주 WebSearch로 고객사 브랜드 소식(예: Regal Hotels Hong Kong, Ascott Vietnam/Indonesia(Somerset·Citadines·Oakwood·lyf), Renaissance Honolulu, Halekulani Okinawa, Mandarin Oriental 신규 오픈·한국 활동, American Airlines, Airlink, Azul)을 확인한다. 고객사마다 1건 이상이 목표지만, 억지로 채우지 않고 0건이면 `clientNotes` 워치리스트를 남긴다.
 - **겹치는 고객사**: 하와이 = 하와이관광청 + 르네상스 호놀룰루. 오키나와 = 할레쿨라니 오키나와의 목적지이면서 하와이의 경쟁 목적지. 같은 기사를 각 고객사 칸에 따로 배치하고, 다른 고객사를 낮추는 표현은 쓰지 않는다.
 - **건수**: 공통 01–03은 기존 기준. 전체 기사 수는 30건 안팎(최대 36건)까지 허용한다.
 
