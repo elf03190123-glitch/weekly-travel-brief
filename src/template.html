@@ -695,46 +695,51 @@ function SECS(){
 function accMatch(i){return true;}
 function visItems(E){return E.items;}
 function accCount(E,a){var n=0;E.items.forEach(function(i){if(slotOf(E,i,a))n++;});return n;}
-/* ---- 섹션별 국가 탭 (2026-11-28 EJ): 전체 · 국가 → (관광청이 여럿인 나라는) 관광청. 관광청 기사만 나눔.
-   기사의 관광청 = cl 의 관광청 id ∪ acc 태그. 국가는 data.clients[].country. 전체(내부용) 보기에서만 표시 ---- */
-var BRD={},CTRY={};
-ACCS.forEach(function(a){if(a.type!=='board')return;BRD[a.h]=a;var c=a.ctry||a.ko;(CTRY[c]=CTRY[c]||[]).push(a);});
-function bCtry(id){var a=BRD[id];return a?(a.ctry||a.ko):'';}
+/* ---- 섹션별 지역 탭 (2026-11-28 국가 탭 → 2026-11-29 EJ 지시로 지역 탭). 전체(내부용) 보기에서만 표시.
+   기사의 지역 = item.rg (data.regions 의 id 목록, 기사가 실제로 다루는 곳). 비어 있으면 '시장 전반'.
+   rg 가 없는 기사만 예전 방식(cl 의 관광청 ∪ acc 태그)으로 대신한다. 미국은 아랫줄(관광청 4곳·미국 직항 도시·미국 기타) ---- */
+var BRD={};
+ACCS.forEach(function(a){if(a.type==='board')BRD[a.h]=a;});
+var RG={},RGO=[];
+(D.regions||[]).forEach(function(r){RG[r.id]=r;RGO.push(r.id);});
+function rgTop(id){var r=RG[id];return r?(r.top||r.id):'';}
 function itemBoards(i){var o=[];
  (i.cl||[]).forEach(function(x){if(BRD[x.c]&&o.indexOf(x.c)<0)o.push(x.c);});
  ACCS.forEach(function(a){if(a.type==='board'&&a.acc&&hasAcc(i,a.acc)&&o.indexOf(a.h)<0)o.push(a.h);});
  return o;}
+function itemRegions(i){
+ if(Array.isArray(i.rg))return i.rg.filter(function(x){return RG[x];});
+ return itemBoards(i).filter(function(x){return RG[x];});}
 var SF={};
 function sfApply(sec){
  var wrap=sec.querySelector('.stabs-wrap');if(!wrap)return;
- var arts=[].slice.call(sec.querySelectorAll('article.item[data-b]')),cc={},bc={},none=0;
- arts.forEach(function(a){var b=a.getAttribute('data-b').split(' ').filter(Boolean),cs={};
-  if(!b.length)none++;
-  b.forEach(function(x){bc[x]=(bc[x]||0)+1;var c=bCtry(x);if(c)cs[c]=1;});
-  Object.keys(cs).forEach(function(c){cc[c]=(cc[c]||0)+1;});});
- var cl=Object.keys(cc);
- if(!cl.length){wrap.innerHTML='';arts.forEach(function(a){a.classList.remove('sf-hide');});return;}
- cl.sort(function(a,b){return cc[b]-cc[a]||a.localeCompare(b,'ko');});
+ var arts=[].slice.call(sec.querySelectorAll('article.item[data-r]')),tc={},sc={},none=0;
+ function rs(a){return a.getAttribute('data-r').split(' ').filter(Boolean);}
+ arts.forEach(function(a){var r=rs(a),ts={};
+  if(!r.length)none++;
+  r.forEach(function(x){ts[rgTop(x)]=1;if(RG[x].top)sc[x]=(sc[x]||0)+1;});
+  Object.keys(ts).forEach(function(c){tc[c]=(tc[c]||0)+1;});});
+ var tops=RGO.filter(function(id){return !RG[id].top&&tc[id];});
+ if(!tops.length){wrap.innerHTML='';arts.forEach(function(a){a.classList.remove('sf-hide');});return;}
  var st=SF[sec.id]||{c:'',b:''};
- if((st.c==='_none'&&!none)||(st.c&&st.c!=='_none'&&!cc[st.c]))st={c:'',b:''};
- if(st.b&&!bc[st.b])st.b='';
+ if((st.c==='_none'&&!none)||(st.c&&st.c!=='_none'&&!tc[st.c]))st={c:'',b:''};
+ if(st.b&&!sc[st.b])st.b='';
  SF[sec.id]=st;
  function btn(attr,label,n,on,title){return '<button type="button" '+attr+' aria-pressed="'+on+'"'+(title?' title="'+esc(title)+'"':'')+'>'+label+'<span class="n">'+n+'</span></button>';}
- var h='<div class="stabs" role="group" aria-label="국가별 보기">'+btn('data-sfc=""','전체',arts.length,!st.c);
- cl.forEach(function(c){var bs=CTRY[c]||[],lab=c;if(bs.length===1&&bs[0].ko!==c)lab=c+' · '+bs[0].ko;
-  h+=btn('data-sfc="'+esc(c)+'"',esc(lab),cc[c],st.c===c,bs.map(function(x){return x.full;}).join(', '));});
- if(none)h+=btn('data-sfc="_none"','시장 전반',none,st.c==='_none','관광청 계정과 직접 연결되지 않은 기사');
+ var h='<div class="stabs" role="group" aria-label="지역별 보기">'+btn('data-sfc=""','전체',arts.length,!st.c);
+ tops.forEach(function(id){h+=btn('data-sfc="'+id+'"',esc(RG[id].ko),tc[id],st.c===id,RG[id].note||'');});
+ if(none)h+=btn('data-sfc="_none"','시장 전반',none,st.c==='_none','특정 지역이 아닌 기사 — 환율·유가·업계 전반·기업 실적 등');
  h+='</div>';
- if(st.c&&st.c!=='_none'&&(CTRY[st.c]||[]).length>1){
-  var bs=CTRY[st.c].filter(function(x){return bc[x.h];});
-  h+='<div class="stabs stabs2" role="group" aria-label="'+esc(st.c)+' 관광청">'+btn('data-sfb=""','전체',cc[st.c],!st.b);
-  bs.forEach(function(x){h+=btn('data-sfb="'+x.h+'"',esc(x.ko),bc[x.h],st.b===x.h,x.full);});
+ var subs=st.c&&st.c!=='_none'?RGO.filter(function(id){return RG[id].top===st.c&&sc[id];}):[];
+ if(subs.length){
+  h+='<div class="stabs stabs2" role="group" aria-label="'+esc(RG[st.c].ko)+' 세부">'+btn('data-sfb=""','전체',tc[st.c],!st.b);
+  subs.forEach(function(id){h+=btn('data-sfb="'+id+'"',esc(RG[id].ko),sc[id],st.b===id,RG[id].note||'');});
   h+='</div>';}
  wrap.innerHTML=h;
- arts.forEach(function(a){var b=a.getAttribute('data-b').split(' ').filter(Boolean),on=true;
-  if(st.c==='_none')on=!b.length;
-  else if(st.b)on=b.indexOf(st.b)>=0;
-  else if(st.c)on=b.some(function(x){return bCtry(x)===st.c;});
+ arts.forEach(function(a){var r=rs(a),on=true;
+  if(st.c==='_none')on=!r.length;
+  else if(st.b)on=r.indexOf(st.b)>=0;
+  else if(st.c)on=r.some(function(x){return rgTop(x)===st.c;});
   a.classList.toggle('sf-hide',!on);});
 }
 function sfAll(){Array.prototype.forEach.call(document.querySelectorAll('#app section'),sfApply);}
@@ -874,7 +879,7 @@ SECS().forEach(function(s){
  if(!ACC&&its.length)h.push('<div class="stabs-wrap"></div>');
  if(its.length)h.push('<div class="items">');
  its.forEach(function(i){
-  h.push('<article class="item" data-b="'+itemBoards(i).join(' ')+'"><div class="ihead"><span class="code">'+i.code+'</span>');
+  h.push('<article class="item" data-r="'+itemRegions(i).join(' ')+'"><div class="ihead"><span class="code">'+i.code+'</span>');
   i.tags.forEach(function(t){h.push('<span class="chip'+(t[1]==='acc'?'':' '+t[1])+'">'+t[0]+'</span>');});
   h.push(evBadge(i)+'</div><div class="cols"><div class="ko-col"><h3>'+i.koh+'</h3><p>'+i.kop+'</p>'+
    (i.note?'<div class="editnote">'+i.note+'</div>':'')+

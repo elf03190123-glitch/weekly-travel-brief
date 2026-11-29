@@ -208,7 +208,8 @@
        "https://en.yna.co.kr/view/AEN20260827004800320",
        "2분기 가구소득 4.5% 증가, 소비 증가세 지속"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -240,7 +241,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71886",
        "7월 아웃바운드, 전월 대비 20.7% 급증"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -270,7 +272,8 @@
        "https://n.news.naver.com/article/018/0006355624",
        "국적사, 9월 유류할증료 21단계로 인상"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-01",
@@ -296,7 +299,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71854",
        "네이버, 여행 특화 제휴 서비스 '트래블 커넥트' 출시"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -326,7 +330,8 @@
        "https://www.ttlnews.com/news/articleView.html?idxno=3136481",
        "모두투어, '2026 트래블 페스타' 이후 예약·매출 급증"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -356,7 +361,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71849",
        "한진관광, 창립 65주년 리브랜딩과 시장 확대 전략"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-02",
@@ -386,7 +392,8 @@
        "https://n.news.naver.com/article/138/0002238820",
        "하나투어, 신성장 전략 아래 골프 상품 '버디버디' 공개"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-03",
@@ -416,6 +423,9 @@
        "https://n.news.naver.com/mnews/article/016/0002688454",
        "노랑풍선, 타히티 3개 섬 연계 맞춤 허니문 패키지 출시"
       ]
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -442,7 +452,8 @@
        "https://www.hankyung.com/article/202608263137g",
        "추석 여행 트렌드, 자연·로컬 경험·가성비로 이동"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -469,7 +480,11 @@
        "에어프레미아, LA·샌프란시스코·워싱턴DC 노선 스케줄 조정"
       ]
      ],
-     "note": "원문 모호 — 'regular flight times also changing from March 28 to April 30, 2027' 구간은 하계 스케줄 적용 기간일 가능성이 있어 확인이 필요합니다."
+     "note": "원문 모호 — 'regular flight times also changing from March 28 to April 30, 2027' 구간은 하계 스케줄 적용 기간일 가능성이 있어 확인이 필요합니다.",
+     "rg": [
+      "san-francisco",
+      "us-direct"
+     ]
     },
     {
      "code": "AL-02",
@@ -496,7 +511,10 @@
        "트리니티항공, 2026 상반기 국제선 탑승률 90% 달성"
       ]
      ],
-     "note": "자동 수집본 AL-01과 동일 사안 — 트리니티항공은 티웨이항공의 변경된 사명입니다."
+     "note": "자동 수집본 AL-01과 동일 사안 — 트리니티항공은 티웨이항공의 변경된 사명입니다.",
+     "rg": [
+      "spain"
+     ]
     },
     {
      "code": "AL-03",
@@ -522,7 +540,8 @@
        "https://www.mk.co.kr/news/business/12136996",
        "대한항공, 9월 장거리 노선부터 스타링크 무료 와이파이 도입"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-04",
@@ -548,6 +567,9 @@
        "https://www.news1.kr/industry/general-industry/6269696",
        "파라타항공, 미주 장거리 확장 앞두고 정비 지원 강화"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -582,7 +604,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71900",
        "트립닷컴, 글로벌 렌터카 예약 전년 대비 81% 급증"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -608,6 +631,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71912",
        "아고다, 추석 여행 검색 폭증 — 뉴욕 67% 증가"
       ]
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -638,7 +664,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71903",
        "KATA, SNS 무등록 여행영업 확산에 소비자 보호 5대 수칙 발표"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-04",
@@ -664,7 +691,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71901",
        "하나투어 추석 예약, 근거리가 88% — 장거리 비중 최저"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CD-01",
@@ -690,6 +718,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71896",
        "IHG, 일본에서 호텔 14곳 포트폴리오 계약 — 교토 중심 1,063실"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -716,6 +747,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71902",
        "썬푸꾹옥항공, 인천–하노이·호치민 취항 — 편도 8만원대 프로모션"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -746,6 +780,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71895",
        "터키항공, 이스탄불 무료 스톱오버로 지중해 두 도시 여행 제안"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -777,7 +814,10 @@
        "에어 타히티 누이, '2026 패밀리 운임' — 나리타 출발 시 소아 1인 무료"
       ]
      ],
-     "note": "기간 밖 기사(7월 21일자) — 섹션 08 예외 규정에 따라 날짜 명시 후 워치 목적으로 수록."
+     "note": "기간 밖 기사(7월 21일자) — 섹션 08 예외 규정에 따라 날짜 명시 후 워치 목적으로 수록.",
+     "rg": [
+      "tahiti"
+     ]
     }
    ],
    "gap": {
@@ -894,7 +934,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500279",
        "환율 1,300원대에 숨통…항공주 모처럼 '동반 상승'"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -921,7 +962,8 @@
        "South Korea's Household Income Rises 4.5% in Q2"
       ]
      ],
-     "primary": "1차 출처: 통계청 가계동향조사 (분기 소스 — 매달 첫째 주 화요일 확인)"
+     "primary": "1차 출처: 통계청 가계동향조사 (분기 소스 — 매달 첫째 주 화요일 확인)",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -948,7 +990,8 @@
        "7월 아웃바운드, 전월 대비 20.7% 증가 — 인·아웃바운드 격차 재확대"
       ]
      ],
-     "primary": "1차 출처: 한국관광공사 관광통계 (월간 소스 — 매달 첫째 주 화요일 확인)"
+     "primary": "1차 출처: 한국관광공사 관광통계 (월간 소스 — 매달 첫째 주 화요일 확인)",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -978,7 +1021,8 @@
        "https://n.news.naver.com/article/018/0006355624",
        "국적사, 9월 유류할증료 21단계로 인상"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-01",
@@ -1008,6 +1052,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71877",
        "스페인 미식 캠페인, 9월 한국 첫 개최"
       ]
+     ],
+     "rg": [
+      "spain"
      ]
     },
     {
@@ -1044,6 +1091,9 @@
        "https://press.lvcva.com/news-releases/las-vegas-hosts-inaugural-michelin-guide-southwest-ceremony-receiving-24-distinctions/s/352d7a00-e8ee-4f84-9573-cfcf372ea5de",
        "Las Vegas Hosts Inaugural MICHELIN Guide Southwest Ceremony Receiving 24 Distinctions"
       ]
+     ],
+     "rg": [
+      "las-vegas"
      ]
     },
     {
@@ -1080,6 +1130,9 @@
        "https://n.news.naver.com/mnews/article/016/0002688454",
        "노랑풍선, 허니문의 로망 '타히티' 정조준"
       ]
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -1106,7 +1159,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500233",
        "매출보다 '남는 장사'가 문제…여행·항공사 '수익성 전쟁'"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -1132,6 +1186,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71912",
        "추석 여행 검색 폭증"
       ]
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -1159,7 +1216,10 @@
        "티웨이항공, 상반기 국제선 평균 탑승률 90% 기록"
       ]
      ],
-     "note": "사명 확인 완료 — 티웨이항공이 트리니티항공으로 사명을 변경했습니다. 팀 수집본 AL-02와 동일 사안입니다."
+     "note": "사명 확인 완료 — 티웨이항공이 트리니티항공으로 사명을 변경했습니다. 팀 수집본 AL-02와 동일 사안입니다.",
+     "rg": [
+      "spain"
+     ]
     },
     {
      "code": "AL-02",
@@ -1185,7 +1245,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500257",
        "한진 LCC 3사 통합 진에어로…에어부산·에어서울 사라진다"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-03",
@@ -1215,6 +1276,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500243",
        "인천공항 환승객 4명 중 1명은 미국발…왜 인천으로 몰리나"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -1241,6 +1305,10 @@
        "https://www.koreadaily.com/article/20260825223608495",
        "에어프레미아, LA·샌프란시스코·워싱턴DC 노선 스케줄 조정"
       ]
+     ],
+     "rg": [
+      "san-francisco",
+      "us-direct"
      ]
     },
     {
@@ -1275,7 +1343,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71900",
        "글로벌 렌터카 예약 전년 대비 81% 급증"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -1301,7 +1370,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500246",
        "구글이 140억원 주고 사들인 항공사 데이터의 정체"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -1331,7 +1401,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71903",
        "SNS 타고 번지는 무등록 여행영업…KATA, 소비자 보호 강화"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CD-01",
@@ -1358,7 +1429,10 @@
        "엔저에 일본 여행 부담 낮아졌나…한국인 90만명 몰렸다"
       ]
      ],
-     "primary": "1차 출처: JNTO 일본정부관광국 방일외객통계"
+     "primary": "1차 출처: JNTO 일본정부관광국 방일외객통계",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "CD-02",
@@ -1388,6 +1462,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500278",
        "대만, 재방문 여행객에게 5,000대만달러…공항료는 50% 인상"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -1418,6 +1495,9 @@
        "https://www.travie.com/news/articleView.html?idxno=55916",
        "태국관광청, 2027년 '변화의 해' 선언"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -1444,6 +1524,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500269",
        "출국세 3배 올린 일본…520억은 곰 잡는 데 썼다?"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -1474,6 +1557,9 @@
        "https://business.nyctourism.com/press-media/press-releases/holidays-in-nyc-press-release-2026",
        "NYC Tourism + Conventions Invites Global Travelers for 2026 Holiday Season"
       ]
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -1500,6 +1586,9 @@
        "https://www.sftravel.com/media/press-release/san-francisco-travel-forecasts-third-straight-year-growth-2027",
        "San Francisco Travel Forecasts Third Straight Year of Growth in 2027"
       ]
+     ],
+     "rg": [
+      "san-francisco"
      ]
     }
    ],
@@ -1655,7 +1744,8 @@
        "https://open.er-api.com/v6/latest/USD",
        "USD base rates (KRW 1,361.139)"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -1688,7 +1778,8 @@
        "주가 변동성 확대에…8월 소비자 체감경기 4개월 만에 하락 전환"
       ]
      ],
-     "primary": "1차 출처: 통계청 소비자물가동향(2026.09.02) · 한국은행 소비자동향조사(2026.08.25)"
+     "primary": "1차 출처: 통계청 소비자물가동향(2026.09.02) · 한국은행 소비자동향조사(2026.08.25)",
+     "rg": []
     },
     {
      "code": "PE-03",
@@ -1722,7 +1813,8 @@
       ]
      ],
      "primary": "1차 출처: 산업통상부 「2026년 8월 수출입동향」(2026.09.01) · 상세 통계는 관세청 tradedata.go.kr",
-     "note": "Section 01은 통상 환율 1건 + 한국 경제 1건이나, 월초 수출입동향 발표 주간이라 3건으로 편성했습니다."
+     "note": "Section 01은 통상 환율 1건 + 한국 경제 1건이나, 월초 수출입동향 발표 주간이라 3건으로 편성했습니다.",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -1755,7 +1847,8 @@
        "호텔스닷컴 2026 추석 여행 트렌드"
       ]
      ],
-     "note": "표본 수는 기사에 명시되지 않았고 호텔스닷컴 자체 예약·검색 데이터 기반입니다. 설문 조사가 아니므로 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다."
+     "note": "표본 수는 기사에 명시되지 않았고 호텔스닷컴 자체 예약·검색 데이터 기반입니다. 설문 조사가 아니므로 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다.",
+     "rg": []
     },
     {
      "code": "CS-02",
@@ -1782,7 +1875,8 @@
        "3년 전과 확 달라진 요즘 여행 트렌드는?"
       ]
      ],
-     "note": "팀 수집본 CS-01(한국경제 8.26자)과 동일한 스카이스캐너 조사입니다. 표본 1,000명이 명시돼 소비자 섹션 기준을 충족합니다."
+     "note": "팀 수집본 CS-01(한국경제 8.26자)과 동일한 스카이스캐너 조사입니다. 표본 1,000명이 명시돼 소비자 섹션 기준을 충족합니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -1809,7 +1903,8 @@
        "7월 내국인 출국 0.7% 감소… 외국인 입국은 20% 증가"
       ]
      ],
-     "primary": "1차 출처: 법무부 출입국·외국인정책본부 '출·도착지별 출입국자 현황'"
+     "primary": "1차 출처: 법무부 출입국·외국인정책본부 '출·도착지별 출입국자 현황'",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -1840,7 +1935,8 @@
        "[EDITOR'S LETTER] 세계 1위의 공항"
       ]
      ],
-     "primary": "1차 출처: 국제공항협의회(ACI) 2026 상반기 잠정 통계"
+     "primary": "1차 출처: 국제공항협의회(ACI) 2026 상반기 잠정 통계",
+     "rg": []
     },
     {
      "code": "OB-03",
@@ -1871,7 +1967,8 @@
        "국제유가 급등…10월 유류할증료 추가 인상 우려"
       ]
      ],
-     "note": "원 매체 본문을 열지 못해 수치는 2차 확인이 필요합니다. 유류할증료 단계와 금액은 대한항공·아시아나 공식 고지 페이지에서 확정해 주세요."
+     "note": "원 매체 본문을 열지 못해 수치는 2차 확인이 필요합니다. 유류할증료 단계와 금액은 대한항공·아시아나 공식 고지 페이지에서 확정해 주세요.",
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -1908,7 +2005,8 @@
        "'트리니티항공' 신규 리버리 적용 항공기 도입"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다.",
+     "rg": []
     },
     {
      "code": "AL-02",
@@ -1946,7 +2044,8 @@
       ]
      ],
      "primary": "1차 출처: 국토교통부 항공안전투자 공시(항공안전법 근거, 연 1회 공표)",
-     "note": "업계 총액과 2026년 계획은 머니투데이 보도로 확인했습니다. 파라타항공의 1만편당 투자 1위 순위는 국토교통부 항공안전투자 공시 원문으로 재확인이 필요합니다."
+     "note": "업계 총액과 2026년 계획은 머니투데이 보도로 확인했습니다. 파라타항공의 1만편당 투자 1위 순위는 국토교통부 항공안전투자 공시 원문으로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "AL-03",
@@ -1982,7 +2081,8 @@
       ]
      ],
      "primary": "1차 출처 확인 필요: 대한항공 뉴스룸 news.koreanair.com · Star Alliance 뉴스룸 staralliance.com/en/news · 인천국제공항공사 보도자료",
-     "note": "원 매체 본문을 열지 못해 라운지 명칭과 폐쇄 일정은 대한항공 뉴스룸·Star Alliance 발표로 재확인이 필요합니다."
+     "note": "원 매체 본문을 열지 못해 라운지 명칭과 폐쇄 일정은 대한항공 뉴스룸·Star Alliance 발표로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "AL-04",
@@ -2008,7 +2108,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500274",
        "올해 신규 취항 노선, 어디가 잘됐나…탑승률 96%부터 49%까지"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-05",
@@ -2038,6 +2139,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71921",
        "티웨이, 인천~파리 운항 2년 결과는?"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -2068,7 +2172,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500308",
        "항공·숙박 이어 현지투어까지, 거침없는 확장"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -2098,6 +2203,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500282",
        "풀서비스항공사(FSC)라면서요…골프백 부쳤더니 80달러 부과"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -2124,7 +2232,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500271",
        "국세청의 AI 세무조사와 여행사"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-04",
@@ -2162,7 +2271,8 @@
       ]
      ],
      "primary": "1차 출처: 놀유니버스 뉴스룸 https://nol-universe.com/ko/newsroom",
-     "note": "BSP 발권 2위 관련 건으로 편성 기준상 최우선 채택 대상입니다."
+     "note": "BSP 발권 2위 관련 건으로 편성 기준상 최우선 채택 대상입니다.",
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -2204,6 +2314,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71954",
        "미국관광청, 업계 파트너 위한 플랫폼 전면 개편"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -2231,7 +2344,8 @@
        "\"AI에 여행 맡겨봤더니\""
       ]
      ],
-     "note": "표본 수와 조사 국가 수는 기사에 명시되지 않았습니다. 인용 시 부킹닷컴 원 리포트 확인이 필요합니다."
+     "note": "표본 수와 조사 국가 수는 기사에 명시되지 않았습니다. 인용 시 부킹닷컴 원 리포트 확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -2257,7 +2371,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500276",
        "호텔 견적·예약, 카카오톡으로 요청…AI가 자동 처리"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -2287,7 +2402,8 @@
        "https://www.travie.com/news/articleView.html?idxno=55930",
        "럭셔리 여행 이렇게 달라졌다! 트래비가 정리한 트렌드 리포트"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-02",
@@ -2323,6 +2439,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71928",
        "하나투어, 오디세이아 배경지 여행 선보여"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -2353,6 +2472,10 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71958",
        "모두투어, '메이플 로드' 기획전 출시"
       ]
+     ],
+     "rg": [
+      "new-york",
+      "americas-other"
      ]
     },
     {
@@ -2379,6 +2502,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71957",
        "롯데관광, 장강삼협 리버크루즈 상품 출시"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -2405,6 +2531,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500312",
        "올겨울 항공 공급 폭발하는 여행지 '호주', 기회의 땅 될까?"
       ]
+     ],
+     "rg": [
+      "other"
      ]
     },
     {
@@ -2435,6 +2564,9 @@
        "https://www.khan.co.kr/article/202609021120001/",
        "태평양 휴양지 '괌'에 제주 올레길 생긴다···4번째 해외 자매의 길 조성"
       ]
+     ],
+     "rg": [
+      "guam-saipan"
      ]
     },
     {
@@ -2465,6 +2597,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71963",
        "발견된 세트처럼 담아낸 '오리건'"
       ]
+     ],
+     "rg": [
+      "us-other"
      ]
     },
     {
@@ -2491,6 +2626,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500260",
        "태국에 안 살아도 VIP 혜택…비자 뺀 1년 패스 나왔다"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -2529,6 +2667,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500296",
        "미국 빅3 항공사, 2027년 국제선 판 키운다"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     }
    ],
@@ -2688,7 +2829,8 @@
        "https://open.er-api.com/v6/latest/USD",
        "USD base rates (KRW 1,345.06)"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -2715,7 +2857,8 @@
        "8월 취업자 18.4만명↑…15~64세 고용률 '역대 최대'"
       ]
      ],
-     "primary": "1차 출처: 국가데이터처 「2026년 8월 고용동향」(2026.09.09)"
+     "primary": "1차 출처: 국가데이터처 「2026년 8월 고용동향」(2026.09.09)",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -2741,7 +2884,8 @@
        "https://www.edaily.co.kr/News/Read?newsId=01712166645577496&mediaCodeNo=257",
        "한국인 10명 중 7명…AI 활용해 여행 검색하고 예약까지"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -2767,6 +2911,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500368",
        "화산재가 막은 자카르타 하늘길…국내 영향은 제한적"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -2793,7 +2940,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72015",
        "8월 한국 국제선 여객, 930만 573명으로 사상 최고치 경신"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -2826,7 +2974,8 @@
        "'트리니티항공' 기내식 전면 개편"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공이 변경한 사명입니다."
+     "note": "트리니티항공은 티웨이항공이 변경한 사명입니다.",
+     "rg": []
     },
     {
      "code": "AL-02",
@@ -2858,6 +3007,9 @@
        "https://www.gtn.co.kr/home/news/news_view.asp?news_seq=83039",
        "UA, 인천~뉴욕노선 4일부터 매일 취항"
       ]
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -2884,6 +3036,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500335",
        "오키나와, 6개 항공사 나란히 탑승률 '상승'…94%대 돌파"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -2914,6 +3069,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500290",
        "LCC 장거리 노선 변곡점…수익성 시험대"
       ]
+     ],
+     "rg": [
+      "us-direct"
      ]
     },
     {
@@ -2940,6 +3098,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72037",
        "에어부산, 부산~가고시마 부정기편 운항"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -2966,7 +3127,8 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1100951",
        "에어프레미아, 상반기 시간준수율 89.2% 기록…'중국·미주 환승 네트워크 강화'"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-07",
@@ -3000,6 +3162,11 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=71994",
        "에어프레미아, 유류할증료 인상 부담 낮춘다"
       ]
+     ],
+     "rg": [
+      "hawaii",
+      "new-york",
+      "san-francisco"
      ]
     },
     {
@@ -3026,7 +3193,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500370",
        "인터파크투어·티켓 이어 트리플까지…NOL이 다 합치는 이유"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -3052,7 +3220,8 @@
        "https://www.gtn.co.kr/home/news/news_view.asp?news_seq=83041",
        "마케팅 하이랜즈, TUI Hotels & Resorts APAC 호텔 한국 총판 수임"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-03",
@@ -3078,7 +3247,8 @@
        "https://www.edaily.co.kr/News/Read?newsId=03637526645579136",
        "마이리얼트립, 크리에이트립 인수…방한여행으로 사업 확장"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -3104,7 +3274,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500339",
        "글로벌 OTA와 공정 경쟁, 현실 반영한 상생 해법 찾는다"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -3130,7 +3301,8 @@
        "https://www.kata.or.kr/v2/02_notice/sub0201_notice.asp",
        "「관광진흥법 하위법령 의견수렴 설명회」 개최 안내 및 참석 요청"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -3156,6 +3328,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72033",
        "모두투어, 중국 샤먼 테마여행 기획전 출시"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -3186,6 +3361,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1100962",
        "하나투어, 스페인 라리가 경기 관람 연계 9일 여행 상품 구성"
       ]
+     ],
+     "rg": [
+      "spain"
      ]
     },
     {
@@ -3216,7 +3394,8 @@
        "https://www.ttlnews.com/news/articleView.html?idxno=3140637",
        "모두투어 '하이클래스' 예약 3배↑…프리미엄 여행상품 라인업 확대"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-04",
@@ -3246,6 +3425,10 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=253877",
        "홈앤쇼핑, 가을·겨울 프리미엄 해외여행 상품 잇달아 선봬"
       ]
+     ],
+     "rg": [
+      "spain",
+      "europe"
      ]
     },
     {
@@ -3272,6 +3455,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500313",
        "\"한국인 126만 명 잡는다\"…태국이 꺼낸 '숨은 70개 주'"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -3298,6 +3484,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500326",
        "지진으로 여행 취소 잇따른 규슈, 여행비 최대 60% 지원"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -3324,6 +3513,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500341",
        "항저우·첸다오호·황산 잇는다…한국 시장 겨냥 5개 코스"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -3354,6 +3546,9 @@
        "https://press.lvcva.com/news-releases/things-to-do-in-las-vegas-for-hispanic-heritage-month--events--music-and-food/s/558b51f4-d609-49f4-9a6e-91be905e3bd6",
        "Things to Do in Las Vegas for Hispanic Heritage Month: Events, Music and Food"
       ]
+     ],
+     "rg": [
+      "las-vegas"
      ]
     },
     {
@@ -3384,6 +3579,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1100871",
        "팜투어, 하와이 빅아일랜드·오아후 잇는 '아웃리거 3개 호텔' 연박 허니문 일정 눈길"
       ]
+     ],
+     "rg": [
+      "hawaii"
      ]
     }
    ],
@@ -3663,7 +3861,8 @@
        "https://open.er-api.com/v6/latest/USD",
        "USD 기준 실시간 환율 API (rates.KRW 1,343.03 · 최종 갱신 2026.09.13 UTC)"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -3693,6 +3892,9 @@
        "https://www.newsis.com/view/NISX20260914_0003787895",
        "'호르무즈 우회' 사우디 송유관 막혀…국제유가 108달러대로 급등"
       ]
+     ],
+     "rg": [
+      "middle-east"
      ]
     },
     {
@@ -3720,7 +3922,8 @@
        "몰디브가 가족여행지로 주목받는 이유"
       ]
      ],
-     "note": "표본 수·조사 시기 미공개 — 부킹닷컴·스카이스캐너 원자료 확인 필요. 수치는 TTL뉴스 보도 기준입니다."
+     "note": "표본 수·조사 시기 미공개 — 부킹닷컴·스카이스캐너 원자료 확인 필요. 수치는 TTL뉴스 보도 기준입니다.",
+     "rg": []
     },
     {
      "code": "CS-02",
@@ -3751,7 +3954,8 @@
        "\"항공권은 나중에 끊어요\"…요즘 여행객들 먼저 찾는 '이것' [현장+]"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 기사 발행 2026-09-14 09:14 KST로 이번 호 수집 구간(9/14 12:00 마감) 안입니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 기사 발행 2026-09-14 09:14 KST로 이번 호 수집 구간(9/14 12:00 마감) 안입니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -3781,6 +3985,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500380",
        "푸꾸옥, 전월 71%에서 한 달 만에 85%대 회복"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -3811,7 +4018,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500382",
        "대한항공·아시아나 좌석 유지 완화 요청…공정위는 '기각' 의견"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -3842,7 +4050,10 @@
        "트리니티항공, 바르셀로나 운항 2년 성과는?"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사)."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사).",
+     "rg": [
+      "spain"
+     ]
     },
     {
      "code": "AL-02",
@@ -3878,7 +4089,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500387",
        "스타링크가 뭐길래? 대한항공·아시아나항공도 속속 도입"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-03",
@@ -3912,6 +4124,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1101372",
        "에어프레미아, 12월 인천~삿포로 노선 신규 취항… 일본 네트워크 확대"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -3938,6 +4153,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72055",
        "대한항공, 인천~오이타 운항 재개"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -3970,7 +4188,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500385",
        "하나투어 신임 대표, 매년 1억원씩 자사주 매수하면…"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -4003,7 +4222,8 @@
        "'크리에이트립-마이리얼트립' 전략적 결합"
       ]
      ],
-     "note": "직전 호(2026-W37) TT-03에서 최초 보도를 수록했습니다. 이번 호는 9월 11일 이사회 의결과 주식교환 방식·연내 편입 일정이 확정된 후속 내용입니다."
+     "note": "직전 호(2026-W37) TT-03에서 최초 보도를 수록했습니다. 이번 호는 9월 11일 이사회 의결과 주식교환 방식·연내 편입 일정이 확정된 후속 내용입니다.",
+     "rg": []
     },
     {
      "code": "TT-03",
@@ -4033,6 +4253,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72046",
        "한진, '아문디 에비앙 챔피언십' 참관 골프여행 출시"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -4063,7 +4286,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72044",
        "[여행단신] 진에어·TPO·노랑풍선·교원투어"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -4093,6 +4317,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1101370",
        "클룩, 베트남 썬 호스피탈리티 앤 엔터테인먼트와 업무협약 체결… 관광 인프라 협력"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -4120,7 +4347,8 @@
        "인터파크투어·티켓 이어 트리플까지…NOL이 다 합치는 이유 [주간 여행산업 동향]"
       ]
      ],
-     "note": "직전 호(2026-W37) TT-01에서 NOL 통합 발표를 수록했습니다. 이번 호는 11월 트리플 편입 일정을 포함한 후속 정리 기사입니다."
+     "note": "직전 호(2026-W37) TT-01에서 NOL 통합 발표를 수록했습니다. 이번 호는 11월 트리플 편입 일정을 포함한 후속 정리 기사입니다.",
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -4150,6 +4378,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1101368",
        "노랑풍선, 겨울 시즌 '아이슬란드 8일' 패키지 출시… 오로라·온천 중심 구성"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -4184,6 +4415,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500378",
        "와인이 여행의 매개체가 될 수 있다고? 캘리포니아의 9월 승부수"
       ]
+     ],
+     "rg": [
+      "san-francisco"
      ]
     },
     {
@@ -4214,6 +4448,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500347",
        "\"한국인 40만 명 마음을 흔들어라\"…호주 전역 신규 콘텐츠 총정리"
       ]
+     ],
+     "rg": [
+      "other"
      ]
     },
     {
@@ -4245,7 +4482,10 @@
        "사라왁, 한국시장 공략 나선다…쿠칭-제주 직항 가능성도"
       ]
      ],
-     "note": "행사 자체는 8월 18~20일 개최분으로, 수집 구간(9/11~9/14)에 보도된 현장 취재 기사입니다."
+     "note": "행사 자체는 8월 18~20일 개최분으로, 수집 구간(9/11~9/14)에 보도된 현장 취재 기사입니다.",
+     "rg": [
+      "sea"
+     ]
     },
     {
      "code": "CW-01",
@@ -4279,6 +4519,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500356",
        "섬 하나에만 있기 아쉽잖아요… 타히티에선 크루즈로 '1일 1섬'"
       ]
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -4309,6 +4552,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1101395",
        "알래스카항공, 인천~시애틀 노선 취항 1주년 기념 프로모션 진행"
       ]
+     ],
+     "rg": [
+      "us-direct"
      ]
     },
     {
@@ -4345,6 +4591,10 @@
        "https://furtherafrica.com/2026/09/04/sao-paulo-cape-town-flights-deepen-south-atlantic-ties/",
        "São Paulo–Cape Town flights deepen South Atlantic ties"
       ]
+     ],
+     "rg": [
+      "africa",
+      "latam"
      ]
     },
     {
@@ -4375,6 +4625,9 @@
        "https://www.4cu.com/news/article.html?no=30125",
        "하나투어 제우스, 남아공 12일 럭셔리 투어 출시… \"로보스레일 타고 크루거까지\""
       ]
+     ],
+     "rg": [
+      "africa"
      ]
     },
     {
@@ -4401,6 +4654,9 @@
        "https://aviationweek.com/air-transport/airports-networks/routes-networks-latest-rolling-daily-updates-wc-sept-7-2026",
        "Routes & Networks Latest: Rolling Daily Updates (W/C Sept. 7, 2026)"
       ]
+     ],
+     "rg": [
+      "latam"
      ]
     }
    ],
@@ -4611,7 +4867,8 @@
        "원/달러 환율, 1.1원 오른 1383.3원"
       ]
      ],
-     "note": "이 구간에는 한국은행·통계청의 신규 거시지표 발표가 없었습니다(8월 고용동향 9월 9일 → 2026-W37, 9월 소비자심리지수 9월 23일 → 2026-W39). 그래서 Section 01은 환율 1건으로만 편성했습니다."
+     "note": "이 구간에는 한국은행·통계청의 신규 거시지표 발표가 없었습니다(8월 고용동향 9월 9일 → 2026-W37, 9월 소비자심리지수 9월 23일 → 2026-W39). 그래서 Section 01은 환율 1건으로만 편성했습니다.",
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -4642,7 +4899,8 @@
        "Stronger won drives third monthly import-price fall"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 이 구간의 두 번째 Section 01 항목으로, 기존 푸터의 '환율 1건만 편성' 설명은 이 추가로 해소됐습니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 이 구간의 두 번째 Section 01 항목으로, 기존 푸터의 '환율 1건만 편성' 설명은 이 추가로 해소됐습니다.",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -4679,7 +4937,8 @@
        "모두투어, '2026 트래블 페스타' 성료… 해외여행 예약 58.9%·매출 56.4% 증가"
       ]
      ],
-     "note": "조사가 아니라 모두투어 자사 예약·매출 실적입니다. 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다. 팀 수집 시트(Sep 23 탭)에도 같은 건이 있어 링크만 추가했습니다."
+     "note": "조사가 아니라 모두투어 자사 예약·매출 실적입니다. 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다. 팀 수집 시트(Sep 23 탭)에도 같은 건이 있어 링크만 추가했습니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -4706,7 +4965,10 @@
        "25개 국제운수권 배분 中노선 경쟁 본격화"
       ]
      ],
-     "primary": "1차 출처: 국토교통부 2026년도 국제항공운수권 수시 배분 결과"
+     "primary": "1차 출처: 국토교통부 2026년도 국제항공운수권 수시 배분 결과",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "OB-02",
@@ -4747,7 +5009,8 @@
        "고유가에 LCC 유류할증료 또 뛴다…비수기 수익성 '먹구름'"
       ]
      ],
-     "note": "팀 수집 시트의 원문 링크는 뉴시스·네이버뉴스판이며 네이버 접근이 차단돼 같은 사안의 헤럴드경제·스페셜경제판을 출처로 달았습니다. 유류할증료표(fuel)는 EJ의 새 엑셀 제공 전까지 9월 값을 유지하는 규칙에 따라 갱신하지 않았습니다."
+     "note": "팀 수집 시트의 원문 링크는 뉴시스·네이버뉴스판이며 네이버 접근이 차단돼 같은 사안의 헤럴드경제·스페셜경제판을 출처로 달았습니다. 유류할증료표(fuel)는 EJ의 새 엑셀 제공 전까지 9월 값을 유지하는 규칙에 따라 갱신하지 않았습니다.",
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -4799,7 +5062,8 @@
       ]
      ],
      "primary": "1차 출처: 공정거래위원회 기업결합 시정조치 이행방안 승인(2026.09.15)",
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 합병 발효일(12월 17일)과 연도별 마일리지 사용량 목표를 보강했습니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 합병 발효일(12월 17일)과 연도별 마일리지 사용량 목표를 보강했습니다.",
+     "rg": []
     },
     {
      "code": "AL-02",
@@ -4836,7 +5100,10 @@
        "트리니티항공, 인천~나고야 노선 예약 오픈"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사)."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사).",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "AL-03",
@@ -4866,6 +5133,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72138",
        "진에어, 인천~이창 노선 취항"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -4892,7 +5162,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72112",
        "제주항공, 돈 벌어 건물주 됐다"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-05",
@@ -4922,7 +5193,8 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1102192",
        "원월드, 2026 스카이트랙스 어워드서 '세계 최우수 항공 동맹' 선정"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-06",
@@ -4957,7 +5229,8 @@
        "대한항공, 보잉 항공기 103대 도입 확정…60조원 대미 구매 본계약"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 조선일보·네이버뉴스판이며 네이버 접근이 차단돼 뉴스핌판을 출처로 달았습니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 조선일보·네이버뉴스판이며 네이버 접근이 차단돼 뉴스핌판을 출처로 달았습니다.",
+     "rg": []
     },
     {
      "code": "TT-01",
@@ -4984,7 +5257,8 @@
        "BSP 발권 여행사 대폭 감소"
       ]
      ],
-     "note": "기사 제목은 '대폭 감소'이나 본문에 직전 대비 감소 폭·이전 발권사 수가 명시돼 있지 않습니다. 확보된 수치는 현재 501개뿐이며, 감소율은 KATA·IATA 원자료로 재확인이 필요합니다."
+     "note": "기사 제목은 '대폭 감소'이나 본문에 직전 대비 감소 폭·이전 발권사 수가 명시돼 있지 않습니다. 확보된 수치는 현재 501개뿐이며, 감소율은 KATA·IATA 원자료로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -5014,6 +5288,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72104",
        "'하나투어-카자흐스탄 관광공사' 업무협약"
       ]
+     ],
+     "rg": [
+      "other"
      ]
     },
     {
@@ -5044,7 +5321,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72113",
        "비자, 국내 오픈루프 확산 가속"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -5070,7 +5348,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72116",
        "PRIVIA여행, '숙박세일 페스타' 참여"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -5097,7 +5376,8 @@
        "놀유니버스, 앱 통합으로 'AI 트래블 에이전시' 전환 가속"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 2026-W39의 PL-03(9월 DAU 1위 탈환)은 이 통합의 결과를 다룬 후속 보도입니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 2026-W39의 PL-03(9월 DAU 1위 탈환)은 이 통합의 결과를 다룬 후속 보도입니다.",
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -5127,6 +5407,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72118",
        "모두투어, 안탈리아 하이클래스 상품 출시"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -5153,6 +5436,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72110",
        "노랑풍선, 보라카이 '고래상어' 상품 선봬"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -5188,7 +5474,11 @@
        "모두투어, 스페인·포르투갈 비즈니스석 패키지 출시… 프리미엄 상품군 확대"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다.",
+     "rg": [
+      "spain",
+      "europe"
+     ]
     },
     {
      "code": "PK-04",
@@ -5219,7 +5509,8 @@
        "하나투어, 하반기 허니문 기획전 마련… 인기 휴양지별 맞춤 일정 구성"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 점유율은 하나투어 자사 예약 데이터입니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 점유율은 하나투어 자사 예약 데이터입니다.",
+     "rg": []
     },
     {
      "code": "CD-01",
@@ -5261,6 +5552,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72121",
        "미국관광청, 'VIP 트레이드 친선 골프 행사' 성료"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -5291,6 +5585,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72120",
        "괌관광청, 내년 예산 390억 확정"
       ]
+     ],
+     "rg": [
+      "guam-saipan"
      ]
     },
     {
@@ -5321,6 +5618,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72105",
        "태국, '2026 왕실 바지선 행렬' 개최"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -5351,6 +5651,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72125",
        "하와이 물가 부담 덜고 미식 즐긴다"
       ]
+     ],
+     "rg": [
+      "hawaii"
      ]
     },
     {
@@ -5386,7 +5689,8 @@
        "에어프레미아 몸값 줄다리기…VIG·타이어뱅크 수천억 시각차 좁힐까"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 조선비즈(9월 16일)이며 접근이 차단돼 같은 사안의 아주경제 후속 보도를 출처로 달았습니다. 진행 중인 거래로 확정 사항이 아닙니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 조선비즈(9월 16일)이며 접근이 차단돼 같은 사안의 아주경제 후속 보도를 출처로 달았습니다. 진행 중인 거래로 확정 사항이 아닙니다.",
+     "rg": []
     },
     {
      "code": "CW-03",
@@ -5421,7 +5725,8 @@
        "에어프레미아, 셀프백드랍 운영"
       ]
      ],
-     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다."
+     "note": "팀 수집 시트(Sep 18 탭) 대조로 추가한 건입니다.",
+     "rg": []
     },
     {
      "code": "AS-01",
@@ -5452,7 +5757,11 @@
        "한진, 카이로 대한항공 전세기 상품 출시"
       ]
      ],
-     "note": "2026-W39 AS-01(롯데관광개발 이집트 일주 패키지)과 동일한 대한항공 카이로 전세기로 보입니다. 운항 기간·횟수가 2027년 1월 1일~2월 5일 6회로 일치합니다."
+     "note": "2026-W39 AS-01(롯데관광개발 이집트 일주 패키지)과 동일한 대한항공 카이로 전세기로 보입니다. 운항 기간·횟수가 2027년 1월 1일~2월 5일 6회로 일치합니다.",
+     "rg": [
+      "africa",
+      "middle-east"
+     ]
     }
    ],
    "gap": {
@@ -5658,7 +5967,8 @@
        "https://open.er-api.com/v6/latest/USD",
        "USD 기준 실시간 환율 API (rates.KRW 1,356.044 · 최종 갱신 2026.09.28 00:02 UTC)"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -5685,7 +5995,8 @@
        "소비심리 한 달 만에 반등…\"소득여건 개선 기대감↑\""
       ]
      ],
-     "primary": "1차 출처: 한국은행 「2026년 9월 소비자동향조사」(2026.09.23 발표)"
+     "primary": "1차 출처: 한국은행 「2026년 9월 소비자동향조사」(2026.09.23 발표)",
+     "rg": []
     },
     {
      "code": "PE-03",
@@ -5716,7 +6027,8 @@
        "Exports up 78% in first 20 days of September on robust chip shipments"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다.",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -5747,7 +6059,10 @@
        "일본·중국 황금연휴 온다…한국 인바운드도 손님맞이"
       ]
      ],
-     "note": "아고다 자체 숙박 검색 데이터 기반으로, 설문 표본 수는 기사에 명시되지 않았습니다."
+     "note": "아고다 자체 숙박 검색 데이터 기반으로, 설문 표본 수는 기사에 명시되지 않았습니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "CS-02",
@@ -5774,7 +6089,8 @@
        "\"결혼은? 연봉은?\"…추석 때 제일 듣기 싫은 말 따로 있었다 [트렌드+]"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 표본 1,000명(20~69세)·복수응답."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 표본 1,000명(20~69세)·복수응답.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -5805,7 +6121,8 @@
        "짧은 추석에도 공항 붐빈다…일평균 22만8천 명 '역대 최다'"
       ]
      ],
-     "primary": "1차 출처: 인천국제공항공사 추석 연휴 여객 전망(2026.09.22)"
+     "primary": "1차 출처: 인천국제공항공사 추석 연휴 여객 전망(2026.09.22)",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -5832,7 +6149,8 @@
        "청주공항, 전월 72%에서 80%대로…여객 30% 급증"
       ]
      ],
-     "primary": "1차 출처: 한국교통연구원 2026년 7월 항공통계"
+     "primary": "1차 출처: 한국교통연구원 2026년 7월 항공통계",
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -5859,7 +6177,10 @@
        "다롄, 세 항공사 나란히 90%대…탑승률 92%로 급등"
       ]
      ],
-     "primary": "1차 출처: 한국교통연구원 2026년 8월 항공통계"
+     "primary": "1차 출처: 한국교통연구원 2026년 8월 항공통계",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "AL-02",
@@ -5892,7 +6213,8 @@
        "세계 항공사 10위 오른 대한항공… 이코노미 좌석은 1위"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 대한항공 세부 부문 순위를 보강했습니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 대한항공 세부 부문 순위를 보강했습니다.",
+     "rg": []
     },
     {
      "code": "AL-03",
@@ -5918,6 +6240,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500444",
        "추석 앞두고 도쿄권 태풍 변수…275편 결항 뒤 상황은"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -5945,7 +6270,8 @@
        "하나證 \"대한항공, 유가 상승에도 실적 개선…목표가 4만1000원\""
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 증권사 추정치이며 확정 실적이 아닙니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 증권사 추정치이며 확정 실적이 아닙니다.",
+     "rg": []
     },
     {
      "code": "AL-05",
@@ -5972,7 +6298,8 @@
        "대한항공 라운지서 농심 라면 21종 맛본다…'K라면 체험공간' 확대"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다.",
+     "rg": []
     },
     {
      "code": "AL-06",
@@ -5999,7 +6326,8 @@
        "트리니티항공, 추석연휴 '24시간 특별수송대책본부' 운영"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다.",
+     "rg": []
     },
     {
      "code": "TT-01",
@@ -6025,7 +6353,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72184",
        "'모두투어-한노총 전국관광서비스노련' 업무협약"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -6056,7 +6385,8 @@
        "비슷한 연휴 동아시아, 여행지도 닮아가나?"
       ]
      ],
-     "note": "트립닷컴 그룹 자체 예약 데이터 기반이며, 도시별 순위 세부 수치는 원문 확인이 필요합니다."
+     "note": "트립닷컴 그룹 자체 예약 데이터 기반이며, 도시별 순위 세부 수치는 원문 확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -6086,7 +6416,8 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1102695",
        "마이리얼트립-대전관광공사, '대전빵축제' 연계 지역 관광 기획전 추진"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -6113,7 +6444,8 @@
        "놀유니버스, 트립닷컴 꺾고 9월 일일 이용자 수 1위 탈환"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 연합뉴스(네이버뉴스)판이며 네이버 접근이 차단돼 동일 사안의 파이낸셜뉴스판을 출처로 달았습니다. 발행 2026-09-21 09:07 KST로 이번 호 수집 구간 시작(9/21 10:00)보다 53분 이릅니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다. 팀 시트의 원문 링크는 연합뉴스(네이버뉴스)판이며 네이버 접근이 차단돼 동일 사안의 파이낸셜뉴스판을 출처로 달았습니다. 발행 2026-09-21 09:07 KST로 이번 호 수집 구간 시작(9/21 10:00)보다 53분 이릅니다.",
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -6150,7 +6482,11 @@
        "하나투어, 전문가 동행 '미 서부 NBA·NFL 직관' 테마 여행 상품 출시"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 NFL 상품(11월 28일 출발·8일)을 보강했습니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 NFL 상품(11월 28일 출발·8일)을 보강했습니다.",
+     "rg": [
+      "san-francisco",
+      "us-direct"
+     ]
     },
     {
      "code": "PK-02",
@@ -6176,7 +6512,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72149",
        "교원투어, 소규모 단체 패키지 라인업 확대"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-03",
@@ -6202,6 +6539,9 @@
        "http://www.ttlnews.com/news/articleView.html?idxno=3147255",
        "하나투어, 일본 여행 확대…가을 홋카이도·겨울 규슈 신상품 출시"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -6233,7 +6573,10 @@
        "포르투갈, 한국인 체류형 여행지로 부상"
       ]
      ],
-     "primary": "1차 출처: 포르투갈 관광청 TravelBI 통계 플랫폼"
+     "primary": "1차 출처: 포르투갈 관광청 TravelBI 통계 플랫폼",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "CD-02",
@@ -6267,6 +6610,10 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72189",
        "캘리포니아 함께 알릴 6인 찾는다"
       ]
+     ],
+     "rg": [
+      "san-francisco",
+      "us-direct"
      ]
     },
     {
@@ -6297,6 +6644,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72182",
        "2027년 축제로 만나는 '모로코'"
       ]
+     ],
+     "rg": [
+      "africa"
      ]
     },
     {
@@ -6323,6 +6673,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500420",
        "\"한국인 숙박 231%↑…2027년 직항 유치로 고치 문 연다\""
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -6353,6 +6706,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72173",
        "가고 싶을 정도로 풍성한 뉴욕의 연말"
       ]
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -6383,6 +6739,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72172",
        "하와이 관광청, '하와이 한국 독립영화제' 공식 후원"
       ]
+     ],
+     "rg": [
+      "hawaii"
      ]
     },
     {
@@ -6417,6 +6776,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72157",
        "에어프레미아, 삿포로 취항 기념 프로모션"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -6452,7 +6814,8 @@
        "에어프레미아, 스카이트랙스 어워즈 첫 선정…장거리 LCC TOP 10"
       ]
      ],
-     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다."
+     "note": "팀 수집 시트(Sep 23 탭) 대조로 추가한 건입니다.",
+     "rg": []
     },
     {
      "code": "AS-01",
@@ -6482,6 +6845,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72160",
        "롯데관광, 이집트 일주 패키지 출시"
       ]
+     ],
+     "rg": [
+      "africa"
      ]
     },
     {
@@ -6509,7 +6875,10 @@
        "Premium Economy lands in Kenya as Emirates upgrades Nairobi"
       ]
      ],
-     "note": "적용 편수·도입 시점 등 세부 사항은 매체 목록 단계에서만 확인했습니다. 상품 견적에 반영하기 전 에미레이트항공 공식 발표로 재확인이 필요합니다."
+     "note": "적용 편수·도입 시점 등 세부 사항은 매체 목록 단계에서만 확인했습니다. 상품 견적에 반영하기 전 에미레이트항공 공식 발표로 재확인이 필요합니다.",
+     "rg": [
+      "africa"
+     ]
     }
    ],
    "gap": {
@@ -6714,7 +7083,8 @@
        "10월 2일 원/달러 환율 1,350.60원...엔화·유로·위안화"
       ]
      ],
-     "note": "이번 호 환율은 open.er-api.com 호출이 도메인 접근 승인 미응답으로 실패해 매체 보도치를 썼습니다. 다른 호의 시장 중간환율과 기준이 다를 수 있어, 서울외국환중개 매매기준율로 교차 확인이 필요합니다."
+     "note": "이번 호 환율은 open.er-api.com 호출이 도메인 접근 승인 미응답으로 실패해 매체 보도치를 썼습니다. 다른 호의 시장 중간환율과 기준이 다를 수 있어, 서울외국환중개 매매기준율로 교차 확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -6742,7 +7112,8 @@
       ]
      ],
      "note": "속보 기사 기준 수치입니다. 근원물가·생활물가 세부 지표는 통계청 원문으로 보강이 필요합니다.",
-     "primary": "1차 출처: 통계청 「2026년 9월 소비자물가동향」(2026.10.02 발표)"
+     "primary": "1차 출처: 통계청 「2026년 9월 소비자물가동향」(2026.10.02 발표)",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -6773,7 +7144,8 @@
        "여름 휴가철 '여행·숙박' 관련 소비자상담 증가"
       ]
      ],
-     "note": "상담 유형 분포는 기사 발췌에 명시되지 않아 일반적 분쟁 유형으로 서술했습니다. 한국소비자원 원문 통계로 재확인이 필요합니다."
+     "note": "상담 유형 분포는 기사 발췌에 명시되지 않아 일반적 분쟁 유형으로 서술했습니다. 한국소비자원 원문 통계로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -6804,7 +7176,8 @@
        "대한항공·아시아나 통합 후유증"
       ]
      ],
-     "note": "직전 호(2026-W38) OB-02에서 심사관 기각 의견을 수록했습니다. 이번 건은 심의 절차 개시 단계로, 전원회의 결정은 아직 나오지 않았습니다."
+     "note": "직전 호(2026-W38) OB-02에서 심사관 기각 의견을 수록했습니다. 이번 건은 심의 절차 개시 단계로, 전원회의 결정은 아직 나오지 않았습니다.",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -6835,7 +7208,10 @@
        "지난해 한국-사이판 항공편 31.7% 급감"
       ]
      ],
-     "note": "감편의 기준 기간(연도)과 절대 편수는 기사 발췌에 명시되지 않았습니다. 마리아나관광청 자료로 재확인이 필요합니다."
+     "note": "감편의 기준 기간(연도)과 절대 편수는 기사 발췌에 명시되지 않았습니다. 마리아나관광청 자료로 재확인이 필요합니다.",
+     "rg": [
+      "guam-saipan"
+     ]
     },
     {
      "code": "AL-01",
@@ -6866,7 +7242,8 @@
        "트리니티항공, 가을·연말연시 해외 노선 예매 개편… 연계 제휴 서비스 강화"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사). 바르셀로나 노선 수치는 2026-W38 AL-01에서 확인한 값입니다."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사). 바르셀로나 노선 수치는 2026-W38 AL-01에서 확인한 값입니다.",
+     "rg": []
     },
     {
      "code": "AL-02",
@@ -6897,7 +7274,12 @@
        "아시아나, 일본·중국·동남아 마일리지 특별기 띄운다"
       ]
      ],
-     "note": "특별기 73편의 노선별 배분과 운항 기간은 기사 발췌에 명시되지 않았습니다. 마일리지 통합 수치는 2026-W38B AL-01에서 확인한 값입니다."
+     "note": "특별기 73편의 노선별 배분과 운항 기간은 기사 발췌에 명시되지 않았습니다. 마일리지 통합 수치는 2026-W38B AL-01에서 확인한 값입니다.",
+     "rg": [
+      "japan",
+      "greater-china",
+      "sea"
+     ]
     },
     {
      "code": "AL-03",
@@ -6928,7 +7310,10 @@
        "터키항공, 보잉 737 맥스 150대 도입"
       ]
      ],
-     "note": "계약 금액·인도 일정·확정 발주와 옵션 구분은 기사 발췌에 명시되지 않았습니다. 터키항공·보잉 공식 발표로 재확인이 필요합니다."
+     "note": "계약 금액·인도 일정·확정 발주와 옵션 구분은 기사 발췌에 명시되지 않았습니다. 터키항공·보잉 공식 발표로 재확인이 필요합니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "AL-04",
@@ -6958,6 +7343,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72235",
        "에어부산, 부산~치앙마이 취항"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -6989,7 +7377,10 @@
        "제주항공, 부산~구이린 운항 시작"
       ]
      ],
-     "note": "취항일과 운항 스케줄 세부는 기사 발췌에 명시되지 않았습니다. 8월 국제선 여객 수치는 2026-W37 OB-02에서 확인한 값입니다."
+     "note": "취항일과 운항 스케줄 세부는 기사 발췌에 명시되지 않았습니다. 8월 국제선 여객 수치는 2026-W37 OB-02에서 확인한 값입니다.",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "TT-01",
@@ -7020,7 +7411,10 @@
        "비욘드코리아, 늦가을 도쿄 미술관 특별전 연계 '동경 아트투어' 운용"
       ]
      ],
-     "note": "이번 호 Section 05에는 BSP 발권 상위 16개사 관련 건이 없습니다. 구간 내 상위사 기사는 하나투어 KCSI 1위·롯데관광 TTG 수상 등 수상 성격 3건과 대한항공·아시아나 CSR 1건뿐이어서 편성 기준(수상·CSR 제외)에 따라 모두 제외했습니다."
+     "note": "이번 호 Section 05에는 BSP 발권 상위 16개사 관련 건이 없습니다. 구간 내 상위사 기사는 하나투어 KCSI 1위·롯데관광 TTG 수상 등 수상 성격 3건과 대한항공·아시아나 CSR 1건뿐이어서 편성 기준(수상·CSR 제외)에 따라 모두 제외했습니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "TT-02",
@@ -7051,7 +7445,8 @@
        "이스타, '여행, 모두에게 쉬워지다' 캠페인 전개"
       ]
      ],
-     "note": "캠페인 세부 프로그램과 기간은 기사 발췌에 명시되지 않았습니다."
+     "note": "캠페인 세부 프로그램과 기간은 기사 발췌에 명시되지 않았습니다.",
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -7088,7 +7483,8 @@
        "에어비앤비 숙소, 네이버서 검색·비교 가능"
       ]
      ],
-     "note": "같은 주 에어비앤비 관련 2건을 1건으로 병합했습니다. 기능별 세부 사양은 기사 발췌에 명시되지 않았습니다. 부킹닷컴 수치는 2026-W37 CS-01에서 확인한 값입니다."
+     "note": "같은 주 에어비앤비 관련 2건을 1건으로 병합했습니다. 기능별 세부 사양은 기사 발췌에 명시되지 않았습니다. 부킹닷컴 수치는 2026-W37 CS-01에서 확인한 값입니다.",
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -7115,7 +7511,8 @@
        "트립스토어, 3만개 국내 숙소 예약 서비스 출시"
       ]
      ],
-     "note": "NOL 연동·통합 수치는 2026-W36 TT-04와 2026-W38B PL-03에서 확인한 값입니다."
+     "note": "NOL 연동·통합 수치는 2026-W36 TT-04와 2026-W38B PL-03에서 확인한 값입니다.",
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -7142,7 +7539,8 @@
        "한국판 'Grab' 탄생하나"
       ]
      ],
-     "note": "진행 중인 거래로 확정 사항이 아닙니다. 공개매수 규모·심사 주체는 기사 발췌에 명시되지 않았습니다."
+     "note": "진행 중인 거래로 확정 사항이 아닙니다. 공개매수 규모·심사 주체는 기사 발췌에 명시되지 않았습니다.",
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -7173,7 +7571,10 @@
        "모두투어, '2027 EUROPE 유럽감사제' 개최"
       ]
      ],
-     "note": "기획전 기간·할인 조건·대상 목적지 목록은 기사 발췌에 명시되지 않았습니다. 트래블 페스타 실적 수치는 2026-W38B CS-01에서 확인한 값입니다."
+     "note": "기획전 기간·할인 조건·대상 목적지 목록은 기사 발췌에 명시되지 않았습니다. 트래블 페스타 실적 수치는 2026-W38B CS-01에서 확인한 값입니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "PK-02",
@@ -7204,7 +7605,10 @@
        "노랑풍선, 디즈니랜드의 마법과 안락한 휴식 동시에…"
       ]
      ],
-     "note": "상품가·출발 기간·숙소 등급 세부는 기사 발췌에 명시되지 않았습니다. 호텔스닷컴 수치는 2026-W36 CS-01에서 확인한 값입니다."
+     "note": "상품가·출발 기간·숙소 등급 세부는 기사 발췌에 명시되지 않았습니다. 호텔스닷컴 수치는 2026-W36 CS-01에서 확인한 값입니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "PK-03",
@@ -7239,7 +7643,10 @@
        "한진트래블, 겨울 '북해도 4일' 상품 출시"
       ]
      ],
-     "note": "에어프레미아 삿포로 취항 스케줄은 2026-W38 AL-03에서 확인한 값입니다. 상품가·출발 기간은 기사 발췌에 명시되지 않았습니다."
+     "note": "에어프레미아 삿포로 취항 스케줄은 2026-W38 AL-03에서 확인한 값입니다. 상품가·출발 기간은 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "PK-04",
@@ -7270,7 +7677,10 @@
        "하나투어, 가을·겨울 일본 상품 라인업 확대"
       ]
      ],
-     "note": "직전 호(2026-W39) PK-03과 같은 상품 확대 흐름의 후속 보도입니다. 2분기 18% 증가 수치는 2026-W39 PK-03에서 확인한 값입니다."
+     "note": "직전 호(2026-W39) PK-03과 같은 상품 확대 흐름의 후속 보도입니다. 2분기 18% 증가 수치는 2026-W39 PK-03에서 확인한 값입니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "CD-01",
@@ -7301,7 +7711,10 @@
        "이탈리아, 새 여행 키워드 제시"
       ]
      ],
-     "note": "워크숍 참가 규모와 제시된 키워드 세부는 기사 발췌에 명시되지 않았습니다."
+     "note": "워크숍 참가 규모와 제시된 키워드 세부는 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "CD-02",
@@ -7332,7 +7745,10 @@
        "태국관광청, '서브컬처 경제' 전략 본격화"
       ]
      ],
-     "note": "태국 유치 목표·70개 주 전략은 2026-W37 CD-01, 2027년 '변화의 해' 선언은 2026-W35 CD-03에서 확인한 값입니다."
+     "note": "태국 유치 목표·70개 주 전략은 2026-W37 CD-01, 2027년 '변화의 해' 선언은 2026-W35 CD-03에서 확인한 값입니다.",
+     "rg": [
+      "sea"
+     ]
     },
     {
      "code": "CD-03",
@@ -7363,7 +7779,10 @@
        "마리아나, 취향 맞춤 여행 매력 더해"
       ]
      ],
-     "note": "태풍 명칭·피해 규모·복구 완료 예정 시점은 기사 발췌에 명시되지 않았습니다."
+     "note": "태풍 명칭·피해 규모·복구 완료 예정 시점은 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "guam-saipan"
+     ]
     },
     {
      "code": "CD-04",
@@ -7394,7 +7813,10 @@
        "필리핀 관광부, '제49회 해외이민투자박람회' 참가"
       ]
      ],
-     "note": "타일랜드 프리빌리지 건은 2026-W36 CD-04에서 확인한 값입니다. 박람회 개최 일정·참가 규모는 기사 발췌에 명시되지 않았습니다."
+     "note": "타일랜드 프리빌리지 건은 2026-W36 CD-04에서 확인한 값입니다. 박람회 개최 일정·참가 규모는 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "sea"
+     ]
     },
     {
      "code": "CW-01",
@@ -7431,7 +7853,10 @@
        "안달루시아 관광청, 한국 첫 로드쇼 성료"
       ]
      ],
-     "note": "같은 사안 2건을 1건으로 병합했습니다. TTL뉴스 인터뷰는 2026-10-05 00:39 KST 발행으로 이번 호 수집 구간(10/5 10:00 마감) 안입니다. 참가 셀러 수·바이어 수는 기사 발췌에 명시되지 않았습니다."
+     "note": "같은 사안 2건을 1건으로 병합했습니다. TTL뉴스 인터뷰는 2026-10-05 00:39 KST 발행으로 이번 호 수집 구간(10/5 10:00 마감) 안입니다. 참가 셀러 수·바이어 수는 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "spain"
+     ]
     },
     {
      "code": "CW-02",
@@ -7466,7 +7891,8 @@
        "알래스카항공, 공항부터 기내까지 프리미엄 여행 경험 확장"
       ]
      ],
-     "note": "오로라 서비스의 적용 노선·좌석 등급·개시 시점은 기사 발췌에 명시되지 않았습니다. 알래스카항공 공식 발표로 재확인이 필요합니다. 원월드 수상 건은 2026-W38B AL-05에서 확인한 값입니다."
+     "note": "오로라 서비스의 적용 노선·좌석 등급·개시 시점은 기사 발췌에 명시되지 않았습니다. 알래스카항공 공식 발표로 재확인이 필요합니다. 원월드 수상 건은 2026-W38B AL-05에서 확인한 값입니다.",
+     "rg": []
     },
     {
      "code": "AS-01",
@@ -7497,7 +7923,12 @@
        "LATAM Airlines Brazil Expands Europe, Africa Network"
       ]
      ],
-     "note": "발행일이 기사 목록에서 확인되지 않아 이번 수집 구간 내 보도로 추정해 수록했습니다. 확대 대상 노선·편수·적용 시점은 원문 확인이 필요합니다. 상파울루–케이프타운·쿠스코–상파울루 수치는 2026-W38 AS-01·AS-03에서 확인한 값입니다."
+     "note": "발행일이 기사 목록에서 확인되지 않아 이번 수집 구간 내 보도로 추정해 수록했습니다. 확대 대상 노선·편수·적용 시점은 원문 확인이 필요합니다. 상파울루–케이프타운·쿠스코–상파울루 수치는 2026-W38 AS-01·AS-03에서 확인한 값입니다.",
+     "rg": [
+      "europe",
+      "africa",
+      "latam"
+     ]
     },
     {
      "code": "AS-02",
@@ -7524,7 +7955,10 @@
        "Colombia's Wingo to Fly Bogotá–Río Hato Route in 2026"
       ]
      ],
-     "note": "발행일이 기사 목록에서 확인되지 않아 이번 수집 구간 내 보도로 추정해 수록했습니다. 운항 개시일·편수·기종은 원문 확인이 필요합니다. 아줄·LATAM 페루 수치는 2026-W38 AS-03에서 확인한 값입니다."
+     "note": "발행일이 기사 목록에서 확인되지 않아 이번 수집 구간 내 보도로 추정해 수록했습니다. 운항 개시일·편수·기종은 원문 확인이 필요합니다. 아줄·LATAM 페루 수치는 2026-W38 AS-03에서 확인한 값입니다.",
+     "rg": [
+      "latam"
+     ]
     }
    ],
    "gap": {
@@ -7741,7 +8175,8 @@
        "Korean won firms for fourth day despite broad dollar strength"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 원 기사에 '7월 1일 1,554.9원 대비 13.8% 하락'이라는 비교가 있으나, 본 리포트가 보유한 자체 환율 계열은 8월 30일 1,377.9원에서 시작해 1,554.9원을 교차 확인할 수 없습니다. 7월 비교 수치는 인용 전 서울외국환중개 매매기준율로 재확인해 주세요."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 원 기사에 '7월 1일 1,554.9원 대비 13.8% 하락'이라는 비교가 있으나, 본 리포트가 보유한 자체 환율 계열은 8월 30일 1,377.9원에서 시작해 1,554.9원을 교차 확인할 수 없습니다. 7월 비교 수치는 인용 전 서울외국환중개 매매기준율로 재확인해 주세요.",
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -7784,7 +8219,8 @@
        "지역관광 키운다면서…마이스 예산은 '뒷걸음'"
       ]
      ],
-     "note": "이번 구간에는 한국은행·통계청·국가데이터처의 신규 거시지표 발표가 없었습니다(9월 소비자심리지수 9월 23일 → 2026-W39, 9월 소비자물가 10월 2일 → 2026-W40). Section 01 두 번째 건은 편성 기준의 가계소득·금리 항목 대신 관광 경쟁력·정책 건으로 대체했습니다."
+     "note": "이번 구간에는 한국은행·통계청·국가데이터처의 신규 거시지표 발표가 없었습니다(9월 소비자심리지수 9월 23일 → 2026-W39, 9월 소비자물가 10월 2일 → 2026-W40). Section 01 두 번째 건은 편성 기준의 가계소득·금리 항목 대신 관광 경쟁력·정책 건으로 대체했습니다.",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -7821,7 +8257,10 @@
        "혼자 있고 싶다고요? 그럼 스웨덴으로 가세요"
       ]
      ],
-     "note": "조사 기관·표본 수가 기사에 명시되지 않았습니다. 9개국·41%·45%는 보도 기준 수치이며, 인용 전 스웨덴관광청 원 리포트 확인이 필요합니다."
+     "note": "조사 기관·표본 수가 기사에 명시되지 않았습니다. 9개국·41%·45%는 보도 기준 수치이며, 인용 전 스웨덴관광청 원 리포트 확인이 필요합니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "CS-02",
@@ -7862,7 +8301,8 @@
        "한눈에 보는 2027년 아시아의 미래 미식 트렌드"
       ]
      ],
-     "note": "표본 수는 기사에 명시되지 않았고 메리어트 자체 보고서 기반입니다. 트립닷컴 미식 검색 수치는 2026-W38 CS-02에서 확인한 값입니다."
+     "note": "표본 수는 기사에 명시되지 않았고 메리어트 자체 보고서 기반입니다. 트립닷컴 미식 검색 수치는 2026-W38 CS-02에서 확인한 값입니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -7892,7 +8332,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500520",
        "3분기 해외 패키지 여행 실적, 지역별 온도차 살벌"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -7939,7 +8380,8 @@
        "11월 국내선 유류할증료 다시 21.1% 급등"
       ]
      ],
-     "note": "국제선 27단계는 전망치이며 확정 공지가 아닙니다. 팀 수집 시트(Oct 09 탭)의 뉴데일리경제 건에 국내선 확정분 2건을 병합했습니다. 유류할증료표(fuel)는 EJ의 새 엑셀 제공 전까지 10월 값을 유지하는 규칙에 따라 갱신하지 않았습니다."
+     "note": "국제선 27단계는 전망치이며 확정 공지가 아닙니다. 팀 수집 시트(Oct 09 탭)의 뉴데일리경제 건에 국내선 확정분 2건을 병합했습니다. 유류할증료표(fuel)는 EJ의 새 엑셀 제공 전까지 10월 값을 유지하는 규칙에 따라 갱신하지 않았습니다.",
+     "rg": []
     },
     {
      "code": "OB-03",
@@ -7976,7 +8418,8 @@
        "노랑풍선, 11~12월 동계 패키지 예약 분석… 일본 50.5% 차지"
       ]
      ],
-     "note": "두 건 모두 각 사 자체 예약 데이터이며 설문이 아닙니다. 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다."
+     "note": "두 건 모두 각 사 자체 예약 데이터이며 설문이 아닙니다. 인용 시 데이터 출처를 함께 밝히는 것이 안전합니다.",
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -8015,7 +8458,10 @@
        "아시아나, 인천~시애틀 운휴…대한항공은 주 12회로 증편"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다.",
+     "rg": [
+      "us-direct"
+     ]
     },
     {
      "code": "AL-02",
@@ -8056,7 +8502,11 @@
        "양양 정기 국제선, 3년 7개월 만에 상하이로 다시 뜬다"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)의 이투데이 건에 양양–상하이 취항 확정 보도를 병합했습니다. 인천–LA 취항은 준비 단계로 확정 일정이 아닙니다."
+     "note": "팀 수집 시트(Oct 09 탭)의 이투데이 건에 양양–상하이 취항 확정 보도를 병합했습니다. 인천–LA 취항은 준비 단계로 확정 일정이 아닙니다.",
+     "rg": [
+      "us-direct",
+      "greater-china"
+     ]
     },
     {
      "code": "AL-03",
@@ -8099,7 +8549,8 @@
        "국적 LCC, 장거리 노선·프리미엄 서비스 확대"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 팀 시트는 이 건을 Consumer Sentiment로 분류했으나, 편성 기준상 항공사 기단·좌석 등급 변화이므로 Section 04로 옮겼습니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 팀 시트는 이 건을 Consumer Sentiment로 분류했으나, 편성 기준상 항공사 기단·좌석 등급 변화이므로 Section 04로 옮겼습니다.",
+     "rg": []
     },
     {
      "code": "AL-04",
@@ -8130,7 +8581,8 @@
        "트리니티항공, 에바항공과 인터라인 협력"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사). 바르셀로나 노선 수치는 2026-W38 AL-01에서 확인한 값입니다. 적용 노선·시점은 기사 발췌에 명시되지 않았습니다."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명입니다(동일 회사). 바르셀로나 노선 수치는 2026-W38 AL-01에서 확인한 값입니다. 적용 노선·시점은 기사 발췌에 명시되지 않았습니다.",
+     "rg": []
     },
     {
      "code": "AL-05",
@@ -8161,7 +8613,10 @@
        "터키항공, 9월 여객 900만 명 수송"
       ]
      ],
-     "note": "보잉 737 맥스 150대 발주 건은 2026-W40 AL-03에서 확인한 값입니다."
+     "note": "보잉 737 맥스 150대 발주 건은 2026-W40 AL-03에서 확인한 값입니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "TT-01",
@@ -8188,7 +8643,8 @@
        "단축 근무하고 기본급 10% 감축한 OTA 또 나왔다"
       ]
      ],
-     "note": "발행 2026-10-02로 직전 호(2026-W40, 9/28~10/5) 구간에 속하지만 그 호에서 누락됐고, 팀 수집 시트(Oct 09 탭)에 포함돼 있어 날짜를 명시하고 이번 호에 수록했습니다. BSP 발권 순위·금액은 2026년 1분기 기준입니다."
+     "note": "발행 2026-10-02로 직전 호(2026-W40, 9/28~10/5) 구간에 속하지만 그 호에서 누락됐고, 팀 수집 시트(Oct 09 탭)에 포함돼 있어 날짜를 명시하고 이번 호에 수록했습니다. BSP 발권 순위·금액은 2026년 1분기 기준입니다.",
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -8219,7 +8675,8 @@
        "AI 쓰는 여행사에서 'AI로 일하는' 여행사로"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 팀 시트는 Consumer Sentiment로 분류했으나 표본이 명기된 소비자 조사가 아니라 대형사 운영 전략 건이므로 Section 05로 옮겼습니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 팀 시트는 Consumer Sentiment로 분류했으나 표본이 명기된 소비자 조사가 아니라 대형사 운영 전략 건이므로 Section 05로 옮겼습니다.",
+     "rg": []
     },
     {
      "code": "TT-03",
@@ -8252,7 +8709,8 @@
        "교원투어, B2B여행시장 본격 공략한다"
       ]
      ],
-     "note": "교원투어 소규모 단체 패키지 확대 건은 2026-W39 PK-02에서 확인한 값입니다. 세계여행신문 목록 페이지에 기사별 고유 URL이 노출되지 않아 목록 URL을 달았습니다."
+     "note": "교원투어 소규모 단체 패키지 확대 건은 2026-W39 PK-02에서 확인한 값입니다. 세계여행신문 목록 페이지에 기사별 고유 URL이 노출되지 않아 목록 URL을 달았습니다.",
+     "rg": []
     },
     {
      "code": "TT-04",
@@ -8282,7 +8740,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500494",
        "'통합 대한항공' 임박…여행업계는 업무 부담·거래 조건에 촉각"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -8317,7 +8776,11 @@
        "놀유니버스 NOL, 레일 유럽·플릭스버스 연동"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건이며, 시트가 제공한 링크는 네이버뉴스판입니다. 네이버 접근이 차단돼(SITE_BLOCKED) 링크와 발행일을 독립 확인하지 못했고, 내용은 팀 시트 기재 기준입니다. 인용 전 놀유니버스 뉴스룸(nol-universe.com/ko/newsroom) 확인을 권합니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건이며, 시트가 제공한 링크는 네이버뉴스판입니다. 네이버 접근이 차단돼(SITE_BLOCKED) 링크와 발행일을 독립 확인하지 못했고, 내용은 팀 시트 기재 기준입니다. 인용 전 놀유니버스 뉴스룸(nol-universe.com/ko/newsroom) 확인을 권합니다.",
+     "rg": [
+      "us",
+      "europe"
+     ]
     },
     {
      "code": "PL-02",
@@ -8348,7 +8811,8 @@
        "마이리얼트립, 자체 eSIM 브랜드 'Mysim' 출시"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다.",
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -8379,7 +8843,8 @@
        "OTA 다크패턴 규제 본격화"
       ]
      ],
-     "note": "가이드라인 시행 시점과 제재 수준은 기사 발췌에 명시되지 않았습니다. 공정거래위원회 원문으로 재확인이 필요합니다."
+     "note": "가이드라인 시행 시점과 제재 수준은 기사 발췌에 명시되지 않았습니다. 공정거래위원회 원문으로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -8420,7 +8885,10 @@
        "여행업계, '런트립' 수요 공략 — 호놀룰루 마라톤 상품"
       ]
      ],
-     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 상품가와 잔여 좌석은 기사에 명시되지 않았습니다. 네이버뉴스 링크는 팀 시트 제공분이며 네이버 접근 차단으로 독립 확인하지 못했습니다."
+     "note": "팀 수집 시트(Oct 09 탭)에서 받은 건입니다. 상품가와 잔여 좌석은 기사에 명시되지 않았습니다. 네이버뉴스 링크는 팀 시트 제공분이며 네이버 접근 차단으로 독립 확인하지 못했습니다.",
+     "rg": [
+      "hawaii"
+     ]
     },
     {
      "code": "PK-02",
@@ -8447,7 +8915,10 @@
        "하나투어, 알펜루트 '도야마 직항 전세기' 운영"
       ]
      ],
-     "note": "전세기 투입 항공사·편수·상품가는 기사 발췌에 명시되지 않았습니다. 가을 홋카이도·겨울 규슈 라인업은 2026-W39 PK-03·2026-W40 PK-04에서 확인한 값입니다."
+     "note": "전세기 투입 항공사·편수·상품가는 기사 발췌에 명시되지 않았습니다. 가을 홋카이도·겨울 규슈 라인업은 2026-W39 PK-03·2026-W40 PK-04에서 확인한 값입니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "PK-03",
@@ -8484,7 +8955,10 @@
        "한진, '헬로 잭슨' 동행 저장성 4일 여행 선보여"
       ]
      ],
-     "note": "같은 사업자의 중국 신상품 2건을 1건으로 병합했습니다. 상품가는 두 기사 모두 명시되지 않았습니다."
+     "note": "같은 사업자의 중국 신상품 2건을 1건으로 병합했습니다. 상품가는 두 기사 모두 명시되지 않았습니다.",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "PK-04",
@@ -8515,7 +8989,10 @@
        "팜투어, 2027년 몰디브 신혼여행 키워드로 'MAR' 제시"
       ]
      ],
-     "note": "리조트 3곳의 실명과 프로모션 조건은 기사 발췌에 명시되지 않았습니다. 팜투어 하와이 아웃리거 허니문 건은 2026-W37 CW-02에서 확인한 값입니다."
+     "note": "리조트 3곳의 실명과 프로모션 조건은 기사 발췌에 명시되지 않았습니다. 팜투어 하와이 아웃리거 허니문 건은 2026-W37 CW-02에서 확인한 값입니다.",
+     "rg": [
+      "other"
+     ]
     },
     {
      "code": "CD-01",
@@ -8550,7 +9027,10 @@
        "홍콩관광청, 국내 전문 바텐더 연계 미식·나이트라이프 투어 운용"
       ]
      ],
-     "note": "투어 운영 기간·참가 규모는 기사 발췌에 명시되지 않았습니다. 라스베가스 미쉐린 24곳은 2026-W35 TT-02에서 확인한 값입니다."
+     "note": "투어 운영 기간·참가 규모는 기사 발췌에 명시되지 않았습니다. 라스베가스 미쉐린 24곳은 2026-W35 TT-02에서 확인한 값입니다.",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "CD-02",
@@ -8587,7 +9067,10 @@
        "이탈리아, 새 여행 키워드 제시"
       ]
      ],
-     "note": "이탈리아관광청 B2B 워크숍 건은 2026-W40 CD-01에서 수록한 기사로, 이번 호에서는 배경으로만 인용했습니다."
+     "note": "이탈리아관광청 B2B 워크숍 건은 2026-W40 CD-01에서 수록한 기사로, 이번 호에서는 배경으로만 인용했습니다.",
+     "rg": [
+      "europe"
+     ]
     },
     {
      "code": "CD-03",
@@ -8618,7 +9101,10 @@
        "일본 JR패스 7일권 3,000엔↑…지방 숙박세도 추가"
       ]
      ],
-     "note": "일본 출국세 인상 건은 2026-W35 CD-04에서 확인한 값입니다. 숙박세를 징수하는 지역 목록은 기사 발췌에 명시되지 않았습니다."
+     "note": "일본 출국세 인상 건은 2026-W35 CD-04에서 확인한 값입니다. 숙박세를 징수하는 지역 목록은 기사 발췌에 명시되지 않았습니다.",
+     "rg": [
+      "japan"
+     ]
     },
     {
      "code": "CW-01",
@@ -8653,7 +9139,10 @@
        "에어타히티누이, 내년부터 연중 운항한다"
       ]
      ],
-     "note": "전환 시점·노선별 편수·투입 기재가 목록 단계에서 확인되지 않았습니다. 상품 설계에 반영하기 전 에어 타히티 누이 또는 한국 GSA 공식 발표로 재확인이 필요합니다."
+     "note": "전환 시점·노선별 편수·투입 기재가 목록 단계에서 확인되지 않았습니다. 상품 설계에 반영하기 전 에어 타히티 누이 또는 한국 GSA 공식 발표로 재확인이 필요합니다.",
+     "rg": [
+      "tahiti"
+     ]
     },
     {
      "code": "CW-02",
@@ -8684,7 +9173,11 @@
        "아웃리거, 대한항공과 공동 프로모션"
       ]
      ],
-     "note": "프로모션 기간·대상 호텔 목록·예약 조건은 기사 발췌에 명시되지 않았습니다. 플레이버스 오브 와이키키 건은 2026-W38B CW-01에서 확인한 값입니다."
+     "note": "프로모션 기간·대상 호텔 목록·예약 조건은 기사 발췌에 명시되지 않았습니다. 플레이버스 오브 와이키키 건은 2026-W38B CW-01에서 확인한 값입니다.",
+     "rg": [
+      "hawaii",
+      "sea"
+     ]
     },
     {
      "code": "CW-03",
@@ -8723,7 +9216,10 @@
        "에어프레미아, 국적사 노선 점유율 20% 넘어"
       ]
      ],
-     "note": "점유율 산정 기간과 기준(여객 수·공급석)은 기사 발췌에 명시되지 않았습니다. 정시율 89.2%는 2026-W37 AL-06, 삿포로 취항은 2026-W38 AL-03, VIG파트너스 인수 추진은 2026-W38B CW-02에서 확인한 값입니다."
+     "note": "점유율 산정 기간과 기준(여객 수·공급석)은 기사 발췌에 명시되지 않았습니다. 정시율 89.2%는 2026-W37 AL-06, 삿포로 취항은 2026-W38 AL-03, VIG파트너스 인수 추진은 2026-W38B CW-02에서 확인한 값입니다.",
+     "rg": [
+      "us-direct"
+     ]
     },
     {
      "code": "CW-04",
@@ -8751,7 +9247,10 @@
       ]
      ],
      "primary": "1차 출처: 한국교통연구원 2026년 7월 항공통계",
-     "note": "유나이티드 인천–뉴어크 취항 및 첫 편 257석 만석은 2026-W37 AL-02에서 확인한 값입니다."
+     "note": "유나이티드 인천–뉴어크 취항 및 첫 편 257석 만석은 2026-W37 AL-02에서 확인한 값입니다.",
+     "rg": [
+      "new-york"
+     ]
     },
     {
      "code": "AS-01",
@@ -8778,7 +9277,10 @@
        "Kenya Airways financing secures $350m fleet revival"
       ]
      ],
-     "note": "금융 구조·대주단·도입 기재와 시점은 목록 단계에서만 확인했습니다. 본문 발췌가 노출되지 않아 제목 기준 수치($350m)만 수록했습니다. 에미레이트 나이로비 프리미엄 이코노미 건은 2026-W39 AS-02에서 확인한 값입니다."
+     "note": "금융 구조·대주단·도입 기재와 시점은 목록 단계에서만 확인했습니다. 본문 발췌가 노출되지 않아 제목 기준 수치($350m)만 수록했습니다. 에미레이트 나이로비 프리미엄 이코노미 건은 2026-W39 AS-02에서 확인한 값입니다.",
+     "rg": [
+      "africa"
+     ]
     },
     {
      "code": "AS-02",
@@ -8805,7 +9307,10 @@
        "Routes & Networks Latest: Rolling Daily Updates (W/C Oct. 5, 2026)"
       ]
      ],
-     "note": "하나투어 제우스 남아공 12일 건은 2026-W38 AS-02, 한진트래블 카이로 전세기 건은 2026-W38B AS-01에서 확인한 값입니다."
+     "note": "하나투어 제우스 남아공 12일 건은 2026-W38 AS-02, 한진트래블 카이로 전세기 건은 2026-W38B AS-01에서 확인한 값입니다.",
+     "rg": [
+      "africa"
+     ]
     },
     {
      "code": "AS-03",
@@ -8832,7 +9337,10 @@
        "Routes & Networks Latest: Rolling Daily Updates (W/C Oct. 5, 2026)"
       ]
      ],
-     "note": "아라젯 푼타카나–과야킬은 같은 Aviation Week 주차 업데이트에서 확인한 재개 건(주 2회, 푼타카나 출발 월·금)입니다."
+     "note": "아라젯 푼타카나–과야킬은 같은 Aviation Week 주차 업데이트에서 확인한 재개 건(주 2회, 푼타카나 출발 월·금)입니다.",
+     "rg": [
+      "latam"
+     ]
     }
    ],
    "gap": {
@@ -8994,7 +9502,8 @@
        "전국 일반호텔, 가업상속공제대상 제외 논란"
       ]
      ],
-     "note": "이번 주 Section 01은 환율 관련 보도를 확보하지 못해 1건으로 편성했습니다. 환율 지표도 API 접근 실패로 직전 값을 유지했으니 사람 확인이 필요합니다."
+     "note": "이번 주 Section 01은 환율 관련 보도를 확보하지 못해 1건으로 편성했습니다. 환율 지표도 API 접근 실패로 직전 값을 유지했으니 사람 확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -9026,7 +9535,8 @@
        "https://www.travie.com/news/articleView.html?idxno=56098",
        "키워드로 정리한 2027년 여행 트렌드 보고서"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CS-02",
@@ -9052,7 +9562,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72371",
        "해외 호텔 검색량 여름 대비 34% 상승"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -9091,7 +9602,8 @@
        "11월 국제선 유류할증료 27단계로 껑충… 미주 편도 40만8100원"
       ]
      ],
-     "note": "발행일이 피드에서 확정되지 않아 10월 15일로 추정 표기했습니다. 단계·금액은 대한항공·아시아나 공식 고지로 재확인이 필요합니다."
+     "note": "발행일이 피드에서 확정되지 않아 10월 15일로 추정 표기했습니다. 단계·금액은 대한항공·아시아나 공식 고지로 재확인이 필요합니다.",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -9123,7 +9635,8 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=256239",
        "모두투어, 12월 해외여행 예약 138% 급증…동남아 비중 1위"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-03",
@@ -9149,7 +9662,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72336",
        "중위권 여행사 동계 시즌 예약 보니 내년 보인다"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-01",
@@ -9179,7 +9693,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500570",
        "대한항공 분기 매출 첫 5조 원…방한·환승 수요가 견인"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-02",
@@ -9205,6 +9720,10 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72355",
        "에어프레미아, 미 서부 노선 탑승률 보니..."
       ]
+     ],
+     "rg": [
+      "san-francisco",
+      "us-direct"
      ]
     },
     {
@@ -9232,7 +9751,10 @@
        "'트리니티항공-에바항공' 인터라인 협력"
       ]
      ],
-     "note": "트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다."
+     "note": "트리니티항공은 티웨이항공의 변경된 사명으로 동일 회사입니다.",
+     "rg": [
+      "greater-china"
+     ]
     },
     {
      "code": "AL-04",
@@ -9258,6 +9780,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72363",
        "주 3회로 시작한 LOT, 10년 만에 유럽 관문으로"
       ]
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -9285,7 +9810,8 @@
        "9월 BSP 4825억원…전년, 전월보다 30%나 줄었다"
       ]
      ],
-     "note": "BSP 발권 상위사 전반을 다룬 건으로 Section 05 1순위 기준에 해당합니다. 하나투어·모두투어 쏠림 없이 놀유니버스·마이리얼트립·트립닷컴코리아 수치가 모두 포함돼 있습니다."
+     "note": "BSP 발권 상위사 전반을 다룬 건으로 Section 05 1순위 기준에 해당합니다. 하나투어·모두투어 쏠림 없이 놀유니버스·마이리얼트립·트립닷컴코리아 수치가 모두 포함돼 있습니다.",
+     "rg": []
     },
     {
      "code": "TT-02",
@@ -9311,7 +9837,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72330",
        "'하나투어-하나금융그룹동우회' 업무협약"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-03",
@@ -9337,7 +9864,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72344",
        "호텔패스, 여행사 고객 대상 'FAMILY 이벤트' 실시"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -9367,7 +9895,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500567",
        "12월 해외여행 예약 어디로 몰렸나…일본 제친 1위는? [주간 여행산업 동향]"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -9393,7 +9922,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72341",
        "트립비토즈, 호텔 운영 지원 '파트너 서비스' 오픈"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -9427,6 +9957,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72368",
        "롯데관광, 타히티 럭셔리 크루즈 패키지 출시"
       ]
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -9457,6 +9990,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72351",
        "모두투어 하이클래스, 북해도 테마상품 출시"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -9487,6 +10023,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72342",
        "하나투어 제우스월드, '오베르주' 에어텔 선봬"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -9519,6 +10058,9 @@
        "https://www.discoverynews.kr/news/articleView.html?idxno=1104077",
        "노랑풍선, 인천~연길 대한항공 노선 연계 백두산·연변 지역 관광 일정 운용"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -9551,6 +10093,9 @@
        "https://www.gtn.co.kr/home/news/news_view.asp?news_seq=83151",
        "괌정부관광청, 여행업계 교류 및 협력강화"
       ]
+     ],
+     "rg": [
+      "guam-saipan"
      ]
     },
     {
@@ -9587,6 +10132,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72328",
        "홍콩…글로벌 미식 도시 위상 빛내"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -9613,6 +10161,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72353",
        "태국, '방콕 아트 비엔날레 2026' 조명"
       ]
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -9656,7 +10207,10 @@
        "미국관광청, 청장 겸 CEO 직무대행 임명"
       ]
      ],
-     "note": "인사 건은 통상 제외 대상이나, 6개 계정 중 4개의 상위 조직 수장 교체여서 Section 09 기준으로 채택했습니다."
+     "note": "인사 건은 통상 제외 대상이나, 6개 계정 중 4개의 상위 조직 수장 교체여서 Section 09 기준으로 채택했습니다.",
+     "rg": [
+      "us"
+     ]
     },
     {
      "code": "CW-02",
@@ -9704,6 +10258,9 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72197",
        "미국, 특별한 경험 더한 럭셔리 여행"
       ]
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -9734,7 +10291,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72367",
        "알래스카항공, 기내식 메뉴 새롭게 선보여"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AS-01",
@@ -9761,7 +10319,10 @@
        "Routes & Networks Latest: Rolling Daily Updates (W/C Oct. 12, 2026)"
       ]
      ],
-     "note": "편수·기재·운항 개시일은 원 업데이트에 명시되지 않았습니다."
+     "note": "편수·기재·운항 개시일은 원 업데이트에 명시되지 않았습니다.",
+     "rg": [
+      "latam"
+     ]
     },
     {
      "code": "AS-02",
@@ -9788,7 +10349,10 @@
        "Routes & Networks Latest: Rolling Daily Updates (W/C Oct. 12, 2026)"
       ]
      ],
-     "note": "기재·좌석수는 원 업데이트에 명시되지 않았습니다."
+     "note": "기재·좌석수는 원 업데이트에 명시되지 않았습니다.",
+     "rg": [
+      "africa"
+     ]
     }
    ],
    "gap": {
@@ -10045,7 +10609,8 @@
        "환율, 달러 강세에 닷새 만에 반등…6.0원 오른 1,336.7원"
       ]
      ],
-     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목·발췌와 open.er-api.com 값으로 작성했습니다."
+     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목·발췌와 open.er-api.com 값으로 작성했습니다.",
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -10077,7 +10642,8 @@
        "https://www.yna.co.kr/view/AKR20261114008200072",
        "국제유가, 공급 과잉 전망 속 혼조 마감…WTI 0.2%↓"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -10108,7 +10674,8 @@
        "비자, 프리미엄 여행·소비 트렌드 주목"
       ]
      ],
-     "note": "데이터 출처(비자 결제 데이터)는 명시됐으나 표본 규모와 75% 증가의 기간은 기사에 없습니다."
+     "note": "데이터 출처(비자 결제 데이터)는 명시됐으나 표본 규모와 75% 증가의 기간은 기사에 없습니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -10134,7 +10701,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72631",
        "10월 항공 '국제-국내' 수요 양극화 뚜렷"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -10164,6 +10732,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500676",
        "한중 무비자 연말 동시 만료…연장 여부는 ‘아직’"
       ]
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -10194,6 +10765,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500722",
        "[인천공항 탑승률 통계] 괌 여객 24%↓…탑승률 47%대로 급락"
       ]
+     ],
+     "rg": [
+      "guam-saipan"
      ]
     },
     {
@@ -10230,6 +10804,9 @@
        "c": "american-airlines",
        "s": "D"
       }
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -10291,6 +10868,9 @@
        "c": "american-airlines",
        "s": "B"
       }
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -10323,7 +10903,8 @@
        "c": "american-airlines",
        "s": "D"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-04",
@@ -10363,7 +10944,8 @@
        "c": "halekulani-okinawa",
        "s": "B"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AL-05",
@@ -10395,6 +10977,9 @@
        "c": "spain",
        "s": "D"
       }
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -10433,6 +11018,9 @@
        "c": "regal-hk",
        "s": "B"
       }
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -10478,7 +11066,8 @@
        "c": "ascott-indonesia",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -10519,7 +11108,8 @@
        "c": "azul",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -10565,7 +11155,8 @@
        "c": "azul",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -10605,6 +11196,9 @@
        "c": "halekulani-okinawa",
        "s": "A"
       }
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -10631,7 +11225,8 @@
        "https://www.traveldaily.co.kr/news/articleView.html?idxno=72645",
        "스카이스캐너, ‘LG Travel+’ 연동"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -10667,7 +11262,8 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500707",
        "첫 단독 전세선 운항 마치고 내년에는 두 번 띄운다"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-02",
@@ -10704,6 +11300,9 @@
        "c": "tahiti",
        "s": "C"
       }
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -10742,6 +11341,9 @@
        "c": "ascott-vietnam",
        "s": "D"
       }
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -10795,6 +11397,9 @@
        "c": "american-airlines",
        "s": "A"
       }
+     ],
+     "rg": [
+      "us-other"
      ]
     },
     {
@@ -10827,6 +11432,9 @@
        "c": "ascott-indonesia",
        "s": "D"
       }
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -10879,6 +11487,9 @@
        "c": "halekulani-okinawa",
        "s": "D"
       }
+     ],
+     "rg": [
+      "guam-saipan"
      ]
     },
     {
@@ -10915,6 +11526,9 @@
        "https://www.traveltimes.co.kr/news/articleView.html?idxno=500696",
        "아제르바이잔, 무비자로 갈 수 있게 됐다…직항 개설도 추진"
       ]
+     ],
+     "rg": [
+      "other"
      ]
     },
     {
@@ -10948,6 +11562,9 @@
        "c": "regal-hk",
        "s": "A"
       }
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -10989,6 +11606,9 @@
        "c": "spain",
        "s": "D"
       }
+     ],
+     "rg": [
+      "europe"
      ]
     },
     {
@@ -11045,6 +11665,10 @@
        "c": "american-airlines",
        "s": "D"
       }
+     ],
+     "rg": [
+      "us",
+      "greater-china"
      ]
     },
     {
@@ -11102,6 +11726,11 @@
        "c": "renaissance-honolulu",
        "s": "D"
       }
+     ],
+     "rg": [
+      "hawaii",
+      "new-york",
+      "las-vegas"
      ]
     },
     {
@@ -11159,7 +11788,8 @@
        "c": "ascott-vietnam",
        "s": "D"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "AS-01",
@@ -11191,6 +11821,9 @@
        "c": "azul",
        "s": "D"
       }
+     ],
+     "rg": [
+      "latam"
      ]
     },
     {
@@ -11227,6 +11860,9 @@
        "c": "azul",
        "s": "D"
       }
+     ],
+     "rg": [
+      "latam"
      ]
     },
     {
@@ -11266,6 +11902,9 @@
        "c": "airlink",
        "s": "E"
       }
+     ],
+     "rg": [
+      "africa"
      ]
     },
     {
@@ -11299,6 +11938,9 @@
        "c": "airlink",
        "s": "A"
       }
+     ],
+     "rg": [
+      "africa"
      ]
     }
    ],
@@ -11533,7 +12175,8 @@
        "달러 19개월만에 최고치 또 경신…환율 1,330원대 후반으로 상승"
       ]
      ],
-     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목과 open.er-api.com 값으로 작성했습니다."
+     "note": "연합뉴스 본문은 열람이 막혀 RSS 제목과 open.er-api.com 값으로 작성했습니다.",
+     "rg": []
     },
     {
      "code": "PE-02",
@@ -11559,7 +12202,8 @@
        "https://www.newsis.com/view/NISX20261121_0003877515",
        "국제 유가 3주 연속 주간 하락세"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "CS-01",
@@ -11592,7 +12236,8 @@
        "할리우드 너머, 진짜 ‘L.A’는 동네에 있다"
       ]
      ],
-     "note": "표본 1,000명은 스카이스캐너 조사 기준입니다. 아고다 조사의 표본 수는 기사에 없습니다."
+     "note": "표본 1,000명은 스카이스캐너 조사 기준입니다. 아고다 조사의 표본 수는 기사에 없습니다.",
+     "rg": []
     },
     {
      "code": "OB-01",
@@ -11635,7 +12280,8 @@
        "내년 초 장거리 상품, 유류할증료 인하에 기대감↑"
       ]
      ],
-     "note": "샌프란시스코·스페인·하와이 구간 금액은 유류할증료 탭의 12월 대한항공 구간표 값입니다. 아시아나 12월 금액은 기사에 없습니다."
+     "note": "샌프란시스코·스페인·하와이 구간 금액은 유류할증료 탭의 12월 대한항공 구간표 값입니다. 아시아나 12월 금액은 기사에 없습니다.",
+     "rg": []
     },
     {
      "code": "OB-02",
@@ -11671,6 +12317,9 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=259208",
        "제주항공, 1~10월 탑승객 1132만명…국적 LCC 1위"
       ]
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -11707,6 +12356,9 @@
        "c": "american-airlines",
        "s": "D"
       }
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -11766,6 +12418,9 @@
        "c": "american-airlines",
        "s": "B"
       }
+     ],
+     "rg": [
+      "us"
      ]
     },
     {
@@ -11824,6 +12479,11 @@
        "c": "american-airlines",
        "s": "D"
       }
+     ],
+     "rg": [
+      "us-direct",
+      "europe",
+      "middle-east"
      ]
     },
     {
@@ -11877,7 +12537,8 @@
        "c": "ascott-indonesia",
        "s": "B"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "TT-01",
@@ -11929,6 +12590,9 @@
        "c": "halekulani-okinawa",
        "s": "C"
       }
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -11976,7 +12640,8 @@
        "c": "azul",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-01",
@@ -12029,7 +12694,8 @@
        "c": "azul",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-02",
@@ -12067,7 +12733,8 @@
        "c": "ascott-indonesia",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PL-03",
@@ -12125,6 +12792,10 @@
        "c": "regal-hk",
        "s": "D"
       }
+     ],
+     "rg": [
+      "guam-saipan",
+      "greater-china"
      ]
     },
     {
@@ -12173,7 +12844,8 @@
        "c": "halekulani-okinawa",
        "s": "C"
       }
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-01",
@@ -12211,7 +12883,8 @@
        "https://www.insightkorea.co.kr/news/articleView.html?idxno=259436",
        "롯데관광개발, 코스타 크루즈 한국 독점 판매권 확보"
       ]
-     ]
+     ],
+     "rg": []
     },
     {
      "code": "PK-02",
@@ -12248,6 +12921,9 @@
        "c": "tahiti",
        "s": "C"
       }
+     ],
+     "rg": [
+      "tahiti"
      ]
     },
     {
@@ -12281,7 +12957,11 @@
        "백두산부터 블라디보스토크까지 7일 패키지여행 등장"
       ]
      ],
-     "note": "출발일·가격은 기사에 없습니다. TTL뉴스 제목은 7일, 트래블데일리 본문은 6일로 표기해 트래블데일리 기준으로 썼습니다."
+     "note": "출발일·가격은 기사에 없습니다. TTL뉴스 제목은 7일, 트래블데일리 본문은 6일로 표기해 트래블데일리 기준으로 썼습니다.",
+     "rg": [
+      "greater-china",
+      "other"
+     ]
     },
     {
      "code": "CD-01",
@@ -12317,6 +12997,9 @@
        "c": "mandarin-oriental",
        "s": "A"
       }
+     ],
+     "rg": [
+      "greater-china"
      ]
     },
     {
@@ -12349,6 +13032,9 @@
        "http://www.ttlnews.com/news/articleView.html?idxno=3163532",
        "다시 열린 '젖과 꿀의 땅' 이스라엘, 한국인 관광객 위한 전방위 지원 발표"
       ]
+     ],
+     "rg": [
+      "middle-east"
      ]
     },
     {
@@ -12392,6 +13078,9 @@
        "c": "las-vegas",
        "s": "D"
       }
+     ],
+     "rg": [
+      "us-other"
      ]
     },
     {
@@ -12441,6 +13130,9 @@
        "c": "ascott-vietnam",
        "s": "D"
       }
+     ],
+     "rg": [
+      "sea"
      ]
     },
     {
@@ -12485,6 +13177,9 @@
        "c": "new-york",
        "s": "E"
       }
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -12533,6 +13228,9 @@
        "c": "american-airlines",
        "s": "A"
       }
+     ],
+     "rg": [
+      "new-york"
      ]
     },
     {
@@ -12590,6 +13288,10 @@
        "c": "las-vegas",
        "s": "D"
       }
+     ],
+     "rg": [
+      "san-francisco",
+      "us-direct"
      ]
     },
     {
@@ -12627,6 +13329,9 @@
        "c": "renaissance-honolulu",
        "s": "B"
       }
+     ],
+     "rg": [
+      "hawaii"
      ]
     },
     {
@@ -12664,6 +13369,9 @@
        "c": "hawaii",
        "s": "D"
       }
+     ],
+     "rg": [
+      "japan"
      ]
     },
     {
@@ -12701,6 +13409,9 @@
        "c": "airlink",
        "s": "A"
       }
+     ],
+     "rg": [
+      "africa"
      ]
     },
     {
@@ -12727,6 +13438,11 @@
        "https://aviationweek.com/air-transport/airports-networks/routes-networks-latest-rolling-daily-updates-wc-nov-16-2026",
        "Routes & Networks Latest: Rolling Daily Updates (W/C Nov. 16, 2026)"
       ]
+     ],
+     "rg": [
+      "africa",
+      "europe",
+      "middle-east"
      ]
     },
     {
@@ -12763,6 +13479,9 @@
        "c": "airlink",
        "s": "A"
       }
+     ],
+     "rg": [
+      "africa"
      ]
     }
    ],
@@ -14635,5 +15354,115 @@
  "monthlyNotes": {},
  "outenx": {
   "호텔앤레스토랑": "Hotel & Restaurant"
- }
+ },
+ "regions": [
+  {
+   "id": "us",
+   "ko": "미국",
+   "en": "United States"
+  },
+  {
+   "id": "hawaii",
+   "ko": "하와이",
+   "en": "Hawaii",
+   "top": "us"
+  },
+  {
+   "id": "new-york",
+   "ko": "뉴욕",
+   "en": "New York",
+   "top": "us"
+  },
+  {
+   "id": "san-francisco",
+   "ko": "샌프란시스코",
+   "en": "San Francisco",
+   "top": "us"
+  },
+  {
+   "id": "las-vegas",
+   "ko": "라스베가스",
+   "en": "Las Vegas",
+   "top": "us"
+  },
+  {
+   "id": "us-direct",
+   "ko": "미국 직항 도시",
+   "en": "Other US gateways",
+   "top": "us",
+   "note": "한국 직항이 있는 관광청 고객사 외 도시 — LA·시애틀·애틀랜타·시카고·댈러스·워싱턴DC·보스턴 등"
+  },
+  {
+   "id": "us-other",
+   "ko": "미국 기타",
+   "en": "Other US",
+   "top": "us",
+   "note": "한국 직항이 없는 도시·주 — 유타·필라델피아·오리건 등"
+  },
+  {
+   "id": "spain",
+   "ko": "스페인",
+   "en": "Spain"
+  },
+  {
+   "id": "tahiti",
+   "ko": "타히티",
+   "en": "Tahiti",
+   "note": "프랑스령 폴리네시아"
+  },
+  {
+   "id": "japan",
+   "ko": "일본",
+   "en": "Japan"
+  },
+  {
+   "id": "greater-china",
+   "ko": "중화권",
+   "en": "Greater China",
+   "note": "중국·홍콩·마카오·대만"
+  },
+  {
+   "id": "sea",
+   "ko": "동남아",
+   "en": "Southeast Asia"
+  },
+  {
+   "id": "guam-saipan",
+   "ko": "괌·사이판",
+   "en": "Guam & Saipan"
+  },
+  {
+   "id": "europe",
+   "ko": "유럽",
+   "en": "Europe",
+   "note": "스페인 외 유럽(튀르키예 포함)"
+  },
+  {
+   "id": "middle-east",
+   "ko": "중동",
+   "en": "Middle East"
+  },
+  {
+   "id": "africa",
+   "ko": "아프리카",
+   "en": "Africa"
+  },
+  {
+   "id": "latam",
+   "ko": "중남미",
+   "en": "Latin America"
+  },
+  {
+   "id": "americas-other",
+   "ko": "그 외 미주",
+   "en": "Other Americas",
+   "note": "캐나다 등"
+  },
+  {
+   "id": "other",
+   "ko": "기타 지역",
+   "en": "Other regions",
+   "note": "오세아니아·중앙아시아·러시아·남아시아·몰디브 등"
+  }
+ ]
 }

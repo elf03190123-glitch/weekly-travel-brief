@@ -31,6 +31,12 @@ def check_edition(E):
     def e(msg): errs.append(f"[{E.get('key')}] {msg}")
     for k in ('key', 'label', 'sublabel', 'issue', 'meta', 'board', 'items', 'foot'):
         if k not in E: e(f'필드 없음: {k}')
+    RGIDS = {r['id'] for r in D.get('regions', [])}
+    for it in E.get('items', []):  # 지역 탭 (2026-11-29): 모든 기사에 rg 목록, 비어 있으면 '시장 전반'
+        if not isinstance(it.get('rg'), list): e(f"지역 rg 없음: {it.get('code')}")
+        else:
+            bad = [x for x in it['rg'] if x not in RGIDS]
+            if bad: e(f"지역 rg 에 없는 id {bad}: {it.get('code')}")
     for x in E.get('ind', []):
         if not x.get('ken') or not x.get('suben'): e(f"지표 영문(ken/suben) 누락: {x.get('k')}")
         if HANGUL.search((x.get('ken') or '') + (x.get('suben') or '')): e(f"지표 영문에 한글: {x.get('k')}")
