@@ -182,7 +182,7 @@ def card(D):
             'sub': '대한항공(KE)·아시아나항공(OZ) 국제선 편도 유류할증료 · 관광청 계정별 매칭',
             'suben': 'Korean Air (KE) and Asiana (OZ) one-way international fuel surcharge, matched to tourism board accounts',
             'rows': rows, 'note': note, 'noteen': noteen,
-            'src': ['AVIAREPS Korea 유류할증료 집계 (국적사 공지 기준)', F['updated']]}
+            'src': ['유류할증료 집계 (국적사 공지 기준)', F['updated']]}
 
 
 def main():

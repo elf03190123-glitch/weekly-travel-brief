@@ -112,7 +112,7 @@ description: "지표 입력 시 영문 명칭·설명(ken·suben) 동시 기입 
   ],
   "note": "라스베가스는 아시아나 직항이 없어 대한항공(KE)만 해당합니다. 타히티는 대한항공·아시아나 모두 직항이 없어 해당없음으로 표시했습니다.",
   "noteen": "Las Vegas has no Asiana nonstop, so only Korean Air (KE) applies. Tahiti has no nonstop service on either carrier, shown as N/A.",
-  "src": ["AVIAREPS Korea 유류할증료 집계 (국적사 공지 기준)", "2026.10.19"]
+  "src": ["유류할증료 집계 (국적사 공지 기준)", "2026.10.19"]
 }
 ```
 
@@ -317,7 +317,7 @@ fuelTab: {
 ### 고정 표기
 
 - 상단 브랜드라인 `Korea Weekly Travel Report` — **AVIAREPS 표기 없음**
-- 작성자 `EJ Park` (2026-11-24 EJ 지시. 회사 표기가 필요한 곳은 `AVIAREPS Korea`)
+- 작성자 `EJ Park` (2026-11-24 EJ 지시). 회사 표기(`AVIAREPS Korea`)·문의처는 어디에도 넣지 않는다 (2026-12-06 EJ)
 - **트리니티항공 = 티웨이항공의 변경된 사명** (동일 회사)
 - **시사점(So-What)** — 확정본(`clientNotes.<id>.so`, 월간 `monthlyNotes`)은 사람이 쓴다. 주간 작성은 고객사별 **초안** `clientNotes.<id>.soDraft`만 쓴다(근거 기사 코드 포함, 화면에 「초안 · 검수 전」 표시). 2026-11-28 EJ 결정
 

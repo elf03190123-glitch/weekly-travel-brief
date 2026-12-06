@@ -910,7 +910,7 @@ h.push('<div class="std-src"><h4>확인된 작동 URL</h4><div class="watch">'+D
  return '<div class="watch-row"><div class="w-k">'+u[0]+'</div><div class="w-v">'+u[1]+'</div></div>';}).join('')+'</div></div></section>');
 
 h.push('<footer><b>Korea Weekly Travel Report</b> · Issue '+E.issue.no+' · '+E.label+'<br>'+
- E.foot+'<br>계정 태그와 섹션 구분은 AVIAREPS Korea 편집 기준이며 원문 기사의 표현이 아닙니다.</footer>');
+ E.foot+'<br>계정 태그와 섹션 구분은 자체 편집 기준이며 원문 기사의 표현이 아닙니다.</footer>');
 return h.join('');
 }
 
@@ -943,9 +943,9 @@ function tagsOf(i){
 function secTitle(s){return ((OPT.secno||/^c[A-E]$/.test(s.id))?s.n+'. ':'')+(LANG==='en'?s.en:s.ko);}
 function footNote(){
  if(!OPT.note)return '';
- if(OPT.acc||OPT.fn)return LB('계정 태그와 섹션 구분은 AVIAREPS Korea 편집 기준이며 원문 기사의 표현이 아닙니다.',
+ if(OPT.acc||OPT.fn)return LB('계정 태그와 섹션 구분은 자체 편집 기준이며 원문 기사의 표현이 아닙니다.',
   'Account tags and section assignments are the editor’s framing, not the wording of the source articles.');
- return LB('섹션 구분은 AVIAREPS Korea 편집 기준이며 원문 기사의 표현이 아닙니다.',
+ return LB('섹션 구분은 자체 편집 기준이며 원문 기사의 표현이 아닙니다.',
   'Section assignments are the editor’s framing, not the wording of the source articles.');
 }
 function srcParts(i,x){
@@ -1142,7 +1142,7 @@ function buildDoc(E){
   LB(docTK(),docTE())+'</h1><div class="dh-m">ISSUE '+esc(E.issue.no)+
   ' · '+esc(E.issue.range)+
   (OPT.gen?' · '+LB('수록 ','')+its.length+LB('건',' items')+' · '+LB('생성 ','generated ')+stamp:'')+
-  ' · AVIAREPS Korea</div></div>');
+  ' · EJ Park</div></div>');
  var docInd=indFiltered(E);
  if(docInd.length){
   h.push('<div class="dind">'+docInd.map(function(x){
@@ -1245,7 +1245,7 @@ function buildMail(E){
   'font-size:18pt;font-weight:bold;color:'+CHEAD+';'),'0 0 6px 0'));
  h.push(mrow(msp('ISSUE '+esc(E.issue.no)+' &middot; '+esc(E.issue.range)+
   (OPT.gen?' &middot; '+LB('수록 ','')+its.length+LB('건',' items')+' &middot; '+LB('생성 ','generated ')+stamp:'')+
-  ' &middot; AVIAREPS Korea','font-size:8.5pt;color:'+CMUT+';'),'0 0 12px 0','border-bottom:2px solid '+CRED));
+  ' &middot; EJ Park','font-size:8.5pt;color:'+CMUT+';'),'0 0 12px 0','border-bottom:2px solid '+CRED));
 
  var mailInd=indFiltered(E);
  if(mailInd.length){
@@ -1380,7 +1380,7 @@ function buildDocx(E){
  body.push(dxP(dxRun(LB(docTK(),docTE()),{b:1,sz:36}),{after:40}));
  body.push(dxP(dxRun('ISSUE '+E.issue.no+' · '+E.issue.range+
   (OPT.gen?' · '+LB('수록 ','')+its.length+LB('건',' items')+' · '+LB('생성 ','generated ')+stamp:'')+
-  ' · AVIAREPS Korea',{sz:18,color:'5A6A76'}),{after:160,bdr:12}));
+  ' · EJ Park',{sz:18,color:'5A6A76'}),{after:160,bdr:12}));
  var dxInd=indFiltered(E);
  if(dxInd.length){
   dxInd.forEach(function(x){
