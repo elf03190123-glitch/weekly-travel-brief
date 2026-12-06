@@ -123,7 +123,7 @@ BLOCKED = {'2500fea5b3ad48160327f31a7169c34ef64643c9aa28736a2e7281373eab60d0',
            '311f5463740aa658db25f397823bfe171c523e6cfe4aa1f74b21047153ce7b4b'}
 for m in set(re.findall(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', html)):
     if hashlib.sha256(m.lower().encode()).hexdigest() in BLOCKED:
-        sys.exit('개인 메일이 결과물에 있습니다 — 데이터/템플릿에서 지우세요(작성자는 EJ Park, 회사 표기 없이).')
+        sys.exit('개인 메일이 결과물에 있습니다 — 데이터/템플릿에서 지우세요(작성자는 EJ, 회사 표기 없이).')
 os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
 out = os.path.join(ROOT, 'dist', 'index.html')
 open(out, 'w', encoding='utf-8').write(html)
