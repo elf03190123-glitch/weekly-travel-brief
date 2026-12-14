@@ -1,0 +1,22 @@
+{
+ "month": "2026-10",
+ "value": 2639861,
+ "yoy": -1.4379982496856347,
+ "vs2019": 122.56492684949303,
+ "card": {
+  "k": "국민 해외 출국자",
+  "ken": "Korean Outbound Departures",
+  "v": "264.0",
+  "u": "만 명",
+  "ve": "2.64M",
+  "ue": "",
+  "sub": "2026년 10월 · 전년 동월 대비 -1.4% · 2019년 같은 달의 123%",
+  "suben": "October 2026 · -1.4% YoY · 123% of Oct 2019",
+  "src": [
+   "한국관광공사 데이터랩 (법무부 국민 출국자)",
+   "2026.12.08",
+   "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=311670"
+  ]
+ },
+ "src": "https://elf03190123-glitch.github.io/market-data/data/korea-outbound.json"
+}
