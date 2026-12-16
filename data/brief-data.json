@@ -20412,5 +20412,563 @@
    "en": "Other regions",
    "note": "오세아니아·중앙아시아·러시아·남아시아·몰디브 등"
   }
- ]
+ ],
+ "fuelTabNext": {
+  "year": "2027",
+  "updated": "2026.12.16",
+  "cycle": "매월 15일 전후 새 구간표 수령 시",
+  "srcName": "대한항공(KE) 유류할증료 구간표",
+  "sub": "대한항공 구간별 월별 유류할증료 추이를 한 화면에 모았습니다. 주간 브리프와 별개로 새 구간표를 받을 때 이 탭만 갱신합니다.",
+  "months": [
+   {
+    "m": "1월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "2월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "3월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "4월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "5월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "6월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "7월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "8월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "9월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "10월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "11월",
+    "lvl": null,
+    "roe": null
+   },
+   {
+    "m": "12월",
+    "lvl": null,
+    "roe": null
+   }
+  ],
+  "series": [
+   {
+    "id": "nyc",
+    "short": "뉴욕",
+    "long": "뉴욕",
+    "band": "6,500~10,000마일",
+    "tag": "계정 구간",
+    "accs": [
+     "뉴욕"
+    ],
+    "vals": [
+     256900,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "New York",
+     "long": "New York",
+     "band": "6,500–10,000 mi",
+     "tag": "Account zone"
+    }
+   },
+   {
+    "id": "sfo",
+    "short": "SFO·LAS·스페인",
+    "long": "샌프란시스코·라스베가스·스페인",
+    "band": "5,000~6,500마일",
+    "tag": "계정 구간",
+    "accs": [
+     "샌프란시스코",
+     "라스베가스",
+     "스페인"
+    ],
+    "vals": [
+     232900,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "SFO·LAS·Spain",
+     "long": "San Francisco · Las Vegas · Spain",
+     "band": "5,000–6,500 mi",
+     "tag": "Account zone"
+    }
+   },
+   {
+    "id": "hnl",
+    "short": "하와이",
+    "long": "하와이",
+    "band": "4,000~5,000마일",
+    "tag": "계정 구간",
+    "accs": [
+     "하와이"
+    ],
+    "vals": [
+     171700,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "Hawaii",
+     "long": "Hawaii",
+     "band": "4,000–5,000 mi",
+     "tag": "Account zone"
+    }
+   },
+   {
+    "id": "bkk",
+    "short": "방콕",
+    "long": "방콕",
+    "band": "2,000~3,000마일",
+    "tag": "참고 구간",
+    "accs": [],
+    "vals": [
+     102500,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "Bangkok",
+     "long": "Bangkok",
+     "band": "2,000–3,000 mi",
+     "tag": "Reference zone"
+    }
+   },
+   {
+    "id": "ceb",
+    "short": "세부",
+    "long": "세부",
+    "band": "1,500~2,000마일",
+    "tag": "참고 구간",
+    "accs": [],
+    "vals": [
+     81200,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "Cebu",
+     "long": "Cebu",
+     "band": "1,500–2,000 mi",
+     "tag": "Reference zone"
+    }
+   },
+   {
+    "id": "hkg",
+    "short": "홍콩",
+    "long": "홍콩",
+    "band": "1,000~1,500마일",
+    "tag": "참고 구간",
+    "accs": [],
+    "vals": [
+     65300,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "Hong Kong",
+     "long": "Hong Kong",
+     "band": "1,000–1,500 mi",
+     "tag": "Reference zone"
+    }
+   },
+   {
+    "id": "tyo",
+    "short": "도쿄·타이베이",
+    "long": "도쿄·삿포로·타이베이",
+    "band": "500~1,000마일",
+    "tag": "참고 구간",
+    "accs": [],
+    "vals": [
+     46600,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "en": {
+     "short": "Tokyo·Taipei",
+     "long": "Tokyo · Sapporo · Taipei",
+     "band": "500–1,000 mi",
+     "tag": "Reference zone"
+    }
+   }
+  ],
+  "note": "구간은 대한항공 대권거리(마일) 구간표 기준입니다. 뉴욕(JFK)은 6,500~10,000마일, 샌프란시스코·라스베가스·마드리드·바르셀로나는 5,000~6,500마일, 하와이(HNL)는 4,000~5,000마일 구간입니다. 방콕은 2,000~3,000마일, 세부는 1,500~2,000마일, 홍콩은 1,000~1,500마일, 베이징·도쿄·삿포로·타이베이는 500~1,000마일 구간입니다. 오사카(KIX)와 상하이(PVG)는 원 도시표에 ~500마일과 500~1,000마일 두 구간에 모두 올라 있어 참고 구간에서 뺐습니다.",
+  "src": [
+   "유류할증료 집계 (국적사 공지 기준)",
+   "2026.12.16"
+  ],
+  "en": {
+   "sub": "Monthly Korean Air fuel surcharge trend by mileage zone, on one screen. Updated separately from the weekly brief, only when a new zone table is received.",
+   "cycle": "Monthly, around the 15th, when a new zone table is received",
+   "srcName": "Korean Air (KE) fuel surcharge zone table",
+   "note": "Zones follow Korean Air's great-circle mileage bands: New York (JFK) 6,500–10,000 mi; San Francisco, Las Vegas, Madrid and Barcelona 5,000–6,500 mi; Hawaii (HNL) 4,000–5,000 mi. Bangkok (2,000–3,000 mi), Cebu (1,500–2,000 mi), Hong Kong (1,000–1,500 mi) and Beijing/Tokyo/Sapporo/Taipei (500–1,000 mi) are reference zones. Osaka (KIX) and Shanghai (PVG) appear in two bands in the source table and are excluded from the reference zones.",
+   "src": [
+    "Fuel surcharge compilation (based on carrier notices)",
+    "2026.12.16"
+   ]
+  },
+  "zones": [
+   {
+    "band": "~499",
+    "cities": [
+     "선양",
+     "칭다오",
+     "다롄",
+     "연길",
+     "후쿠오카"
+    ],
+    "vals": [
+     34600,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "500~999",
+    "cities": [
+     "상하이(푸동)",
+     "베이징",
+     "톈진",
+     "창사",
+     "난징",
+     "항저우",
+     "나고야",
+     "도쿄(나리타·하네다)",
+     "오사카",
+     "타이베이",
+     "삿포로",
+     "오키나와"
+    ],
+    "vals": [
+     46600,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "1,000~1,499",
+    "cities": [
+     "광저우",
+     "시안",
+     "선전",
+     "샤먼",
+     "홍콩",
+     "울란바토르"
+    ],
+    "vals": [
+     65300,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "1,500~1,999",
+    "cities": [
+     "마닐라",
+     "하노이",
+     "세부",
+     "다낭"
+    ],
+    "vals": [
+     81200,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "2,000~2,999",
+    "cities": [
+     "방콕",
+     "싱가포르",
+     "양곤",
+     "쿠알라룸푸르",
+     "프놈펜",
+     "호찌민",
+     "괌",
+     "델리",
+     "카트만두",
+     "치앙마이",
+     "푸껫",
+     "나트랑",
+     "푸꾸옥"
+    ],
+    "vals": [
+     102500,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "3,000~3,999",
+    "cities": [
+     "자카르타",
+     "덴파사르(발리)"
+    ],
+    "vals": [
+     103800,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "4,000~4,999",
+    "cities": [
+     "모스크바",
+     "두바이",
+     "호놀룰루",
+     "브리즈번",
+     "이스탄불"
+    ],
+    "vals": [
+     171700,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "5,000~6,499",
+    "cities": [
+     "런던",
+     "로스앤젤레스",
+     "라스베가스",
+     "밴쿠버",
+     "샌프란시스코",
+     "시드니",
+     "시애틀",
+     "암스테르담",
+     "오클랜드",
+     "파리",
+     "프랑크푸르트",
+     "밀라노",
+     "비엔나",
+     "마드리드",
+     "바르셀로나",
+     "로마",
+     "부다페스트",
+     "프라하",
+     "취리히",
+     "리스본"
+    ],
+    "vals": [
+     232900,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "6,500~9,999",
+    "cities": [
+     "뉴욕",
+     "댈러스",
+     "보스턴",
+     "시카고",
+     "애틀랜타",
+     "워싱턴",
+     "토론토"
+    ],
+    "vals": [
+     256900,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "band": "10,000~",
+    "cities": [
+     "상파울루"
+    ],
+    "vals": [
+     262200,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "zoneNote": "금액은 한국 출발 편도 기준이며 대한항공 대권거리(마일) 구간표를 따릅니다. 구간별 도시 구성은 항공사 공지를 정리한 자료 기준이라 신규·중단 노선에 따라 달라질 수 있습니다."
+ }
 }

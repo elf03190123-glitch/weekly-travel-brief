@@ -17,7 +17,7 @@
   "source": "대한항공 한국발 유류할증료 통보(2026.11.16)"   # 보고용
 }
 """
-import datetime, json, os, sys
+import datetime, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data', 'brief-data.json')
@@ -62,6 +62,43 @@ def slot(tab, mo, errs, label):
     return None
 
 
+def keep_sents(text, drop):
+    """문장 단위로 나눠 drop 정규식에 걸리는 문장을 뺀다."""
+    parts = re.split(r'(?<=[.다])\s+', text or '')
+    return ' '.join(p for p in parts if p and not re.search(drop, p))
+
+
+def next_tab(D, key, base, year):
+    """다음 해 탭. 없으면 base(올해 탭)의 구간·도시·안내문을 본떠 1~12월 빈칸으로 만든다(저장은 오류가 없을 때만)."""
+    if D.get(key):
+        if str(D[key]['year']) != year:
+            raise ValueError(f'{key} 가 {D[key]["year"]}년 탭입니다({year}년 자료)')
+        return D[key]
+    t = json.loads(json.dumps(base))
+    t['year'] = year
+    t['updated'] = today()
+    t['months'] = [{'m': f'{m}월', 'lvl': None, 'roe': None} for m in range(1, 13)]
+    for s in t.get('series') or []:
+        s['vals'] = [None] * 12
+    for z in t.get('zones') or []:
+        z['vals'] = [None] * 12
+    t.pop('accounts', None)
+    t.pop('oz', None)
+    # 올해 탭의 달·아시아나에 묶인 안내 문장은 새해 탭에 옮기지 않는다(연도와 무관한 구간 설명만 남김)
+    t['src'] = [t.get('src', [''])[0], today()]
+    t['srcName'] = re.sub(r'·아시아나\(OZ\)', '', t.get('srcName', ''))
+    t['note'] = keep_sents(t.get('note', ''), r'\d+월|아시아나|타히티')
+    t['zoneNote'] = keep_sents(t.get('zoneNote', ''), r'\d+월|\d{4}\.\d')
+    en = t.get('en') or {}
+    if en:
+        en['srcName'] = re.sub(r' and Asiana \(OZ\)', '', en.get('srcName', '')).replace('tables', 'table')
+        en['note'] = keep_sents(en.get('note', ''), r'August|November|Asiana|Tahiti|monthly trend')
+        if en.get('src'):
+            en['src'] = [en['src'][0], today()]
+    D[key] = t
+    return t
+
+
 def apply(D, P):
     errs, warn, done = [], [], []
     ym = str(P.get('month') or '')
@@ -69,10 +106,20 @@ def apply(D, P):
         return [f'month 형식은 YYYY-MM ({ym!r})'], warn, done
     year, mo = ym[:4], int(ym[5:])
     F, T = D['fuelTab'], D.get('fuelTabTrn')
-    if year != str(F['year']):
-        return [f'{year}년 자료입니다. fuelTab 은 {F["year"]}년 탭이라 연도 전환이 필요합니다 — 사람이 정할 일이라 반영하지 않습니다.'], warn, done
     if not (1 <= mo <= 12):
         return [f'월이 잘못됨 ({mo})'], warn, done
+    nxt = False
+    if year != str(F['year']):
+        if year != str(int(F['year']) + 1):
+            return [f'{year}년 자료입니다. fuelTab 은 {F["year"]}년 탭이라 반영하지 않습니다(다음 해 자료만 fuelTabNext 로 받음).'], warn, done
+        # 다음 해 자료(EJ 2026-12-16): 브리프 탭은 그대로 두고 fuelTabNext·fuelTabTrnNext 에 따로 쌓는다.
+        # Pages 유류할증료 보드가 연도 탭으로 보여 준다. 브리프 화면의 연도 전환은 아직 정하지 않음.
+        if P.get('oz'):
+            return ['아시아나는 2026-12-17 대한항공 통합으로 다음 해 탭을 만들지 않습니다.'], warn, done
+        nxt = True
+        F = next_tab(D, 'fuelTabNext', F, year)
+        T = next_tab(D, 'fuelTabTrnNext', T, year) if T and P.get('trn') else D.get('fuelTabTrnNext')
+        warn.append(f'{year}년 자료라 fuelTabNext(다음 해 탭)에 넣었습니다. 브리프 유류할증료 탭·주간 카드는 {D["fuelTab"]["year"]}년 그대로입니다.')
 
     if P.get('ke') or P.get('roe') is not None or P.get('oz'):
         i = slot(F, mo, errs, '대한항공 탭')
@@ -208,8 +255,8 @@ def main():
     if '--dry-run' in sys.argv:
         print('(검사만 함)')
         return
-    with open(DATA, 'w', encoding='utf-8') as fh:
-        json.dump(D, fh, ensure_ascii=False, indent=0)
+    with open(DATA, 'w', encoding='utf-8', newline='\n') as fh:  # 다른 스크립트와 같은 형식(indent 1, LF)
+        json.dump(D, fh, ensure_ascii=False, indent=1)
     res = os.path.join(os.path.dirname(os.path.abspath(args[0])), 'result.json')
     json.dump({'month': P['month'], 'done': done, 'warn': warn, 'source': P.get('source')},
               open(res, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
