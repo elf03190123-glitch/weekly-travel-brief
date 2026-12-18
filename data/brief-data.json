@@ -17094,10 +17094,28 @@
       "accen": "Tahiti",
       "ke": null,
       "oz": null
+     },
+     {
+      "acc": "두바이",
+      "accen": "Dubai",
+      "ke": null,
+      "oz": null
+     },
+     {
+      "acc": "유타",
+      "accen": "Utah",
+      "ke": null,
+      "oz": null
+     },
+     {
+      "acc": "독일",
+      "accen": "Germany",
+      "ke": "336,400",
+      "oz": null
      }
     ],
-    "note": "라스베가스는 아시아나 직항이 없어 대한항공(KE)만 해당합니다. 타히티는 대한항공·아시아나 모두 직항이 없어 해당없음으로 표시했습니다. 대한항공(KE)은 유류할증료 탭의 12월 구간표 값이며, 아시아나항공(OZ)은 12월 표가 아직 반영되지 않아 10월 값을 그대로 두었습니다.",
-    "noteen": "Las Vegas has no Asiana nonstop, so only Korean Air (KE) applies. Tahiti has no nonstop service on either carrier, shown as N/A. Korean Air (KE) figures follow the December zone table in the fuel surcharge tab; Asiana (OZ) figures still reflect the October table because the December table has not yet been loaded.",
+    "note": "라스베가스는 아시아나 직항이 없어 대한항공(KE)만 해당합니다. 타히티는 대한항공·아시아나 모두 직항이 없어 해당없음으로 표시했습니다. 대한항공(KE)은 유류할증료 탭의 12월 구간표 값이며, 아시아나항공(OZ)은 12월 표가 아직 반영되지 않아 10월 값을 그대로 두었습니다. 두바이는 대한항공이 2026년 2월 말부터 운휴 중이고, 유타는 대한항공 직항이 없어(델타 인천–솔트레이크) 해당없음으로 표시했습니다. 독일은 샌프란시스코·스페인과 같은 구간입니다.",
+    "noteen": "Las Vegas has no Asiana nonstop, so only Korean Air (KE) applies. Tahiti has no nonstop service on either carrier, shown as N/A. Korean Air (KE) figures follow the December zone table in the fuel surcharge tab; Asiana (OZ) figures still reflect the October table because the December table has not yet been loaded. Dubai is shown as N/A because Korean Air has suspended the route since late February 2026; Utah is N/A because Korean Air has no nonstop (Delta operates Incheon–Salt Lake City). Germany falls in the same zone as San Francisco and Spain.",
     "src": [
      "유류할증료 집계 (국적사 공지 기준)",
      "2026.11.20"
@@ -17138,6 +17156,24 @@
      "n": 0,
      "nm": "스페인",
      "ds": "직결 신규 없음 — 노랑풍선 겨울(12~1월) 예약 중 유럽 6.1%",
+     "cold": true
+    },
+    {
+     "n": 0,
+     "nm": "두바이",
+     "ds": "모니터링 시작(12/18) — 외교부 3단계·대한항공 운휴 지속, 에미레이트 단독 공급",
+     "cold": true
+    },
+    {
+     "n": 0,
+     "nm": "유타",
+     "ds": "국립공원 상업 투어 1인 100달러(2027.1.1~) — 자이언·브라이스 포함(TT-01)",
+     "cold": true
+    },
+    {
+     "n": 0,
+     "nm": "독일",
+     "ds": "모니터링 시작(12/18) — 직결 신규 없음",
      "cold": true
     }
    ],
@@ -18453,6 +18489,57 @@
     },
     "azul": {
      "soDraft": "여름 성수기 미국행 15만3천 석(올랜도 408편)과 국제선 승객 100만 명 돌파 — 한국 GSA 런칭 자료에 넣을 공급 지표(AS-01).\n한국발 연결은 미국 경유가 현실적이므로 아메리칸항공 등 미국 항공사 연결 일정과 함께 제안 검토(AS-01·CW-02)."
+    },
+    "dubai": {
+     "watch": [
+      [
+       "TRAVEL ADVISORY",
+       "외교부 UAE 전역 3단계(출국권고) 유지 — 2026-03-08 상향 후 해제·하향 없음. 12/2 경보 조정 공지에 걸프 국가 없음(정기 조정 1·7월)"
+      ],
+      [
+       "KOREAN AIR",
+       "대한항공 인천–두바이 2026-02-28부터 운휴, 재개일 미정(The National 12/16 갱신)"
+      ],
+      [
+       "EMIRATES",
+       "에미레이트 인천–두바이 2026-05 재개, 7월 기준 주 10회. 부산–두바이 단계적 검토 발언(12/17, 확정 아님)"
+      ],
+      [
+       "DEMAND",
+       "한국→두바이 1~10월 143,630명(-35.0%, 항공정보포털) · 아부다비 비중 약 41%로 상승 · 두바이 1~10월 해외 숙박객 968만 명(-38.3%)"
+      ],
+      [
+       "DET KOREA",
+       "12/17 서울 미디어데이·업계 세미나 — 2027 주제 「우리가 알던 두바이, 그 너머」(웰니스·액티브·미식·문화·프리미엄). 다음 호(W51)에서 기사로 다룸"
+      ],
+      [
+       "EVENTS",
+       "두바이 쇼핑 페스티벌 2026-12-04~2027-01-17 · 라마단 2027-02-08~03-14 · 두바이 서머 서프라이즈 07-01~08-29 · Dubai K-Fest 2027-09-30~10-10"
+      ]
+     ],
+     "soDraft": "이번 호 두바이 직결 기사 없음 — 12/18 모니터링 시작.\n외교부 3단계 경보와 대한항공 운휴가 이어져 한국 수요 회복의 상한이 되고 있음 — 에미레이트 단독 공급(주 10회 안팎)과 아부다비(에티하드) 비중 변화 점검 필요."
+    },
+    "utah": {
+     "watch": [
+      [
+       "DELTA ICN–SLC",
+       "델타 인천–솔트레이크 직항(2025-06 취항, 대한항공 공동운항) — 2026-11 매일 운항, 1~11월 인천 출발 70,091명(환승 포함)"
+      ],
+      [
+       "NATIONAL PARKS",
+       "2027-01-01부터 자이언·브라이스 등 국립공원 상업 투어 비거주자 1인 100달러(TT-01). 아치스·캐니언랜즈·캐피톨리프는 대상 아님"
+      ]
+     ],
+     "soDraft": "자이언·브라이스캐니언 상업 투어에 1인 100달러가 더해져(2027.1.1~) 미서부·유타 패키지 원가 상승 — 대상이 아닌 아치스·캐니언랜즈 중심 일정과 솔트레이크 직항 체류형 상품으로 대안 제시 필요(TT-01)."
+    },
+    "germany": {
+     "watch": [
+      [
+       "GERMANY",
+       "독일관광청 한국 활동, 인천–프랑크푸르트·뮌헨 직항 공급, 독일 크리스마스 마켓·박람회 수요 — 상시 모니터링 대상 · 이번 호 신규 없음"
+      ]
+     ],
+     "soDraft": "이번 호 독일 직결 기사 없음 — 12/18 모니터링 시작. 독일관광청 2027 한국 계획과 겨울 유럽 수요(노랑풍선 겨울 예약 유럽 6.1%, PL-02) 확인 필요."
     }
    },
    "gap": {

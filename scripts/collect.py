@@ -60,6 +60,12 @@ GNEWS = [
     ('구글뉴스·호텔 고객사', '리갈 호텔 OR 어스콧 OR 할레쿨라니 OR "만다린 오리엔탈" OR "르네상스 호놀룰루"', 'ko',
      ['리갈', '어스콧', '서머셋', '시타딘', '할레쿨라니', '만다린', '르네상스']),
     ('구글뉴스·항공 고객사', '아메리칸항공 OR 에어링크 OR 아줄항공', 'ko', ['아메리칸항공', '에어링크', '아줄']),
+    # 2026-12-18 관광청 추가(두바이·유타·독일). 두바이 검색어는 2026-12-18 조사에서 14일 25건 모두 관련 기사로 확인
+    ('구글뉴스·두바이', 'intitle:두바이 (여행 OR 관광 OR 항공 OR 에미레이트 OR 취항 OR 관광청)', 'ko', ['두바이']),
+    ('구글뉴스·Dubai Korea', 'Dubai (Korea OR Korean OR Seoul OR Incheon) (tourism OR visitors OR flights OR Emirates)', 'en',
+     ['Dubai', 'Emirates']),
+    ('구글뉴스·유타', 'intitle:유타 (여행 OR 관광 OR 국립공원 OR 스키 OR 솔트레이크)', 'ko', ['유타', '솔트레이크']),
+    ('구글뉴스·독일', 'intitle:독일 (여행 OR 관광 OR 관광청 OR 항공 OR 루프트한자)', 'ko', ['독일']),
 ]
 GNEWS_MUST = {n: m for n, _, _, m in GNEWS}
 
@@ -71,13 +77,39 @@ def gnews_url(q, lang):
 
 SOURCES += [(n, gnews_url(q, l), 'gnews', '고객사 브랜드 · 구글 뉴스 검색 7일') for n, q, l, _ in GNEWS]
 
+# 걸프 매체 (2026-12-18, 두바이 관광청 모니터링). curl 확인: 모두 당일 항목 있음. 전체 피드라 GULF 필터를 거친다
+SOURCES += [
+    ('The National 여행', 'https://www.thenationalnews.com/arc/outboundfeeds/rss/category/travel/?outputType=xml', 'rss', 'UAE · 여행'),
+    ('The National 항공', 'https://www.thenationalnews.com/arc/outboundfeeds/rss/category/business/aviation/?outputType=xml', 'rss', 'UAE · 항공'),
+    ('Khaleej Times', 'https://www.khaleejtimes.com/stories.rss', 'rss', 'UAE · 전체 피드'),
+    ('Gulf News', 'https://gulfnews.com/feed', 'rss', 'UAE · 전체 피드'),
+]
+GULF = {'The National 여행', 'The National 항공', 'Khaleej Times', 'Gulf News'}
+GULF_PLACE = ['dubai', 'uae', 'emirates', 'abu dhabi', 'etihad', 'dxb', 'flydubai', 'qatar', 'doha', 'gulf', 'sharjah',
+              'middle east', 'oman']
+GULF_TRAVEL = ['touris', 'visitor', 'travel', 'flight', 'airline', 'airport', 'hotel', 'resort', 'korea', 'seoul', 'incheon',
+               'festival', 'shopping', 'route', 'passenger', 'airspace', 'stopover', 'cruise', 'advisory', 'flying']
+# 두바이 잡음 (2026-12-18 조사): '두바이유'는 원유 지표, 두바이 디저트 유행(두쫀쿠 등)·부동산·스포츠·범죄 기사는 관광과 무관.
+# 이런 제목에서는 '두바이'를 키워드로 세지 않는다(제목 자체는 다른 조건으로 남을 수 있다)
+DUBAI_NOISE = re.compile(r'두쫀쿠|쫀득|쿠키|초콜릿|디저트|도넛|머랭|부동산|금융허브|투자사|한우|상공회의소|송환|검거|징역|축구|골프|DP월드|테니스|농구|GITEX|경찰')
+
+
+def match_title(title):
+    """키워드 대조용 제목: '두바이유'·유가 기사와 두바이 잡음 제목에서는 두바이를 지운다."""
+    t = title.replace('두바이유', '')
+    if DUBAI_NOISE.search(t):
+        t = t.replace('두바이', '').replace('Dubai', '')
+    return t
+
+
 # 종합지(연합·뉴시스·이데일리)는 여행·항공 관련 키워드가 제목에 있을 때만 보관
 GENERAL = {'연합뉴스', '뉴시스', '이데일리', 'Rio Times Online', 'Further Africa'}
 # 글로벌 업계지는 고객사·고객사 목적지·한국 관련 제목만 보관
 STRICT = {'Hospitality Net', 'Skift'}
 EN_DEST = ['Hong Kong', 'Vietnam', 'Indonesia', 'Bali', 'Jakarta', 'Okinawa', 'Honolulu', 'Waikiki', 'Hawaii', 'New York',
            'San Francisco', 'Las Vegas', 'Spain', 'Madrid', 'Barcelona', 'Tahiti', 'French Polynesia', 'South Africa',
-           'Johannesburg', 'Cape Town', 'Brazil', 'Sao Paulo', 'São Paulo', 'Korea', 'Korean']
+           'Johannesburg', 'Cape Town', 'Brazil', 'Sao Paulo', 'São Paulo', 'Korea', 'Korean',
+           'Dubai', 'Utah', 'Salt Lake', 'Germany', 'Frankfurt', 'Munich', 'Berlin']
 TRAVEL_KW = ['여행', '관광', '항공', '공항', '출국', '해외', '면세', '호텔', '크루즈', '환율', '유가', '유류할증료', '비자', '여권',
              '노선', '취항', '증편', '운항', '소비자심리', 'CCSI', '소비자동향', 'OTA', '숙박', '패키지', '하나투어', '모두투어',
              'airline', 'airport', 'tourism', 'travel', 'route', 'flight', 'Airways', 'Air ', 'LATAM', 'Azul', 'Gol', 'Avianca',
@@ -88,9 +120,10 @@ MUST = {
     '대상사': ['하나투어', '모두투어', '참좋은여행', '노랑풍선', '롯데관광', '교원투어', '롯데JTB', '한진관광', '홈앤쇼핑',
              '놀유니버스', '마이리얼트립', '트립닷컴', '여기어때', '클럽로뎀', '타이드스퀘어', '레드캡'],
     '계정': ['뉴욕', '샌프란시스코', '하와이', '라스베가스', '라스베이거스', '스페인', '바르셀로나', '마드리드', '타히티',
-            '폴리네시아', 'Hawaii', 'New York', 'San Francisco', 'Las Vegas', 'Spain', 'Tahiti'],
+            '폴리네시아', 'Hawaii', 'New York', 'San Francisco', 'Las Vegas', 'Spain', 'Tahiti',
+            '두바이', '유타', '솔트레이크', '독일', '프랑크푸르트', '뮌헨', '베를린', 'Dubai', 'Utah', 'Germany'],
     '계정 캐리어': ['에어프레미아', '아웃리거', '팜투어', '하와이안항공', '알래스카항공', '에어타히티누이', '이베리아', '델타',
-              '유나이티드', '아메리칸항공', '트리니티항공', '티웨이'],
+              '유나이티드', '아메리칸항공', '트리니티항공', '티웨이', '에미레이트항공', '에티하드', '루프트한자'],
     '아프리카·남미': ['아프리카', '남미', 'LATAM', '아줄', 'Azul', '아비앙카', 'Avianca', '코파항공', 'Copa', '에티오피아항공',
                 'Ethiopian', '케냐항공', 'Kenya Airways', '남아공', '사파리', '케이프타운', '상파울루', '부에노스아이레스', '리우',
                 'Africa', 'South America'],
@@ -159,6 +192,7 @@ def parse_gtn(page):
 
 
 def flags(title):
+    title = match_title(title)
     f = [g for g, kws in MUST.items() if any(k.lower() in title.lower() for k in kws)]
     return f
 
@@ -189,7 +223,9 @@ def collect():
             for x in got:
                 if not x['link'] or not x['title']:
                     continue
-                tl = x['title'].lower()
+                tl = match_title(x['title']).lower()
+                if name in GULF and not (any(k in tl for k in GULF_PLACE) and any(k in tl for k in GULF_TRAVEL)):
+                    continue
                 if name in GENERAL and not any(k.lower() in tl for k in TRAVEL_KW + CLIENT_KW):
                     continue
                 if name in STRICT and not any(k.lower() in tl for k in CLIENT_KW + EN_DEST):
