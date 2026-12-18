@@ -29,7 +29,7 @@ def prompt_for(label, start, end):
 - 편집 기준은 .claude/skills/korea-weekly-travel-report/SKILL.md 의 2~4단계와 고정 표기를 따른다. 그 문서의 산출물·발행 절은 무시한다.
 - runs/{label}/edition.json 을 쓰고, python3 -I scripts/add_edition.py runs/{label}/edition.json 으로 오류 0건까지 고친 뒤 python3 -I scripts/build.py 가 통과하는지 확인한다.
 - 고객사별 보고서(CLAUDE.md 「고객사별 보고서」): 01–03이 아닌 기사에 cl 배치, 0건 고객사는 clientNotes 워치리스트.
-- 고객사 15곳 모두 clientNotes.<id>.soDraft 에 시사점 초안(2~3문장, 문장마다 근거 기사 코드)을 쓴다. 확정본 so 는 쓰지 않는다(CLAUDE.md 「주간 실행」 5단계).
+- 고객사 18곳 모두 clientNotes.<id>.soDraft 에 시사점 초안(2~3문장, 문장마다 근거 기사 코드)을 쓴다. 확정본 so 는 쓰지 않는다(CLAUDE.md 「주간 실행」 5단계).
 - 기사 카드 강화(CLAUDE.md 「주간 실행」 5단계 「기사 카드 강화」): kf(핵심 수치 상자)는 쓰지 않는다. 본문에 전년·전월 등 비교 맥락, 출처는 서로 다른 매체 2곳 이상 또는 `<기관명> 보도자료 (1차 출처)`. build.py 가 끝에 출력하는 「기사 카드」 줄(근거 수준 건수)을 report.md 에 옮긴다.
 - 지표 CCSI는 한국은행 원자료 기준: runs/{label}/ccsi.json 의 달이 직전 값보다 새 달이면 그 값·공표일·src(한은 보도자료 URL)로 갱신, 아니면 직전 값 유지. ccsi.json 이 실패면 WebSearch 보도 2곳 이상 일치할 때만 갱신. ECOS 호출 금지(CLAUDE.md 「주간 실행」 5단계 ind).
 - 기사마다 지역 rg 를 넣는다(CLAUDE.md 「주간 실행」 5단계 rg, 「화면」 「섹션별 지역 탭」). 기사가 실제로 다루는 곳만, 없으면 [] — acc 태그·경쟁 배치를 옮기지 않는다.

@@ -764,7 +764,7 @@ function fBox(E){
 function accBar(){
  var el=document.getElementById('accf');if(!el)return;
  var F=D.editions[cur];
- var h=['<span class="accf-l">고객사</span><div class="accf-groups"><div class="accf-chips"><button type="button" data-acc="" aria-pressed="'+(!ACC)+'">전체 (내부용)<span class="n">'+F.items.length+'</span></button></div>'];
+ var h=['<span class="accf-l">구분</span><div class="accf-groups"><div class="accf-chips"><button type="button" data-acc="" aria-pressed="'+(!ACC)+'">전체 (내부용)<span class="n">'+F.items.length+'</span></button></div>'];
  ['board','hotel','airline'].forEach(function(t){
   var g=ACCS.filter(function(a){return a.type===t;});if(!g.length)return;
   h.push('<div class="accf-g"><span class="accf-gl">'+TYPEN[t]+'</span><div class="accf-chips">'+g.map(function(a){
@@ -1106,7 +1106,7 @@ var OUTEN={'트래블데일리':'Travel Daily Korea','뉴시안':'Newsian','조�
 
 var TAGEN={'시장 전반':'Market-wide','호주 관광청':'Tourism Australia','괌 관광청':'Guam Visitors Bureau','오리건 관광청':'Travel Oregon','미국 관광청':'Brand USA','장거리 전 계정':'All long-haul accounts',
  '뉴욕':'New York','샌프란시스코':'San Francisco','하와이':'Hawaii','라스베가스':'Las Vegas',
- '스페인':'Spain','타히티':'Tahiti','럭셔리':'Luxury','아프리카':'Africa','남미':'South America',
+ '스페인':'Spain','타히티':'Tahiti','두바이':'Dubai','유타':'Utah','독일':'Germany','럭셔리':'Luxury','아프리카':'Africa','남미':'South America',
  '일본 관광청':'JNTO (Japan)','대만 관광청':'Taiwan Tourism Administration','대만 관광서':'Taiwan Tourism Administration',
  '태국 관광청':'TAT (Thailand)','캘리포니아 관광청':'Visit California','말레이시아 경쟁':'Malaysia (competing destination)','일본 경쟁':'Japan (competing destination)',
  '포르투갈 경쟁':'Portugal (competing destination)','모로코 관광청':'Moroccan National Tourist Office',

@@ -211,16 +211,24 @@ def card(D):
     ke = {s['id']: s['vals'][i] for s in F['series']}
     oz = {a['acc']: a.get('oz') for a in F.get('accounts') or []}
     oz_m = (F.get('oz') or {}).get('m')
-    keymap = {'하와이': 'hnl', '뉴욕': 'nyc', '샌프란시스코': 'sfo', '라스베가스': 'sfo', '스페인': 'sfo', '타히티': None}
+    # 2026-12-18 두바이·유타·독일 추가: 두바이는 대한항공 운휴(2026-02-28~), 유타는 대한항공 직항 없음(델타 인천–솔트레이크) → 해당없음.
+    # 독일(인천–프랑크푸르트 약 5,300마일)은 SFO·LAS·스페인과 같은 5,000~6,500마일 구간.
+    keymap = {'하와이': 'hnl', '뉴욕': 'nyc', '샌프란시스코': 'sfo', '라스베가스': 'sfo', '스페인': 'sfo', '타히티': None,
+              '두바이': None, '유타': None, '독일': 'sfo'}
     en = {'하와이': 'Hawaii', '뉴욕': 'New York', '샌프란시스코': 'San Francisco', '라스베가스': 'Las Vegas',
-          '스페인': 'Spain', '타히티': 'Tahiti'}
+          '스페인': 'Spain', '타히티': 'Tahiti', '두바이': 'Dubai', '유타': 'Utah', '독일': 'Germany'}
+    accs = [c['acc'] for c in D.get('clients', []) if c.get('type') == 'board' and c.get('acc')] or OZ_ACC
     f = lambda v: None if v is None else f'{v:,}'
     rows = [{'acc': a, 'accen': en[a], 'ke': f(ke[keymap[a]]) if keymap[a] else None,
-             'oz': None if a in ('라스베가스', '타히티') else f(oz.get(a))} for a in OZ_ACC]
+             'oz': None if a in ('라스베가스', '타히티') or a not in OZ_ACC else f(oz.get(a))} for a in accs]
     months_en = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September',
                  'October', 'November', 'December']
     note = '라스베가스는 아시아나 직항이 없어 대한항공(KE)만 해당합니다. 타히티는 대한항공·아시아나 모두 직항이 없어 해당없음으로 표시했습니다.'
     noteen = 'Las Vegas has no Asiana nonstop, so only Korean Air (KE) applies. Tahiti has no nonstop service on either carrier, shown as N/A.'
+    if '두바이' in accs or '유타' in accs:
+        note += ' 두바이는 대한항공이 2026년 2월 말부터 운휴 중이고, 유타는 대한항공 직항이 없어(델타 인천–솔트레이크) 해당없음으로 표시했습니다. 독일은 샌프란시스코·스페인과 같은 구간입니다.'
+        noteen += (' Dubai is shown as N/A because Korean Air has suspended the route since late February 2026; Utah is N/A because Korean Air '
+                   'has no nonstop (Delta operates Incheon–Salt Lake City). Germany falls in the same zone as San Francisco and Spain.')
     if oz_m and oz_m != f'{mo}월':
         note += f' 대한항공(KE)은 유류할증료 탭의 {mo}월 구간표 값이며, 아시아나항공(OZ)은 {mo}월 표가 아직 반영되지 않아 {oz_m} 값을 그대로 두었습니다.'
         noteen += (f' Korean Air (KE) figures follow the {months_en[mo - 1]} zone table in the fuel surcharge tab; Asiana (OZ) '

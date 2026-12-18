@@ -13077,10 +13077,14 @@
       {
        "c": "las-vegas",
        "s": "D"
+      },
+      {
+       "c": "utah",
+       "s": "E"
       }
      ],
      "rg": [
-      "us-other"
+      "utah"
      ]
     },
     {
@@ -17573,7 +17577,7 @@
      ],
      "rg": [
       "us",
-      "us-other"
+      "utah"
      ],
      "note": "발표일(12/4)은 수집 기간 전이지만 국내 업계 영향 보도(12/14)가 기간 안이라 실었습니다. 50만 원은 여행신문의 업계 추정치입니다. 내무부 원문은 제목·요지만 확인했습니다.",
      "cl": [
@@ -17583,6 +17587,10 @@
       },
       {
        "c": "san-francisco",
+       "s": "A"
+      },
+      {
+       "c": "utah",
        "s": "A"
       }
      ]
@@ -19959,6 +19967,128 @@
    "countryEn": "French Polynesia"
   },
   {
+   "id": "dubai",
+   "ko": "두바이",
+   "full": "두바이관광청",
+   "en": "Dubai Department of Economy and Tourism (DET)",
+   "type": "board",
+   "role": "모니터링 (2026-12-18 추가)",
+   "acc": "두바이",
+   "fuel": "두바이",
+   "gap": "DUBAI|\bUAE\b|EMIRATES",
+   "dest": [
+    "두바이",
+    "부르즈 칼리파",
+    "팜 주메이라",
+    "DXB",
+    "Dubai"
+   ],
+   "kw": [
+    "두바이관광청",
+    "두바이 경제관광부",
+    "Dubai Tourism",
+    "Visit Dubai",
+    "에미레이트항공",
+    "Emirates",
+    "두바이 쇼핑 페스티벌"
+   ],
+   "comp": [
+    "아부다비",
+    "카타르",
+    "도하",
+    "사우디",
+    "리야드",
+    "알울라",
+    "이스탄불",
+    "이집트",
+    "몰디브"
+   ],
+   "country": "아랍에미리트",
+   "countryEn": "United Arab Emirates"
+  },
+  {
+   "id": "utah",
+   "ko": "유타",
+   "full": "유타관광청",
+   "en": "Utah Office of Tourism",
+   "type": "board",
+   "role": "모니터링 (2026-12-18 추가)",
+   "acc": "유타",
+   "fuel": "유타",
+   "gap": "UTAH|SALT LAKE",
+   "dest": [
+    "유타",
+    "솔트레이크시티",
+    "솔트레이크",
+    "자이언",
+    "브라이스캐니언",
+    "아치스",
+    "캐니언랜즈",
+    "캐피톨리프",
+    "모압",
+    "파크시티"
+   ],
+   "kw": [
+    "Visit Utah",
+    "유타관광청",
+    "Ski Utah",
+    "스키 유타",
+    "Mighty 5",
+    "마이티 5"
+   ],
+   "comp": [
+    "콜로라도",
+    "애리조나",
+    "와이오밍",
+    "옐로스톤",
+    "캐나다 로키",
+    "밴프",
+    "홋카이도 스키"
+   ],
+   "country": "미국",
+   "countryEn": "United States"
+  },
+  {
+   "id": "germany",
+   "ko": "독일",
+   "full": "독일관광청",
+   "en": "German National Tourist Office (GNTB)",
+   "type": "board",
+   "role": "모니터링 (2026-12-18 추가)",
+   "acc": "독일",
+   "fuel": "독일",
+   "gap": "GERMANY",
+   "dest": [
+    "독일",
+    "베를린",
+    "뮌헨",
+    "프랑크푸르트",
+    "하이델베르크",
+    "함부르크",
+    "로맨틱 가도",
+    "노이슈반슈타인",
+    "드레스덴",
+    "쾰른"
+   ],
+   "kw": [
+    "독일관광청",
+    "GNTB",
+    "Germany Travel",
+    "루프트한자",
+    "Lufthansa"
+   ],
+   "comp": [
+    "스위스",
+    "오스트리아",
+    "체코",
+    "프랑스",
+    "이탈리아",
+    "네덜란드"
+   ],
+   "country": "독일",
+   "countryEn": "Germany"
+  },
+  {
    "id": "regal-hk",
    "ko": "리갈 홍콩",
    "full": "리갈 호텔 (홍콩)",
@@ -20334,6 +20464,12 @@
    "top": "us"
   },
   {
+   "id": "utah",
+   "ko": "유타",
+   "en": "Utah",
+   "top": "us"
+  },
+  {
    "id": "us-direct",
    "ko": "미국 직항 도시",
    "en": "Other US gateways",
@@ -20345,7 +20481,7 @@
    "ko": "미국 기타",
    "en": "Other US",
    "top": "us",
-   "note": "한국 직항이 없는 도시·주 — 유타·필라델피아·오리건 등"
+   "note": "한국 직항이 없는 도시·주 — 필라델피아·오리건 등"
   },
   {
    "id": "spain",
@@ -20353,10 +20489,21 @@
    "en": "Spain"
   },
   {
+   "id": "germany",
+   "ko": "독일",
+   "en": "Germany"
+  },
+  {
    "id": "tahiti",
    "ko": "타히티",
    "en": "Tahiti",
    "note": "프랑스령 폴리네시아"
+  },
+  {
+   "id": "dubai",
+   "ko": "두바이",
+   "en": "Dubai",
+   "note": "아랍에미리트 두바이 — 아부다비 등 그 외 중동은 '중동'"
   },
   {
    "id": "japan",
@@ -20383,12 +20530,13 @@
    "id": "europe",
    "ko": "유럽",
    "en": "Europe",
-   "note": "스페인 외 유럽(튀르키예 포함)"
+   "note": "스페인·독일 외 유럽(튀르키예 포함)"
   },
   {
    "id": "middle-east",
    "ko": "중동",
-   "en": "Middle East"
+   "en": "Middle East",
+   "note": "두바이 외 중동 — 아부다비·카타르·사우디·이스라엘 등"
   },
   {
    "id": "africa",

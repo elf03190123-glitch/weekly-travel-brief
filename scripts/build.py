@@ -12,10 +12,12 @@ try:
 except Exception:
     pass
 HANGUL = re.compile(r'[가-힣]')
-ACCS = ['하와이', '뉴욕', '샌프란시스코', '라스베가스', '스페인', '타히티']
+ACCS6 = ['하와이', '뉴욕', '샌프란시스코', '라스베가스', '스페인', '타히티']  # 2026-12-18 이전 판본의 6개 계정
 
 tpl = open(os.path.join(ROOT, 'src', 'template.html'), encoding='utf-8').read()
 D = json.load(open(os.path.join(ROOT, 'data', 'brief-data.json'), encoding='utf-8'))
+# 관광청 계정 = data.clients 의 board acc (2026-12-18 두바이·유타·독일 추가로 9개)
+ACCS = [c['acc'] for c in D.get('clients', []) if c.get('type') == 'board' and c.get('acc')]
 
 def js_map(name):
     m = re.search(r'var ' + name + r'=\{(.*?)\};', tpl, re.S)
@@ -45,7 +47,7 @@ def check_edition(E):
         for k in ('monthen', 'suben', 'noteen'):
             if not f.get(k): e(f'유류할증료 영문 필드 누락: fuel.{k}')
         accs = [r.get('acc') for r in f.get('rows', [])]
-        if sorted(accs) != sorted(ACCS): e(f'유류할증료 rows 가 6개 계정과 다름: {accs}')
+        if sorted(accs) not in (sorted(ACCS), sorted(ACCS6)): e(f'유류할증료 rows 가 관광청 계정({len(ACCS)}개)과 다름: {accs}')
         for r in f.get('rows', []):
             for k in ('ke', 'oz'):
                 if r.get(k) == '': e(f"유류할증료 빈 문자열(null 이어야 함): {r.get('acc')}.{k}")
@@ -61,7 +63,7 @@ def check_edition(E):
         for t in it.get('tags', []):
             if len(t) != 2 or t[1] not in ('acc', 'mkt', 'fn'): e(f'{c}: 태그 형식 오류 {t}')
             elif t[0] not in TAGEN and HANGUL.search(t[0]): e(f'{c}: TAGEN 에 없는 태그 "{t[0]}" (템플릿 TAGEN 에 영문명 추가 필요)')
-            if t[1] == 'acc' and t[0] not in ACCS: e(f'{c}: acc 태그는 6개 계정만 가능 "{t[0]}"')
+            if t[1] == 'acc' and t[0] not in ACCS: e(f'{c}: acc 태그는 관광청 계정만 가능 "{t[0]}"')
         for x in it.get('cl', []) or []:
             if x.get('c') not in CLIENTS: e(f"{c}: 알 수 없는 고객사 id {x.get('c')} (data.clients 에 있는 id 만 가능)")
             if x.get('s') not in SLOTS: e(f"{c}: 고객사 칸은 A–E 만 가능: {x.get('s')}")
