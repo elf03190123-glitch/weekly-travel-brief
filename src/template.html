@@ -195,6 +195,14 @@ footer b{color:var(--ink-2);font-weight:500}
 .std-src{margin-top:16px;background:var(--surface-2);border:1px solid var(--rule);padding:14px 18px}
 .std-src h4{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 6px;font-weight:500}
 .std-src p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.7}
+.bsp{display:grid;gap:1px;background:var(--rule-soft);border:1px solid var(--rule-soft);max-width:760px}
+.bsp-h,.bsp-r{display:grid;grid-template-columns:44px minmax(0,1fr) 96px 64px 104px;gap:12px;align-items:baseline;background:var(--surface);padding:7px 13px;font-size:13px}
+.bsp-h{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--ink-3);background:var(--surface-2)}
+.bsp-h span:nth-child(3),.bsp-h span:nth-child(4),.bsp-r span:nth-child(3),.bsp-r span:nth-child(4){text-align:right}
+.bsp-r span:nth-child(1),.bsp-r span:nth-child(3),.bsp-r span:nth-child(4){font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.bsp-n{color:var(--ink);font-weight:500;overflow-wrap:anywhere}
+.bsp-t{font-family:var(--mono);font-size:11px;color:var(--steel)}
+@media (max-width:640px){.bsp-h,.bsp-r{grid-template-columns:28px minmax(0,1fr) 64px 48px;gap:8px;padding:7px 10px}.bsp-h span:nth-child(5),.bsp-r span:nth-child(5){display:none}}
 
 .src-in{margin-top:12px;padding-top:8px;border-top:1px solid var(--rule-soft)}
 .src-1{font-size:11.5px;line-height:1.5;margin-bottom:3px}
