@@ -20333,6 +20333,1982 @@
     ]
    },
    "foot": "이번 호는 2026년 12월 14일 10:00부터 12월 21일 10:00 KST까지를 수집 구간으로 삼았습니다. 환율은 open.er-api.com 시장 중간환율(12월 21일 1,342.2원)을 썼고, 소비자심리지수는 한국은행 새 발표가 없어 11월 값 103.1을 유지했습니다. 출국자 지표는 관광공사 데이터랩 10월 값입니다. 유류할증료표는 유류할증료 탭의 12월 대한항공(KE) 값이며, 아시아나(OZ)는 10월 값을 이어 썼습니다(1월 인하분은 OB-01 기사 참조). BSP 상위 여행사 동향(하나투어·놀유니버스·모두투어)은 Section 06에 실었습니다. 고객사별 보고서는 공통 01–03과 고객사별 A–E 칸으로 배치했고, F칸 시사점은 Claude 초안(검수 전)이며 확정은 사람이 합니다."
+  },
+  {
+   "key": "w52",
+   "label": "2026-W52",
+   "sublabel": "DEC 21–27",
+   "issue": {
+    "no": "2026-W52",
+    "range": "DEC 21–27, 2026",
+    "count": 34
+   },
+   "meta": [
+    [
+     "수록",
+     "34건 (12/21 10:00 – 12/28 10:00 KST)"
+    ],
+    [
+     "수집",
+     "scripts/collect.py RSS 경로(트래블데일리·여행신문·트래비·디스커버리뉴스·TTL뉴스·인사이트코리아·이데일리·연합뉴스·뉴시스·호텔앤레스토랑·세계여행신문 GTN 목록·Skift·Hospitality Net·Rio Times Online·Further Africa·걸프 매체·구글뉴스 고객사 브랜드) + WebSearch 보강(두바이 접근성·외교부 여행경보·고객사 브랜드 원문·1차 자료)"
+    ],
+    [
+     "채택",
+     "후보 1,569건 + 날짜 없음 5건 중 34건"
+    ],
+    [
+     "제약",
+     "연합뉴스 본문 열람 불가(제목 + 다른 매체 보도로 보강) · collect.py가 한국은행 12월 소비자동향조사 수치를 읽지 못해 한은 보도자료 원문을 직접 확인 · 유타·할레쿨라니 오키나와·만다린 오리엔탈·에어링크·어스콧 인도네시아 이번 기간 신규 미확인"
+    ],
+    [
+     "작성",
+     "EJ"
+    ]
+   ],
+   "ind": [
+    {
+     "k": "원/달러 환율",
+     "ken": "KRW / USD Exchange Rate",
+     "v": "1,333.8",
+     "u": "KRW",
+     "sub": "2026.12.28 기준 · 시장 중간환율",
+     "suben": "as of 2026.12.28 · market mid-rate",
+     "src": [
+      "exchangerate-api (open.er-api.com)",
+      "2026.12.28",
+      "https://open.er-api.com/v6/latest/USD"
+     ]
+    },
+    {
+     "k": "소비자심리지수 (CCSI)",
+     "ken": "Consumer Sentiment Index (CCSI)",
+     "v": "102.0",
+     "u": "",
+     "sub": "2026년 12월 · 전월(103.1) 대비 1.1p 하락 · 3개월 연속 하락, 4월(99.2) 이후 최저",
+     "suben": "December 2026 · down 1.1 points from November (103.1) · third straight monthly decline, lowest since April (99.2)",
+     "src": [
+      "한국은행 「2026년 12월 소비자동향조사 결과」",
+      "2026.12.24",
+      "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11068078&menuNo=201264"
+     ]
+    },
+    {
+     "k": "국민 해외 출국자",
+     "ken": "Korean Outbound Departures",
+     "v": "264.0",
+     "u": "만 명",
+     "ve": "2.64M",
+     "ue": "",
+     "sub": "2026년 10월 · 전년 동월 대비 -1.4% · 2019년 같은 달의 123%",
+     "suben": "October 2026 · -1.4% YoY · 123% of Oct 2019",
+     "src": [
+      "한국관광공사 데이터랩 (법무부 국민 출국자)",
+      "2026.12.08",
+      "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=311670"
+     ]
+    }
+   ],
+   "fuel": {
+    "month": "2026년 12월",
+    "monthen": "December 2026",
+    "sub": "대한항공(KE)·아시아나항공(OZ) 국제선 편도 유류할증료 · 관광청 계정별 매칭",
+    "suben": "Korean Air (KE) and Asiana (OZ) one-way international fuel surcharge, matched to tourism board accounts",
+    "rows": [
+     {
+      "acc": "하와이",
+      "accen": "Hawaii",
+      "ke": "231,000",
+      "oz": "251,900"
+     },
+     {
+      "acc": "뉴욕",
+      "accen": "New York",
+      "ke": "377,800",
+      "oz": "301,200"
+     },
+     {
+      "acc": "샌프란시스코",
+      "accen": "San Francisco",
+      "ke": "336,400",
+      "oz": "301,200"
+     },
+     {
+      "acc": "라스베가스",
+      "accen": "Las Vegas",
+      "ke": "336,400",
+      "oz": null
+     },
+     {
+      "acc": "스페인",
+      "accen": "Spain",
+      "ke": "336,400",
+      "oz": "301,200"
+     },
+     {
+      "acc": "타히티",
+      "accen": "Tahiti",
+      "ke": null,
+      "oz": null
+     },
+     {
+      "acc": "두바이",
+      "accen": "Dubai",
+      "ke": null,
+      "oz": null
+     },
+     {
+      "acc": "유타",
+      "accen": "Utah",
+      "ke": null,
+      "oz": null
+     },
+     {
+      "acc": "독일",
+      "accen": "Germany",
+      "ke": "336,400",
+      "oz": null
+     }
+    ],
+    "note": "라스베가스는 아시아나 직항이 없어 대한항공(KE)만 해당합니다. 타히티는 대한항공·아시아나 모두 직항이 없어 해당없음으로 표시했습니다. 두바이는 대한항공이 2026년 2월 말부터 운휴 중이고, 유타는 대한항공 직항이 없어(델타 인천–솔트레이크) 해당없음으로 표시했습니다. 독일은 샌프란시스코·스페인과 같은 구간입니다. 대한항공(KE)은 유류할증료 탭의 12월 구간표 값이며, 아시아나항공(OZ)은 12월 표가 아직 반영되지 않아 10월 값을 그대로 두었습니다.",
+    "noteen": "Las Vegas has no Asiana nonstop, so only Korean Air (KE) applies. Tahiti has no nonstop service on either carrier, shown as N/A. Dubai is shown as N/A because Korean Air has suspended the route since late February 2026; Utah is N/A because Korean Air has no nonstop (Delta operates Incheon–Salt Lake City). Germany falls in the same zone as San Francisco and Spain. Korean Air (KE) figures follow the December zone table in the fuel surcharge tab; Asiana (OZ) figures still reflect the October table because the December table has not yet been loaded.",
+    "src": [
+     "유류할증료 집계 (국적사 공지 기준)",
+     "2026.11.20"
+    ]
+   },
+   "board": [
+    {
+     "n": 3,
+     "nm": "하와이",
+     "ds": "대한항공 미주 Q등급(호놀룰루 포함, 평균 29.3%↓) · 카 라이 와이키키×현대카드 2027 투숙 제휴 · 마리아나 마라톤(경쟁)",
+     "hot": true
+    },
+    {
+     "n": 3,
+     "nm": "두바이",
+     "ds": "외교부 하반기 정기 조정에서 UAE 3단계 유지 · 대한항공 복항 미정 · 국토부 평가 에미레이트 B++→B · DET 2027 ‘재방문’ 키워드",
+     "hot": true
+    },
+    {
+     "n": 2,
+     "nm": "뉴욕",
+     "ds": "대한항공 Q등급(뉴욕 왕복 최대 60만 원↓) · 노랑풍선 ‘로맨틱 뉴욕 세미팩 허니문 7일’(유나이티드 뉴어크)",
+     "hot": true
+    },
+    {
+     "n": 2,
+     "nm": "샌프란시스코",
+     "ds": "대한항공 Q등급 대상 노선 · 오리건관광청 ‘와일드우드’ 촬영지 코스(미 서북부 경쟁)",
+     "hot": true
+    },
+    {
+     "n": 3,
+     "nm": "스페인",
+     "ds": "팜투어 스페인 9일·포르투갈 연계 13일 허니문 · EES 전면 시행으로 솅겐 입국 대기 60~90분 · 상반기 검색 스페인 +20%",
+     "hot": true
+    },
+    {
+     "n": 2,
+     "nm": "타히티",
+     "ds": "에어 타히티 누이 나리타–파페에테 2027-07~11 한시 운휴 · 보라보라 U.S. News 2027 신혼여행지 1위",
+     "hot": true
+    },
+    {
+     "n": 2,
+     "nm": "라스베가스",
+     "ds": "직결 신규 없음 — 하나투어 미서부 일주 개런티 준수율 99.34% · 마카오관광청×KB국민카드 ‘럭키 마카오’(경쟁)"
+    },
+    {
+     "n": 1,
+     "nm": "독일",
+     "ds": "직결 신규 없음 — EES 시행에 따른 유럽 공항 입국 대기 증가",
+     "cold": true
+    },
+    {
+     "n": 0,
+     "nm": "유타",
+     "ds": "직결 신규 없음 — 국립공원 상업 투어 요금(2027-01-01~) 시행 후 상품 반영 대기",
+     "cold": true
+    }
+   ],
+   "items": [
+    {
+     "code": "PE-01",
+     "sec": "s1",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "장거리 전 계정",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "원/달러 환율 1,330원대 등락 — 24일 1,335.4원 마감, 1년 전(1,449.8원)보다 114원 낮아",
+     "kop": "원/달러 환율은 12월 21일 반도체 수출 호조에 3거래일째 내려 1,332.4원(전일 대비 -5.7원)에 마감했고, 22일 코스피 약세로 1,339.3원(+6.9원)으로 반등한 뒤 23일 1,338.9원, 24일 1,335.4원(-3.5원)으로 성탄 연휴를 맞았다. 주간으로는 직전 주 종가(18일 1,338.1원)보다 2.7원 낮고, 시장 중간환율은 12월 28일 1,333.8원으로 직전 호(1,342.2원)보다 8.4원 내렸다. 1년 전인 2025년 12월 24일 종가는 1,449.8원으로, 지금 원화 가치는 약 8% 높은 수준이다. 연합뉴스는 내년 환율이 1,388.7원을 밑돌면 1인당 GDP 5만 달러 달성이 가능하다는 분석도 전했다. 직전 호의 1,350원대 급등이 되돌려지면서 1~2월 출발 미주·유럽 상품의 지상비 원화 부담은 직전 호보다 약 0.6% 줄었다.",
+     "enh": "Won Trades in the 1,330s — Closes at 1,335.4 per Dollar on December 24, About 114 Won Stronger Than a Year Ago (1,449.8)",
+     "enp": "The won closed at 1,332.4 per dollar on December 21 (-5.7), its third straight decline on strong chip exports, rebounded to 1,339.3 (+6.9) on December 22 as KOSPI weakened, then eased to 1,338.9 on December 23 and 1,335.4 (-3.5) on December 24 ahead of the Christmas holiday. That is 2.7 won below the prior week's close (1,338.1 on December 18), and the market mid-rate stood at 1,333.8 on December 28, 8.4 won below last issue (1,342.2). A year earlier, on December 24, 2025, the won closed at 1,449.8, so the currency is about 8% stronger now, easing won costs for January–February Americas and Europe land arrangements by about 0.6% from last issue.",
+     "src": [
+      [
+       "뉴시스",
+       "2026.12.24",
+       "https://newsis.com/view/NISX20261224_0003923369",
+       "원·달러 환율, 3.5원 내린 1335.4원 마감(종합)"
+      ],
+      [
+       "SBS Biz",
+       "2026.12.24",
+       "https://biz.sbs.co.kr/amp/article/20000354995",
+       "달러-원 환율, 연휴 앞두고 1,330원대 중반 하락"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.21",
+       "https://www.yna.co.kr/view/AKR20261221130000002",
+       "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.23",
+       "https://www.yna.co.kr/view/AKR20261223136000002",
+       "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.23",
+       "https://www.yna.co.kr/view/AKR20261222163900002",
+       "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성"
+      ]
+     ],
+     "rg": [],
+     "note": "21·23일 종가와 1인당 GDP 기사는 연합뉴스 제목 기준(본문 열람 불가)입니다. 22일 1,339.3원은 23일 종가와 등락폭으로 역산했고, 24일 종가와 1년 전 값은 뉴시스(검색 요약) 기준입니다."
+    },
+    {
+     "code": "PE-02",
+     "sec": "s1",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "장거리 전 계정",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "국제유가 중동 긴장에 브렌트 93달러대까지 올랐다 하루 만에 3%대 급락 — 월가 “내년 70달러대”, 정제유는 따로 오를 수도",
+     "kop": "국제유가는 12월 22일(현지) 중동 무력충돌 격화로 3%대 올라 브렌트유가 5거래일 연속 상승(약 93.9달러)했지만, 23일 트럼프 대통령의 ‘이란 추가 공격 당장 계획 없다’ 발언과 미국 원유재고 82만8,000배럴 증가로 WTI는 3.62% 내린 81.29달러, 브렌트유는 3.46% 내린 90.65달러에 마감했다. 24일에는 혼조 속 WTI가 0.4% 내렸다. 직전 호의 12월 18일 브렌트유 90.02달러와 비슷한 수준으로, 올해 평균(93달러)보다는 조금 낮고 연중 최고치(126달러)보다는 크게 낮다. 파이낸셜타임스를 인용한 뉴시스 보도에 따르면 골드만삭스는 2027년 말 브렌트 70달러대 후반, 모건스탠리는 4분기 75달러를 예상했지만, JP모건은 항공유 등 정제유가 원유와 따로 오를 수 있다고 경고했다. 유류할증료는 항공유(싱가포르 MOPS) 기준이어서, 원유 전망이 내려가도 2월 이후 할증료 하락 폭은 정제유 가격에 달려 있다.",
+     "enh": "Oil Swings on Middle East Tensions — Brent Nears USD 94 Then Drops Over 3% in a Day; Wall Street Sees USD 70s Next Year, but Refined Products May Decouple",
+     "enp": "Oil rose more than 3% on December 22 (local time) as Middle East fighting escalated, giving Brent a fifth straight gain to about USD 93.9, but fell on December 23 after President Trump said there were no immediate plans for further strikes on Iran and U.S. crude stocks rose by 828,000 barrels, with WTI down 3.62% to USD 81.29 and Brent down 3.46% to USD 90.65; WTI slipped another 0.4% on December 24. Prices are close to last issue's USD 90.02 (December 18), slightly below this year's USD 93 average and far below the USD 126 peak. Citing the Financial Times, Newsis reported Goldman Sachs expects Brent in the high USD 70s by end-2027 and Morgan Stanley USD 75 in Q4, while JPMorgan warned refined products such as jet fuel could rise independently. Because surcharges track jet fuel (Singapore MOPS), the size of any post-February cut depends on refined product prices rather than crude forecasts.",
+     "src": [
+      [
+       "이투데이",
+       "2026.12.24",
+       "https://www.etoday.co.kr/news/view/2664852",
+       "국제유가, 중동 확전 우려 완화에 하루 만에 급락⋯WTI 3.6%↓"
+      ],
+      [
+       "뉴시스",
+       "2026.12.24",
+       "https://www.newsis.com/view/NISX20261224_0003923019",
+       "월가 \"내년 유가 70달러대 하락 전망…정제유와 디커플링\""
+      ],
+      [
+       "SBS Biz",
+       "2026.12.25",
+       "https://biz.sbs.co.kr/amp/article/20000355033",
+       "국제유가, 트럼프 대이란 신중론에 혼조…WTI 0.4%↓"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.23",
+       "https://www.yna.co.kr/view/AKR20261223008800072",
+       "국제유가, 중동 무력충돌 격화에 3%대↑…브렌트유 5일연속 상승"
+      ]
+     ],
+     "rg": [],
+     "note": "22일 종가는 23일 종가와 등락폭으로 역산한 값입니다. 연합뉴스는 제목만, SBS Biz는 검색 요약으로 확인했습니다. 연합뉴스 「석유 최고가, 2주 더 동결」(12/24)은 국내 유가 정책으로 제목만 확인했습니다."
+    },
+    {
+     "code": "CS-01",
+     "sec": "s4",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "스페인",
+       "acc"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "호텔스컴바인·카약 2027 상반기 검색 — 한국인 해외 항공권 검색 15%↑, 1~3일 ‘짧은 여행’ 49%↑, 일본 53%·스페인 20%↑·괌 20%↓",
+     "kop": "호텔스컴바인과 카약이 12월 21일 공개한 2027년 상반기(1~6월) 여행 대상 검색 데이터에서 한국인의 해외 항공권 검색은 전년 동기 대비 15% 늘었다. 1~3일 일정 검색이 49% 늘어 전체 검색 중 비중이 27%에서 35%로 커졌고, 목적지별로는 일본 53%(삿포로 91%)·이탈리아 33%·스페인 20%가 늘어난 반면 방콕(-23%)·발리(-29%)·괌(-20%)은 줄었다. 외국인의 한국행 검색에서는 15일 이상 장기 일정이 15% 넘게 늘었고 출발국 1위는 미국(19%)이었다. 두 회사는 이를 ‘F.L.O.W’ 트렌드로 묶어 한국인은 짧게, 외국인은 오래 머무는 흐름으로 정리했다(표본 수 비공개). 장거리 가운데 스페인·이탈리아가 증가 목적지로 꼽힌 반면 휴양지는 일제히 줄어, 상반기 장거리 수요는 유럽 문화 목적지에 쏠리는 모습이다.",
+     "enh": "Hotels Combined and KAYAK: Korean Flight Searches for H1 2027 Up 15% — Short 1–3 Day Trips +49%; Japan +53%, Spain +20%, Guam −20%",
+     "enp": "Search data for travel in the first half of 2027, released by Hotels Combined and KAYAK on December 21, show Korean overseas flight searches up 15% year on year. Searches for one-to-three-day trips rose 49%, lifting their share from 27% to 35%; Japan (+53%, Sapporo +91%), Italy (+33%) and Spain (+20%) gained while Bangkok (-23%), Bali (-29%) and Guam (-20%) fell. Among foreigners searching for Korea, stays of 15 days or more rose over 15% and the U.S. was the top origin (19%); the companies summed this up as the ‘F.L.O.W’ trend (sample size undisclosed). Spain and Italy were the long-haul gainers while beach destinations all declined.",
+     "src": [
+      [
+       "TTL뉴스",
+       "2026.12.21",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3174156",
+       "호텔스컴바인·카약, 2027 여행 트렌드 'F.L.O.W' 발표…한국인은 짧게, 외국인은 오래"
+      ],
+      [
+       "호텔앤레스토랑",
+       "2026.12.21",
+       "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22684",
+       "호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.22",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73128",
+       "호텔스컴바인, 2027 여행 트렌드 ‘F.L.O.W’ 발표"
+      ]
+     ],
+     "rg": [
+      "japan",
+      "spain",
+      "europe",
+      "guam-saipan",
+      "sea"
+     ],
+     "note": "수치는 TTL뉴스·호텔앤레스토랑 기준입니다. 트래블데일리 기사는 제목만 확인했습니다. 표본 수는 공개되지 않았습니다."
+    },
+    {
+     "code": "CS-02",
+     "sec": "s4",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "오키나와현 조사, 한국인 관광객 72.7%가 렌터카 — 외국인 평균(55.9%)보다 16.8%p 높아, 한국인 방문객 60만6,600명(+28.8%)",
+     "kop": "오키나와현의 2025회계연도(2025년 4월~2026년 3월) 외국인 관광객 실태조사에서 국제선으로 입국한 한국인의 렌터카 이용률은 72.7%로 외국인 평균(55.9%)보다 16.8%포인트 높았다(대만 52.7%·홍콩 52.8%·중국 22.3%). 반면 한국인의 모노레일 이용은 18.4%(평균 32.9%), 노선버스는 9.4%(평균 19.8%)에 그쳤다. 입국 공항별로는 시모지시마 87.3%·나하 72.2%·이시가키 63.1%가 렌터카를 탔다. 같은 기간 한국인 관광객은 60만6,600명으로 전년 대비 28.8% 늘어 대만에 이어 외국인 2위였다. 한국인의 오키나와 여행이 자유 일정·드라이브 중심이라는 점이 수치로 확인돼, 북부·외곽 리조트까지 직접 운전해 가는 수요가 크다는 뜻이다.",
+     "enh": "Okinawa Survey: 72.7% of Korean Visitors Rent Cars — 16.8 Points Above the Foreign Average (55.9%); Korean Arrivals 606,600 (+28.8%)",
+     "enp": "Okinawa Prefecture's survey of foreign visitors for fiscal 2025 (April 2025–March 2026) found 72.7% of Koreans arriving on international flights rented cars, 16.8 points above the foreign average of 55.9% (Taiwan 52.7%, Hong Kong 52.8%, China 22.3%), while only 18.4% used the monorail (average 32.9%) and 9.4% took route buses (average 19.8%). By arrival airport, the rate was 87.3% at Shimojishima, 72.2% at Naha and 63.1% at Ishigaki. Korean visitors totaled 606,600 in the period, up 28.8% and second only to Taiwan. The data confirm that Korean trips to Okinawa are self-drive and independent, with strong demand for driving to resorts outside Naha.",
+     "src": [
+      [
+       "뉴시스",
+       "2026.12.23",
+       "https://www.newsis.com/view/NISX20261221_0003918025",
+       "日 오키나와서 ‘오른쪽 핸들’ 잡는 한국인…10명 중 7명 렌터카 이용"
+      ]
+     ],
+     "rg": [
+      "japan"
+     ],
+     "note": "단일 매체 출처입니다. 오키나와현 조사 원문과 표본 수는 확인하지 못했습니다."
+    },
+    {
+     "code": "OB-01",
+     "sec": "s2",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "11월 국민 해외여행객 245만3,038명, 전년 대비 0.6%↓ — 1~11월 누적 2,717만 명(+1.4%), 방한객은 188만 명(+17.9%)",
+     "kop": "11월 국민 해외여행객은 245만3,038명으로 전년 동월(246만7,701명)보다 0.6% 줄어, 10월(-1.4%)에 이어 두 달 연속 감소했다. 1~11월 누적은 2,717만4,344명으로 전년보다 1.4% 늘었다. 같은 달 방한 외래객은 188만2,018명으로 17.9% 늘었고 2019년 같은 달의 129.2%였으며, 1~11월 누적 2,114만8,286명(+21.4%)으로 연간 2,000만 명을 처음 넘었다. 비수기인 11월에 출국은 정체, 방한은 급증하는 흐름이 겹치면서 항공 공급이 인바운드 수요 쪽으로 기울고 있어, 아웃바운드 상품은 좌석보다 수요 확보가 과제가 되고 있다.",
+     "enh": "November Korean Outbound Travelers at 2,453,038, Down 0.6% — January–November Total 27.17 Million (+1.4%); Inbound 1.88 Million (+17.9%)",
+     "enp": "Korean outbound travelers numbered 2,453,038 in November, down 0.6% from 2,467,701 a year earlier and a second straight monthly decline after October (-1.4%), bringing the January–November total to 27,174,344 (+1.4%). Inbound arrivals rose 17.9% to 1,882,018, 129.2% of November 2019, and reached 21,148,286 for January–November (+21.4%), passing 20 million for the first time. With outbound flat and inbound surging in the low season, air capacity is tilting toward inbound demand, making demand generation rather than seats the challenge for outbound products.",
+     "src": [
+      [
+       "트래블데일리",
+       "2026.12.27",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73153",
+       "비수기 11월 인·아웃바운드 성적표"
+      ],
+      [
+       "뉴시스",
+       "2026.12.24",
+       "https://www.newsis.com/view/NISX20261224_0003923380",
+       "11월 방한객 188만 명…10개월 연속 역대 같은 달 '최다'"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.24",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110789",
+       "관광공사, 2026년 11월 방한 외래객 188만 명 돌파… 누적 2,115만 명으로 '코로나 이전 완전 초과'"
+      ]
+     ],
+     "rg": [],
+     "note": "출국자 수치는 트래블데일리 기준이며 다른 매체로 교차 확인하지 못했습니다. 지표 카드(출국자)는 관광공사 데이터랩 10월 값(outbound.json)을 그대로 두었습니다. 11월 출국의 2019년 대비 수치는 기사에 없습니다."
+    },
+    {
+     "code": "OB-02",
+     "sec": "s2",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "인천공항 2026년 여객 7,911만 명(+6.8%) 역대 최다·국제선 세계 2위 — 2027년 8,299만 명 전망, 성탄 연휴 이틀 출국 21만 명",
+     "kop": "인천국제공항공사는 2026년 여객이 7,911만 명으로 2025년(7,407만 명)보다 6.8% 늘어 역대 최다가 되고, 국제선 여객(7,856만 명)은 런던 히드로에 이어 세계 2위가 될 것으로 전망했다. 환승객은 991만 명으로 23.1% 늘었다. 2027년 여객은 중립 시나리오 8,299만 명(+5.6%), 위축 8,004만 명(+1.9%), 낙관 8,526만 명(+8.5%)으로 제시됐다. 성탄 연휴인 12월 24~25일 이틀간 인천공항 출국 예상객은 21만4,520명(하루 약 10만7,000명)이었다. 국민 출국자가 정체(OB-01)인 가운데 공항 성장은 환승·방한이 이끌고 있어, 2027년 장거리 좌석 증가분도 환승 수요와 나눠 쓰게 된다.",
+     "enh": "Incheon Airport Expects a Record 79.11 Million Passengers in 2026 (+6.8%), Second in the World for International Traffic — 82.99 Million Forecast for 2027; 214,520 Departures Over Christmas",
+     "enp": "Incheon International Airport Corporation expects 79.11 million passengers in 2026, up 6.8% from 74.07 million in 2025 and a record, with international traffic of 78.56 million ranking second in the world after London Heathrow; transfer passengers rose 23.1% to 9.91 million. Its 2027 scenarios are 82.99 million (+5.6%) in the base case, 80.04 million (+1.9%) in a downturn and 85.26 million (+8.5%) in an upside case. Departures over December 24–25 were forecast at 214,520 (about 107,000 a day). With Korean outbound flat (OB-01), airport growth is driven by transfer and inbound traffic, which will share any added long-haul seats in 2027.",
+     "src": [
+      [
+       "뉴시스",
+       "2026.12.21",
+       "https://www.newsis.com/view/NISX20261220_0003916563",
+       "인천공항, 올해 역대 최다 여객 7911만명 전망…세계 2위"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.21",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73104",
+       "인천공항, 2027년 여객 8000만 시대 열린다"
+      ],
+      [
+       "이데일리",
+       "2026.12.24",
+       "https://www.edaily.co.kr/News/Read?newsId=05631766645681800",
+       "올해 출근은 벌써 끝?…연차 나흘에 열흘 휴가, 공항엔 21만명"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.21",
+       "https://www.yna.co.kr/view/AKR20261221091900065",
+       "올해 인천공항 국제선 여객, 역대 최대 7천856만명 전망"
+      ]
+     ],
+     "rg": [],
+     "note": "2027년 시나리오 수치가 전체 여객인지 국제선인지 매체마다 표현이 다릅니다(여기서는 전체 여객으로 적었습니다). 성탄 연휴 출국은 전년 비교가 없습니다. 연합뉴스는 제목만 확인했습니다."
+    },
+    {
+     "code": "OB-03",
+     "sec": "s2",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "나리타·간사이도 2027년 4월부터 공항시설사용료 인상 — 나리타 T1·T2 2,460→3,100엔(+26%), 간사이 T1 3,310→3,680엔",
+     "kop": "나리타공항은 2027년 4월 1일 발권분부터 제1·2터미널 국제선 출국 여객 시설사용료를 2,460엔에서 3,100엔으로 약 26% 올리고, LCC용 제3터미널도 1,370엔에서 1,730엔으로 올린다. 간사이공항 제1터미널은 3,310엔에서 3,680엔(+11.2%)으로 오르며 국토교통성이 12월 18일 인가했다(피치·춘추가 쓰는 제2터미널은 제외). 히로시마(2,520엔)·고치(상한 1,300엔)도 새로 사용료를 받는다. 2026년 7월 출국세가 3,000엔으로 오른 데 이어, 나리타·간사이 제1터미널 출국이면 출국세와 시설사용료만 1인 약 5만~5만5,000원이 된다. 방일 한국인 연 1,000만 명 시장에서 일본 단거리 상품의 세금·공항비 비중이 커져, 저가 단거리와 장거리의 총액 격차가 조금 좁혀진다.",
+     "enh": "Narita and Kansai to Raise Airport Facility Charges From April 2027 — Narita T1/T2 From JPY 2,460 to 3,100 (+26%), Kansai T1 From JPY 3,310 to 3,680",
+     "enp": "Narita Airport will raise its international departing passenger service facility charge for Terminals 1 and 2 from JPY 2,460 to 3,100 (about +26%) for tickets issued from April 1, 2027, and for LCC Terminal 3 from JPY 1,370 to 1,730. Kansai Terminal 1 rises from JPY 3,310 to 3,680 (+11.2%), approved by the transport ministry on December 18 (Terminal 2, used by Peach and Spring, is excluded), and Hiroshima (JPY 2,520) and Kochi (up to JPY 1,300) will start charging. Following the July 2026 rise in Japan's departure tax to JPY 3,000, departure tax plus facility charges at Narita or Kansai T1 will total about KRW 50,000–55,000 per person, narrowing slightly the total-price gap between budget short-haul and long-haul trips.",
+     "src": [
+      [
+       "여행신문",
+       "2026.12.28",
+       "https://www.traveltimes.co.kr/news/articleView.html?idxno=500996",
+       "일본 공항시설사용료 잇따라 인상…내년 4월부터 나리타·간사이도 합류"
+      ],
+      [
+       "나리타국제공항 보도자료 (1차 출처)",
+       "2026.12.23",
+       "https://www.narita-airport.jp/ko/news/psfc_revision/",
+       "국제선 여객 서비스 시설 사용료(PSFC) 개정 안내"
+      ]
+     ],
+     "rg": [
+      "japan"
+     ],
+     "note": "나리타 금액·적용일은 공항 공지 원문(업데이트일 2026.12.23)으로 확인했습니다. 간사이·히로시마·고치 금액과 원화 환산은 여행신문 기준입니다."
+    },
+    {
+     "code": "AL-01",
+     "sec": "s5",
+     "tags": [
+      [
+       "하와이",
+       "acc"
+      ],
+      [
+       "뉴욕",
+       "acc"
+      ],
+      [
+       "샌프란시스코",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "통합 대한항공, 미주 7개 노선에 ‘Q등급’ 신설 — 기존 최저 운임보다 평균 29.3%(왕복 30만~60만 원) 낮게, 일부 등급은 9.1~13.9% 인상",
+     "kop": "대한항공은 통합 출범일(12월 17일)부터 애틀랜타·LA·뉴욕·시애틀·샌프란시스코·워싱턴·호놀룰루 7개 미주 노선에 최저 예약등급 ‘Q등급’ 상시 운임을 새로 만들었다. Q등급은 기존 최저 운임보다 왕복 30만~60만 원, 평균 29.3% 낮으며, 2027년 취항하는 뉴어크에도 Q를 포함한 10개 등급이 적용된다. 반면 미주 일부 예약등급 운임은 9.1~13.9% 올려, 회사는 ‘원가 반영 최소 조정’이라고 설명했다. 대한항공은 12월 한국발 73개 노선 할인에 이어 1월 88개 노선 최대 10% 할인도 예고했다. 1월 유류할증료 인하(직전 호 OB-01, 미주 왕복 24만1,800원↓)와 겹쳐 하와이·뉴욕·샌프란시스코 조기 발권 총액이 낮아지는 반면, 등급 구성이 바뀌어 단체·패키지 요금표는 다시 확인해야 한다.",
+     "enh": "Integrated Korean Air Adds a ‘Q’ Fare Class on Seven U.S. Routes — Averaging 29.3% (KRW 300,000–600,000 Round Trip) Below the Previous Lowest Fare, While Some Classes Rise 9.1–13.9%",
+     "enp": "From its integration date of December 17, Korean Air introduced a standing ‘Q’ booking class, its lowest, on seven U.S. routes: Atlanta, Los Angeles, New York, Seattle, San Francisco, Washington and Honolulu. Q fares are KRW 300,000–600,000 round trip, or 29.3% on average, below the previous lowest fare, and Newark, launching in 2027, will also get ten classes including Q, while some other U.S. booking classes rose 9.1–13.9%, which the airline called a minimal cost-based adjustment. Combined with lower January surcharges, early-booking totals for Hawaii, New York and San Francisco fall, but changed class structures mean group and package fare sheets need rechecking.",
+     "src": [
+      [
+       "이데일리",
+       "2026.12.26",
+       "https://www.edaily.co.kr/News/Read?newsId=01220166645682456",
+       "\"미국 왕복 항공권 최대 60만원 싸진다\"…대한항공 무슨 일"
+      ],
+      [
+       "헤럴드경제",
+       "2026.12.26",
+       "https://biz.heraldcorp.com/article/10980468",
+       "주 7개 노선에 Q등급 신설…왕복 최대 60만원↓"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.26",
+       "https://www.yna.co.kr/view/AKR20261224171500003",
+       "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑"
+      ]
+     ],
+     "rg": [
+      "us",
+      "hawaii",
+      "new-york",
+      "san-francisco",
+      "us-direct"
+     ],
+     "note": "내용은 이데일리 본문 기준입니다. 헤럴드경제는 검색 요약, 연합뉴스는 제목만 확인했습니다. 뉴어크 적용은 헤럴드경제 기준입니다.",
+     "cl": [
+      {
+       "c": "hawaii",
+       "s": "B"
+      },
+      {
+       "c": "renaissance-honolulu",
+       "s": "B"
+      },
+      {
+       "c": "new-york",
+       "s": "B"
+      },
+      {
+       "c": "san-francisco",
+       "s": "B"
+      },
+      {
+       "c": "american-airlines",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "AL-02",
+     "sec": "s5",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "대한항공 일본 확대 — 인천–히로시마 12월 23일 매일 취항(A321neo), 인천–기타큐슈 2027년 2~3월 정기성 전세기 매일",
+     "kop": "대한항공은 12월 23일 인천–히로시마 노선에 신규 취항해 A321neo(182석)로 매일 운항한다(인천 10:35 출발·12:15 도착, 귀국편 13:25 출발·15:25 도착). 인천–기타큐슈에는 2027년 2월 1일부터 3월 27일까지 B737-8(158석) 정기성 전세기를 매일 띄우고(인천 19:00 출발), 하계 운항도 추진한다. 대한항공은 기타큐슈(인구 약 89만 명, 규슈 2위 도시)를 후쿠오카·구마모토·나가사키·가고시마·오이타 노선과 묶어 규슈 다구간 여행을 내세웠다. 방일 한국인이 1~11월 1,026만 명으로 처음 1,000만 명을 넘은 가운데(직전 호 OB-02), 통합 국적사가 일본 2선 도시 공급을 LCC와 직접 겨루는 단계다.",
+     "enh": "Korean Air Expands in Japan — Daily Incheon–Hiroshima From December 23 (A321neo); Daily Incheon–Kitakyushu Scheduled Charters in February–March 2027",
+     "enp": "Korean Air launched daily Incheon–Hiroshima service on December 23 with a 182-seat A321neo (departing Incheon 10:35, arriving 12:15; returning 13:25–15:25). It will also fly daily scheduled charters on Incheon–Kitakyushu with a 158-seat 737-8 from February 1 to March 27, 2027 (departing Incheon 19:00) and is seeking summer service. The airline is pitching Kitakyushu, Kyushu's second city with about 890,000 people, alongside its Fukuoka, Kumamoto, Nagasaki, Kagoshima and Oita routes for multi-city Kyushu trips, as the integrated carrier competes directly with LCCs on secondary Japanese cities after Korean visitors to Japan passed 10 million.",
+     "src": [
+      [
+       "트래블데일리",
+       "2026.12.23",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73140",
+       "대한항공, 일본 노선 늘린다"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110679",
+       "대한항공, 내년 2~3월 인천~기타큐슈 노선 정기성 전세기 매일 운항"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110680",
+       "대한항공, 인천~히로시마 노선 신규 취항 기념행사 개최"
+      ]
+     ],
+     "rg": [
+      "japan"
+     ],
+     "note": "전년 대비 일본 노선 공급 수치는 기사에 없습니다."
+    },
+    {
+     "code": "AL-03",
+     "sec": "s5",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "진에어, 12월 24일 인천–호찌민 취항(주 7회, 189석) — 다낭·나트랑·푸꾸옥 이어 네 번째 베트남 노선",
+     "kop": "진에어는 12월 24일 인천–호찌민 노선에 취항해 189석 기재로 주 7회 운항한다(인천 21:30 출발·호찌민 다음 날 01:15 도착, 귀국편 02:15 출발·인천 09:15 도착). 위탁 수하물 15kg을 무료로 주고, 스타링크 무료 와이파이를 B737-8부터 연말까지 전 기재로 넓힌다. 다낭·나트랑·푸꾸옥에 이은 진에어의 네 번째 베트남 노선이며, 같은 시기 부산발 나트랑·방콕도 재개했다. 베트남이 아고다 한국인 예약 2위(직전 호 CS-02)인 가운데, 휴양지 중심이던 LCC 베트남 공급이 상용·장기 체류 수요가 큰 호찌민으로 넓어지고 있다.",
+     "enh": "Jin Air Launches Incheon–Ho Chi Minh City on December 24 (Daily, 189 Seats) — Its Fourth Vietnam Route After Da Nang, Nha Trang and Phu Quoc",
+     "enp": "Jin Air began daily Incheon–Ho Chi Minh City service on December 24 with 189-seat aircraft, departing Incheon at 21:30 and arriving at 01:15, returning at 02:15 to land at 09:15. It includes 15 kg of free checked baggage and is extending free Starlink Wi-Fi from its 737-8s to the whole fleet by year-end. It is the carrier's fourth Vietnam route after Da Nang, Nha Trang and Phu Quoc, and Busan–Nha Trang and Busan–Bangkok resumed around the same time, broadening LCC Vietnam capacity from resorts to business- and long-stay-heavy Ho Chi Minh City.",
+     "src": [
+      [
+       "세계여행신문",
+       "2026.12.28",
+       "https://www.gtn.co.kr/home/news/news_view.asp?news_seq=83319",
+       "진에어, 인천~호찌민 하늘길 열었다"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.28",
+       "https://www.yna.co.kr/view/AKR20261228032300003",
+       "진에어, 24일부터 인천∼호찌민 취항…주 7회 운항"
+      ]
+     ],
+     "rg": [
+      "sea"
+     ],
+     "note": "내용은 세계여행신문 기준이며(발행일 미표기 — 수집일 기준) 연합뉴스는 제목만 확인했습니다. 탑승률 수치는 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "ascott-vietnam",
+       "s": "B"
+      }
+     ]
+    },
+    {
+     "code": "AL-04",
+     "sec": "s5",
+     "tags": [
+      [
+       "두바이",
+       "acc"
+      ],
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "국토부 2026년 상반기 항공서비스 평가 — 국적사 국제선 정시성 C++→A, 미주 우수 외항사는 유나이티드, 에미레이트는 B++→B로 하락",
+     "kop": "국토교통부의 2026년 상반기(1~6월) 항공교통서비스 평가(국적사 11곳·외항사 44곳)에서 국적사 국제선 운항 신뢰성(정시성) 평균 등급은 C++에서 A로 올랐고, 국내선은 B+에서 B++, 외항사 평균은 B+에서 B++로 개선됐다. 국내선·국제선 모두 ‘매우 우수’는 에어부산·대한항공이었고, 외항사는 에어마카오·ANA였다. 노선별 우수 외항사로는 미주 유나이티드항공, 일본 ANA, 중국 중국남방항공, 유럽 KLM이 꼽혔다. 반면 중동 공역 제한 영향으로 에미레이트는 B++에서 B, 에티하드는 A에서 B++로 내려갔고, 외항사 이용자 보호 등급도 A에서 B++로 떨어졌다. 미주에서 유나이티드가 외항사 1위로 평가되고 중동 항공사 평가는 낮아져, 두바이·중동 경유 상품의 신뢰성 설명이 필요한 시점이다.",
+     "enh": "Transport Ministry H1 2026 Airline Service Ratings — Korean Carriers’ International Punctuality Up From C++ to A; United Best Foreign Carrier on U.S. Routes; Emirates Slips From B++ to B",
+     "enp": "In the transport ministry's first-half 2026 air service evaluation of 11 Korean and 44 foreign airlines, Korean carriers' average international on-time reliability rating rose from C++ to A, domestic from B+ to B++, and foreign carriers' average from B+ to B++. Air Busan and Korean Air were rated ‘excellent’ on both domestic and international, as were Air Macau and ANA among foreign carriers, and the best foreign airlines by region were United (Americas), ANA (Japan), China Southern (China) and KLM (Europe). With Middle East airspace restrictions, Emirates fell from B++ to B and Etihad from A to B++, and foreign carriers' passenger-protection rating slipped from A to B++.",
+     "src": [
+      [
+       "뉴시스",
+       "2026.12.23",
+       "https://www.newsis.com/view/NISX20261223_0003920497",
+       "국적 항공사 운항 정시성 개선…국제선 평가등급 C++서 A로 상승"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.27",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73152",
+       "항공사 운항 신뢰성···노선별 우수 외항사는?"
+      ]
+     ],
+     "rg": [
+      "middle-east",
+      "dubai"
+     ],
+     "note": "정시율 절대값은 기사에 없습니다. 아메리칸항공·델타는 기사에 언급이 없습니다.",
+     "cl": [
+      {
+       "c": "dubai",
+       "s": "B"
+      },
+      {
+       "c": "american-airlines",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "TT-01",
+     "sec": "s3",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "한국, 중국 단체 무비자 2027년 말까지 연장 — 한중 FTA로 한국 자본 여행사도 중국인 해외여행 판매 길, KATA 진출 수요 조사",
+     "kop": "정부는 중국인 단체관광객 무비자 입국을 2027년 12월 31일까지 1년 연장했고, 중국은 12월 1일 한국 등 49개국 무비자를 2028년 12월 31일까지 2년 연장했다. 여행업계는 불확실성이 줄었다고 보며, 교원투어 여행이지는 12월 1~7일 접수된 2027년 출발 중국 상품 예약이 직전 주보다 65.6% 늘었다고 밝혔다. 11월 18일 타결된 한중 FTA 서비스 후속협상으로 한국 자본 100% 여행사가 중국 23개 개방지역에서 국내·인바운드 등록(자본금 30만 위안·보증금 20만 위안) 2년 뒤 아웃바운드 허가(추가 보증금 120만 위안)를 받아 중국인 해외여행 상품을 팔 수 있게 됐다. 한국여행업협회(KATA)는 2027년 1월 22일까지 진출 수요 설문을 받는다. 중국 무비자가 2028년까지 확정되면서 중국은 단거리 시장에서 일본과 겨루는 상시 목적지가 됐다.",
+     "enh": "Korea Extends Visa-Free Entry for Chinese Groups to End-2027 — Korea–China FTA Lets Korean-Owned Agencies Sell Outbound Trips to Chinese Travelers; KATA Surveys Demand",
+     "enp": "Korea extended visa-free entry for Chinese tour groups by a year to December 31, 2027, after China on December 1 extended visa-free entry for Koreans and 48 other nationalities by two years to December 31, 2028; Kyowon Tour's Travel Easy said bookings for 2027 China departures received December 1–7 rose 65.6% from the prior week. Under the Korea–China FTA services deal concluded on November 18, wholly Korean-owned agencies in 23 opened Chinese regions can sell outbound trips to Chinese travelers after registering for domestic and inbound business (CNY 300,000 capital and CNY 200,000 deposit) and applying two years later for an outbound license (an additional CNY 1.2 million deposit). The Korea Association of Travel Agents is surveying interest until January 22, 2027, as China becomes a fixed short-haul rival to Japan.",
+     "src": [
+      [
+       "여행신문",
+       "2026.12.28",
+       "https://www.traveltimes.co.kr/news/articleView.html?idxno=500981",
+       "한중 무비자 연장에 여행업계 불확실성 완화"
+      ],
+      [
+       "여행신문",
+       "2026.12.23",
+       "https://www.traveltimes.co.kr/news/articleView.html?idxno=500960",
+       "“기존 중국 여행사 인수하면 2년 단축되나” 한중 FTA 타결에 쏟아진 질문들"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.21",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73108",
+       "中 아웃바운드 시장 개방···설문조사 진행"
+      ]
+     ],
+     "rg": [
+      "greater-china"
+     ],
+     "note": "온라인 플랫폼은 외자 50% 미만으로 제한됩니다(여행신문). 기존 중국 여행사 인수 시 자격 승계 여부는 설명회에서 질문만 나왔습니다."
+    },
+    {
+     "code": "TT-02",
+     "sec": "s3",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "관세청 여행자 세관신고 웹 해킹, 86만 명 이름·여권번호 일부 노출 추정 — 투어비스도 로그인 우회 침입, 하반기 업계 보안 사고 잇따라",
+     "kop": "관세청은 여행자 휴대품 세관신고 웹에서 AI 활용으로 추정되는 비정상 접근을 12월 22일 확인해 차단했으며, 약 86만 명의 성명·생년월일·여권번호 앞 3자리(뒤 6자리는 가림)·일부 신고내역이 노출된 것으로 추정했다. 관세청은 24일 긴급대책회의를 열고 국정원·한국인터넷진흥원(KISA)에 합동 점검을 요청했다. 앞서 투어비스(타이드스퀘어, BSP 13위)는 12월 17일 밤~18일 새벽 로그인 절차를 우회한 접근으로 이름·아이디·연락처 등 6개 항목이 조회됐다며 21일 피해 고객에게 개별 통지했다(결제정보 제외, 규모 비공개). 여행신문은 올 하반기 아마데우스(토파스 사용 여행사 약 4,000곳 영향)·트래볼루션·줌줌투어·부킹닷컴·놀유니버스 등 업계 보안 사고가 잇따랐다고 정리했다. 여권 정보와 예약 정보가 함께 노출되는 사고가 이어지면서 여행사·항공사를 사칭한 결제 유도 사기 경고가 필요하다.",
+     "enh": "Customs Traveler Declaration Site Hacked, Exposing Names and Partial Passport Numbers of About 860,000 — Tourvis Also Breached as Travel-Sector Incidents Pile Up",
+     "enp": "The Korea Customs Service said it detected and blocked suspected AI-assisted abnormal access to its online traveler declaration system on December 22, with names, birth dates, the first three digits of passport numbers (the last six masked) and some declaration details of about 860,000 people likely exposed; it held an emergency meeting on December 24 and asked the National Intelligence Service and KISA for a joint inspection. Earlier, Tourvis (Tidesquare, 13th in BSP) said an intrusion bypassing its login on the night of December 17–18 exposed six data items including names, IDs and contact details, notifying affected customers on December 21 (no payment data; scale undisclosed). Travel Times listed a string of second-half incidents at Amadeus (affecting about 4,000 Topas-using agencies), Travolution, ZoomZoomTour, Booking.com and Nol Universe, raising the risk of phishing that impersonates agencies and airlines.",
+     "src": [
+      [
+       "이데일리",
+       "2026.12.25",
+       "https://www.edaily.co.kr/News/Read?newsId=01597366645682128",
+       "여행자 세관신고 웹 해킹…\"86만명 정보 노출 추정\""
+      ],
+      [
+       "연합뉴스",
+       "2026.12.25",
+       "https://www.yna.co.kr/view/AKR20261225038052002",
+       "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)"
+      ],
+      [
+       "여행신문",
+       "2026.12.23",
+       "https://www.traveltimes.co.kr/news/articleView.html?idxno=500980",
+       "투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라"
+      ]
+     ],
+     "rg": [],
+     "note": "관세청 건은 이데일리 본문 기준이며 연합뉴스는 제목만 확인했습니다. 투어비스 건은 여행신문 단독 보도로 다른 매체 확인이 없습니다. 유출 기간은 조사 중입니다."
+    },
+    {
+     "code": "TT-03",
+     "sec": "s3",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "한국 출발 항공권이 해외 OTA에서 더 싼 이유 — 항공사 NDC 직접 공급·시장별 운임 차등·중국·동남아 애그리게이터 운임 유입",
+     "kop": "여행신문은 한국 출발 항공권이 국내 여행사보다 해외 OTA에서 더 싸게 팔리는 이유를 유통 구조에서 찾았다. 항공사가 GDS 수수료를 줄이려 NDC·API로 애그리게이터에 직접 운임을 공급하고(선예치금 차감 방식), 판매 시장별로 운임을 달리 매기면서 중국·동남아 애그리게이터가 받은 운임이 글로벌 OTA를 거쳐 한국 소비자에게 노출된다는 것이다. 국내 여행사는 BSP·GDS 중심 발권 구조여서 같은 항공편이라도 가격 경쟁에서 밀린다고 지적했다(가격 차이 금액은 기사에 없음). 하반기 대한항공 등이 쓰는 아마데우스 관련 사고(TT-02)와 함께, 발권 채널이 GDS에서 NDC·애그리게이터로 옮겨 가는 속도가 한국 여행사 항공 판매 점유율에 직접 영향을 주는 단계다.",
+     "enh": "Why Korea-Origin Tickets Are Cheaper on Foreign OTAs — Airlines’ Direct NDC Supply, Market-Specific Fares and Chinese/Southeast Asian Aggregator Fares",
+     "enp": "Travel Times traced why Korea-origin air tickets often sell for less on foreign OTAs than at Korean agencies to distribution structure: airlines cut GDS fees by supplying aggregators directly via NDC and APIs (drawing on prepaid deposits) and price by point of sale, so fares obtained by Chinese and Southeast Asian aggregators reach Korean consumers through global OTAs. Korean agencies, built around BSP and GDS ticketing, lose on price for the same flight (the article gives no price gap figures). The pace of the shift from GDS to NDC and aggregators now directly affects Korean agencies' share of air sales.",
+     "src": [
+      [
+       "여행신문",
+       "2026.12.28",
+       "https://www.traveltimes.co.kr/news/articleView.html?idxno=500976",
+       "한국 출발 항공권인데 왜 해외 OTA가 더 저렴할까…“유통 구조에 답 있다”"
+      ]
+     ],
+     "rg": [],
+     "note": "단일 매체 분석 기사입니다. 구체적인 가격 차이 사례와 수치는 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "american-airlines",
+       "s": "C"
+      },
+      {
+       "c": "azul",
+       "s": "C"
+      }
+     ]
+    },
+    {
+     "code": "TT-04",
+     "sec": "s3",
+     "tags": [
+      [
+       "스페인",
+       "acc"
+      ],
+      [
+       "독일",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "솅겐 29개국 EES 전면 운영 — 11월 이용객이 여름보다 36% 적은데도 입국 대기 60~90분, 일부 3시간 이상",
+     "kop": "유럽연합(솅겐 29개국)의 출입국시스템(EES)이 전면 운영되면서 비EU 여행자는 첫 입국 때 지문과 얼굴 정보를 등록해야 한다. 팜투어가 인용한 유럽 공항·항공 4개 단체 자료에 따르면 11월 이용객이 여름 성수기보다 36% 적은데도 입국 대기는 60~90분, 일부 공항은 3시간을 넘었다. 국제공항협의회 유럽지부(ACI Europe)는 지난 6월 45개 공항 조사에서 성수기 최대 3.5시간 대기를 경고한 바 있다. 루브르 등 주요 관광지 입장료 인상도 겹쳐, 팜투어는 신혼여행 일정에 입국 여유 시간과 도시 수 조정을 권했다. 스페인·독일 등 유럽 장거리 상품은 첫 도시 일정과 환승 연결 시간을 다시 짜야 하는 상황이다.",
+     "enh": "EES Fully Live Across 29 Schengen States — Entry Queues of 60–90 Minutes, Some Over Three Hours, Even With November Traffic 36% Below Summer",
+     "enp": "With the EU Entry/Exit System now fully operating across the 29 Schengen states, non-EU travelers must register fingerprints and facial images on first entry. Data from four European airport and airline associations cited by Palm Tour show entry waits of 60–90 minutes, and over three hours at some airports, in November even though traffic was 36% below the summer peak; ACI Europe had warned in June, after surveying 45 airports, of peak waits up to 3.5 hours. With entry fees also rising at sites such as the Louvre, Palm Tour advised honeymooners to allow more time and fewer cities, meaning Spain, Germany and other European itineraries need longer first-day and connection buffers.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.24",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110809",
+       "입국 대기 3시간, 오른 입장료… 팜투어, 변화하는 유럽 하늘길 앞 ‘신혼여행의 방식’을 묻다"
+      ],
+      [
+       "Euronews",
+       "2026.06.01",
+       "https://www.euronews.com/2026/06/01/ees-delays-wizz-air-urges-brits-to-arrive-at-european-airports-three-hours-before-flight",
+       "EES delays: Wizz Air urges Brits to arrive at European airports three hours before flight"
+      ]
+     ],
+     "rg": [
+      "europe",
+      "spain",
+      "germany"
+     ],
+     "note": "Euronews는 6월 배경 자료(검색 요약)입니다. 이데일리 「영국, EU 떠나니 여행도 힘들다…독일 공항서 최대 2시간 대기」(12/27, 구글뉴스 경유)는 원문 URL을 찾지 못해 출처에서 뺐습니다. 입장료 인상 금액은 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "spain",
+       "s": "B"
+      },
+      {
+       "c": "germany",
+       "s": "B"
+      }
+     ]
+    },
+    {
+     "code": "PL-01",
+     "sec": "s6",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "모두투어(BSP 6위) 2027 경영방침 ‘사업 체질 개선’ — 1분기 출발 예약 20.8%↑, 12~2월 중국 비중 23.2%(+6.5%p), 노쇼핑 설명회·현지 점검",
+     "kop": "모두투어는 12월 18일 2027년 경영방침을 ‘사업 체질 개선으로 질적·양적 동반 성장’으로 정하고 AI 사업 혁신·상품 경쟁력·고객 신뢰·수익 중심의 4대 목표를 내놨다. 2027년 1분기 출발 예약은 전년 같은 시점보다 20.8% 많고, 2026년 연간 송객은 일본 약 39%·중국 약 25% 증가, 하이클래스 송객은 전년의 약 3.5배로 전망했다. 12~2월 출발 예약 중 중국 비중은 23.2%로 전년 동기(16.7%)보다 6.5%포인트 높으며, 중국 전 상품 노쇼핑 정책(직전 호 PL-01, 발표 뒤 일주일 예약 24.3%↑)의 안착을 위해 12월 22일 대전 설명회(대리점 40여 명)에 이어 1월 서울·경기권 설명회와 장자제·옌지·칭다오 현지 점검을 한다. 모두투어는 2026년 1~3분기 누적 BSP 발권액 2,381억 원(4.9%)으로 6위이며, 부산 출발 크루즈 전세선 2항차와 대리점·자사몰 균형 성장도 계획에 넣었다.",
+     "enh": "Mode Tour (No. 6 in BSP) Sets ‘Structural Reform’ for 2027 — Q1 Departures Up 20.8%; China Share of December–February Bookings 23.2% (+6.5 Points); No-Shopping Briefings and Site Checks",
+     "enp": "Mode Tour declared its 2027 management policy on December 18, ‘structural reform for qualitative and quantitative growth’, with four goals: AI-driven business innovation, product competitiveness, customer trust and profitability. Bookings for Q1 2027 departures are 20.8% ahead of a year earlier, and it expects 2026 passengers to Japan up about 39% and to China about 25%, with high-end passengers about 3.5 times last year. China accounts for 23.2% of December–February departures, up 6.5 points from 16.7%, and to bed in its all-China no-shopping policy it held a Daejeon briefing for about 40 agents on December 22, with Seoul-area sessions in January and on-site checks in Zhangjiajie, Yanji and Qingdao. Mode Tour ranks sixth in Q1–Q3 2026 BSP ticketing with KRW 238.1 billion (4.9%) and also plans two Busan-departure charter cruises.",
+     "src": [
+      [
+       "TTL뉴스",
+       "2026.12.21",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3174188",
+       "모두투어, 2027년 경영방침 '사업 체질 개선으로 질적·양적 동반 성장' 선포"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.21",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73111",
+       "모두투어, “사업 체질 개선 하겠다”"
+      ],
+      [
+       "TTL뉴스",
+       "2026.12.24",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3175468",
+       "모두투어, 중국 전 상품 노쇼핑 안착 위해 설명회·현장 점검 추진"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.27",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73150",
+       "모두투어, 中 ‘노쇼핑’ 안착 위한 경쟁력 강화"
+      ]
+     ],
+     "rg": [
+      "greater-china",
+      "japan"
+     ],
+     "note": "BSP 순위·발권액은 브리프 하단 BSP 표(2026년 1~3분기 누적, 7월 제외) 기준입니다. 송객 증가율은 회사 전망치입니다."
+    },
+    {
+     "code": "PL-02",
+     "sec": "s6",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "라스베가스",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "하나투어(BSP 1위) FIT 강화 — 3분기 FIT 이용객 15%↑, 항공권 검색에 3개 도시 비교·적정가 표시, ‘올해의 상품’ 미서부 일주 개런티 준수율 99.34%",
+     "kop": "하나투어는 3분기 개별여행(FIT) 이용객이 전년 동기보다 약 15% 늘었다며 FIT 강화를 내세웠다. 항공권 검색은 최대 3개 도시 요금을 한 번에 비교하고, 최근 14일 평균가 대비 현재 요금의 적정 여부와 최근 60일 최저가 추이를 보여 주도록 바꿨으며, 가격 알림은 현재가보다 5% 낮은 값을 기본으로 한다. 1~10월 출발 상품 중 5개 부문 29개를 고른 ‘2026 올해의 상품’에서는 다낭 상품이 만족도 93.12점으로 가장 높았고, 미서부 일주가 출발 확정(개런티) 준수율 99.34%로 1위였다. 하나투어는 2026년 1~3분기 누적 BSP 발권액 8,581억 원(17.7%)으로 1위로, 패키지 1위 회사가 항공권 단품 판매에서도 OTA와 정면 경쟁하는 구도다. 국립공원 요금 인상을 앞둔 미서부 일주가 출발 확정률에서는 여전히 가장 안정적인 상품으로 평가됐다.",
+     "enh": "Hana Tour (No. 1 in BSP) Strengthens FIT — Q3 FIT Customers Up 15%; Flight Search Adds Three-City Comparison and Fair-Price Signals; U.S. West Tour Tops Guaranteed Departures at 99.34%",
+     "enp": "Hana Tour said its independent (FIT) customers grew about 15% year on year in Q3 and is stepping up FIT. Its flight search now compares fares for up to three cities at once, shows whether today's fare is reasonable versus the 14-day average along with a 60-day low trend, and sets price alerts 5% below the current fare by default. In its ‘2026 Products of the Year’ (29 products in five categories from January–October departures), a Da Nang product scored highest for satisfaction (93.12) and the U.S. West grand tour ranked first for guaranteed-departure compliance at 99.34%. The BSP leader (KRW 858.1 billion, 17.7% in Q1–Q3 2026) is now competing head-on with OTAs in standalone air sales.",
+     "src": [
+      [
+       "트래블데일리",
+       "2026.12.23",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73141",
+       "하나투어 'FIT' 강화"
+      ],
+      [
+       "트래비",
+       "2026.12.23",
+       "https://www.travie.com/news/articleView.html?idxno=56366",
+       "‘최대 3개 도시 요금 한눈에’ 하나투어 항공권 검색 기능 개편"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.21",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73105",
+       "하나투어, ‘2026 올해의 상품’ 선정"
+      ]
+     ],
+     "rg": [
+      "las-vegas",
+      "san-francisco",
+      "us-direct",
+      "sea"
+     ],
+     "note": "올해의 상품의 판매량은 공개되지 않았습니다. 미서부 일주의 구체적 경유 도시는 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "las-vegas",
+       "s": "C"
+      },
+      {
+       "c": "san-francisco",
+       "s": "C"
+      }
+     ]
+    },
+    {
+     "code": "PL-03",
+     "sec": "s6",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "마이리얼트립(BSP 3위) 2026 결산 — 항공 1위 후쿠오카·중국 투어 약 21배, 투어비스(BSP 13위) 상반기 예약은 일본 51.4%·베트남 10.8%",
+     "kop": "마이리얼트립이 공개한 2026년 1~11월 예약 결산에서 항공권 1위는 후쿠오카, 숙박과 투어·액티비티 1위는 오사카였고 상위 10개 도시 중 5곳이 일본이었다. 중국 투어·액티비티 예약은 약 21배로 늘어 무비자 시행 2년 만에 현지 투어 비중이 두 배가 됐고, 다카마쓰 예약은 전년의 3배를 넘었다. 투어비스가 집계한 2027년 상반기(1~6월) 출발 항공권 유효 예약은 국제선이 93%이고 1~2월 출발이 85.1%였으며, 도시별로 오사카 12.1%·도쿄 11.4%·후쿠오카 9.6%·삿포로 6.5%·나트랑 5.9%·다낭 4.9% 순, 상위 20개 도시 기준 일본 51.4%·베트남 10.8%였다. 두 OTA(2026년 1~3분기 BSP 3위 4,307억 원, 13위 타이드스퀘어 1,102억 원) 모두 상위 목적지가 일본·베트남 단거리에 몰려 있어, 장거리 목적지는 OTA 결산 순위에 드러나지 않았다.",
+     "enh": "MyRealTrip (No. 3 in BSP) 2026 Review: Fukuoka Tops Flights, China Tours Up About 21x — Tourvis (No. 13) H1 2027 Bookings 51.4% Japan, 10.8% Vietnam",
+     "enp": "MyRealTrip's January–November 2026 booking review put Fukuoka first for flights and Osaka first for stays and tours, with five of the top ten cities in Japan; China tours and activities grew about 21-fold, doubling the local-tour share two years into visa-free entry, and Takamatsu bookings more than tripled. Tourvis's valid bookings for January–June 2027 departures are 93% international and 85.1% for January–February, led by Osaka (12.1%), Tokyo (11.4%), Fukuoka (9.6%), Sapporo (6.5%), Nha Trang (5.9%) and Da Nang (4.9%), with Japan at 51.4% and Vietnam at 10.8% of the top 20 cities. Both OTAs (No. 3 in BSP at KRW 430.7 billion and No. 13 Tidesquare at KRW 110.2 billion in Q1–Q3 2026) are concentrated on short-haul Japan and Vietnam, with no long-haul destination in their top rankings.",
+     "src": [
+      [
+       "호텔앤레스토랑",
+       "2026.12.21",
+       "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22685",
+       "마이리얼트립, 2026 해외여행 결산 발표"
+      ],
+      [
+       "전자신문",
+       "2026.12.21",
+       "https://www.etnews.com/20261221000204",
+       "일본은 여전히 강세, 중국은 달라졌다…2026년 해외여행 결산"
+      ],
+      [
+       "세계여행신문",
+       "2026.12.28",
+       "https://www.gtn.co.kr/home/news/news_view.asp?news_seq=83320",
+       "투어비스 “내년 상반기 해외여행 키워드는 엔저·근거리·설 연휴”"
+      ]
+     ],
+     "rg": [
+      "japan",
+      "greater-china",
+      "sea"
+     ],
+     "note": "마이리얼트립 수치는 호텔앤레스토랑 기준이며 전자신문은 검색 요약입니다. 투어비스 자료는 세계여행신문 단독(발행일 미표기 — 수집일 기준)이며 전년 대비 증감은 없습니다.",
+     "cl": [
+      {
+       "c": "ascott-vietnam",
+       "s": "A"
+      }
+     ]
+    },
+    {
+     "code": "PL-04",
+     "sec": "s6",
+     "tags": [
+      [
+       "두바이",
+       "acc"
+      ],
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "노랑풍선(BSP 5위)·한진트래블(17위) 상품 교차 판매 — 첫 상품 이집트·요르단 9일, 대한항공 카이로 직항 전세기 2027년 1~2월 6회",
+     "kop": "노랑풍선과 한진트래블이 서로의 판매 채널에서 상대 회사 상품을 파는 교차 판매에 나섰다. 한진트래블은 이집트·요르단 같은 프리미엄 장거리를, 노랑풍선은 싱가포르·방콕·보라카이·캄보디아 상품을 맡는다. 첫 상품은 이집트·요르단 7박 9일로 대한항공 카이로 직항 전세기(2027년 1월 1일~2월 5일, 총 6회)를 쓰고 특급 호텔 6박과 와디럼 돔 캠프 1박을 넣었다(노랑풍선 회원 5만 포인트 추가). 두 회사는 2026년 1~3분기 누적 BSP 발권액 각각 2,833억 원(5위)·636억 원(17위)이다. 한-이집트 운수권 확대(직전 호 AS-02)에 이어 국적사 직항 전세기가 이집트에 투입되면서, 두바이·도하 경유가 중심이던 이집트 수요 일부가 직항으로 옮겨 간다.",
+     "enh": "Yellow Balloon (No. 5 in BSP) and Hanjin Travel (No. 17) Cross-Sell Each Other’s Products — First Up: Nine-Day Egypt–Jordan Tour on Six Korean Air Cairo Charters in January–February 2027",
+     "enp": "Yellow Balloon and Hanjin Travel have begun cross-selling each other's products through their own channels, with Hanjin supplying premium long-haul such as Egypt and Jordan and Yellow Balloon supplying Singapore, Bangkok, Boracay and Cambodia. The first product is a seven-night, nine-day Egypt–Jordan tour using six Korean Air nonstop charters to Cairo between January 1 and February 5, 2027, with six nights in deluxe hotels and one at a Wadi Rum dome camp. The two rank fifth (KRW 283.3 billion) and 17th (KRW 63.6 billion) in Q1–Q3 2026 BSP ticketing. After last issue's expansion of Korea–Egypt traffic rights, Korean-carrier charters will shift some Egypt demand that used to route via Dubai or Doha.",
+     "src": [
+      [
+       "트래블데일리",
+       "2026.12.27",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73149",
+       "‘노랑풍선-한진’ 협업하면 어떤 시너지 날까?"
+      ],
+      [
+       "머니투데이",
+       "2026.12.24",
+       "https://www.mt.co.kr/stock/2026/12/24/2026122409033497421",
+       "노랑풍선, 한진트래블과 손잡고 여행상품 교차 판매…상호 시너지 확대"
+      ]
+     ],
+     "rg": [
+      "africa",
+      "middle-east",
+      "sea"
+     ],
+     "note": "상품 내용은 트래블데일리 기준이며 머니투데이는 검색 요약입니다. 계약 조건·가격은 공개되지 않았습니다.",
+     "cl": [
+      {
+       "c": "dubai",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "PK-01",
+     "sec": "s9",
+     "tags": [
+      [
+       "뉴욕",
+       "acc"
+      ],
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "노랑풍선 ‘로맨틱 뉴욕 세미팩 허니문 7일’ — 휴양지 대신 도심 허니문, 유나이티드 인천–뉴어크 직항·노마드 5박·8시간 스냅 촬영",
+     "kop": "노랑풍선은 휴양지가 아닌 도시형 신혼여행 상품 ‘로맨틱 뉴욕 세미팩 허니문 7일’을 내놨다. 유나이티드항공 인천–뉴어크 직항에 노마드 지역 이노사이드 바이 멜리아 뉴욕 노마드 5박(조식)과 공항 픽업·샌딩을 묶고, 포토가이드와 약 8시간 스냅 촬영(원본 전체·보정본 15장)·랜드마크 차량 투어·자유의 여신상 페리·하이라인과 브루클린 브리지 파크 야경 투어를 넣었으며 나머지는 자유 일정이다(가격·출발일 비공개). 노랑풍선은 2026년 1~3분기 누적 BSP 발권액 2,833억 원(5.9%)으로 5위다. 대한항공이 2027년 5월 뉴어크에 매일 취항하고 Q등급 운임을 신설하는(AL-01) 가운데, 몰디브·발리 중심이던 허니문 수요를 뉴욕으로 끌어오는 상품이 대상사에서 나왔다.",
+     "enh": "Yellow Balloon Launches ‘Romantic New York Semi-Package Honeymoon, 7 Days’ — A City Honeymoon on United’s Incheon–Newark Nonstop, Five Nights in NoMad and an Eight-Hour Photo Shoot",
+     "enp": "Yellow Balloon launched a city honeymoon, ‘Romantic New York Semi-Package Honeymoon, 7 Days’, pairing United's Incheon–Newark nonstop with five nights (breakfast included) at INNSiDE by Meliá New York NoMad and airport transfers, plus an eight-hour photo shoot with a guide (all originals and 15 edited images), a landmark car tour, the Statue of Liberty ferry and High Line and Brooklyn Bridge Park night tours, with the rest free (price and dates undisclosed). Yellow Balloon is fifth in Q1–Q3 2026 BSP ticketing (KRW 283.3 billion, 5.9%). With Korean Air adding daily Newark service in May 2027 and new Q fares (AL-01), a target operator is pulling honeymoon demand from beach destinations toward New York.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.22",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110497",
+       "노랑풍선, 도심형 신혼여행 상품 ‘로맨틱 뉴욕 세미팩 허니문 7일’ 출시"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.22",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73116",
+       "노랑풍선, 휴양지 아닌 뉴욕으로 허니문"
+      ]
+     ],
+     "rg": [
+      "new-york"
+     ],
+     "note": "가격·출발일·수요 수치는 공개되지 않았습니다.",
+     "cl": [
+      {
+       "c": "new-york",
+       "s": "C"
+      }
+     ]
+    },
+    {
+     "code": "PK-02",
+     "sec": "s9",
+     "tags": [
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "롯데관광개발, 알래스카항공 비즈니스석 결합 ‘알래스카 크루즈 10일’(2027년 4~9월) — 中 센츄리 크루즈 국내 단독 총판도 4년 연속",
+     "kop": "롯데관광개발은 인천–시애틀 알래스카항공 비즈니스석과 크루즈 7박을 묶은 8박 10일 알래스카 크루즈 패키지를 2027년 4월 24일~9월 19일 운영한다. NCL 노르웨이지안 앙코르(17만 톤)는 토요일, MSC 포에시아(9만 톤)는 일요일 출발이며 글레이셔베이·트레이시 암 피오르 등을 들른다(가격 비공개). 또 12월 21일 중국 센츄리 크루즈와 국내 단독 총판(GSA) 계약을 4년 연속 연장해, 2027년 1~12월 인천–충칭 직항을 쓰는 장강삼협 상품을 매일 출발시키고 충칭 입국·우한 출국 코스를 새로 넣었다. 직전 호 캐나다 로키 상품(W51 PK-02)에 이어 시애틀 비즈니스석 결합 장거리 프리미엄 상품을 연달아 낸 것으로, 미국 직항 도시가 크루즈·캐나다 상품의 관문으로 쓰이고 있다.",
+     "enh": "Lotte Tour Development Launches a 10-Day Alaska Cruise With Alaska Airlines Business Class (April–September 2027) — Also Renews Exclusive Korea GSA for China’s Century Cruises for a Fourth Year",
+     "enp": "Lotte Tour Development will run an eight-night, ten-day Alaska cruise package from April 24 to September 19, 2027, combining Alaska Airlines business class between Incheon and Seattle with a seven-night cruise on Norwegian Encore (170,000 tons, Saturdays) or MSC Poesia (90,000 tons, Sundays) via Glacier Bay and Tracy Arm (price undisclosed). On December 21 it also renewed its exclusive Korea GSA deal with China's Century Cruises for a fourth year, offering daily 2027 Yangtze Three Gorges departures using the Incheon–Chongqing nonstop and adding a Chongqing-in, Wuhan-out routing. Following last issue's Canadian Rockies product, it is again building long-haul premium products on business-class routings through Seattle.",
+     "src": [
+      [
+       "트래블데일리",
+       "2026.12.21",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73101",
+       "롯데관광, 알래스카 크루즈 패키지 출시"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.21",
+       "https://www.yna.co.kr/view/AKR20261221074100030",
+       "롯데관광개발, 항공편 결합한 알래스카 유람선 여행 상품 출시"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.22",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73121",
+       "롯데관광, 중국 리버크루즈 독점 판매 지속"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.22",
+       "https://www.yna.co.kr/view/AKR20261222089600030",
+       "롯데관광개발, 中센츄리 크루즈와 4년 연속 국내 단독 총판 계약"
+      ]
+     ],
+     "rg": [
+      "us-other",
+      "us-direct",
+      "greater-china"
+     ],
+     "note": "내용은 트래블데일리 기준이며 연합뉴스는 제목만 확인했습니다. 가격·판매 실적은 공개되지 않았습니다."
+    },
+    {
+     "code": "CD-01",
+     "sec": "s7",
+     "tags": [
+      [
+       "샌프란시스코",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "오리건관광청, 영화 ‘와일드우드’ 국내 개봉(2027-01-06) 맞춰 포틀랜드 필름 트레일 코스 소개",
+     "kop": "오리건관광청 한국사무소는 포틀랜드를 배경으로 한 영화 ‘와일드우드’의 2027년 1월 6일 국내 개봉에 맞춰 촬영지 여행 코스를 소개했다. 포레스트 파크(약 21㎢)와 와일드우드 트레일(약 48km), 피톡 맨션·세인트존스 브리지, 영화 ‘구니스’ 촬영지 아스토리아를 묶었고, 2026년 개통 100주년을 맞은 ‘신들의 다리’도 넣었다. 오리건은 한국 직항이 없어 시애틀·샌프란시스코를 거쳐 들어가는 목적지로, 미국 서부 관광청이 영화·콘텐츠를 앞세워 한국 시장 노출을 늘리고 있다. 캘리포니아관광청의 ‘하이웨이 1’ 다큐 상영(직전 호 CD-01)에 이어, 국립공원 요금 부담으로 미서부 일정이 바뀌는 시점에 서북부 도시·자연 코스가 대안으로 제시되는 흐름이다.",
+     "enh": "Travel Oregon Promotes a Portland Film Trail as ‘Wildwood’ Opens in Korea on January 6, 2027",
+     "enp": "Travel Oregon's Korea office presented a film-location itinerary timed to the January 6, 2027 Korean release of ‘Wildwood’, set in Portland, covering Forest Park (about 21 km²) and the roughly 48 km Wildwood Trail, Pittock Mansion, the St. Johns Bridge, Astoria (where ‘The Goonies’ was filmed) and the Bridge of the Gods, which marked its centenary in 2026. Oregon has no Korea nonstop and is reached via Seattle or San Francisco, and U.S. West boards are using film content to raise visibility in Korea; after Visit California's ‘Highway 1’ screening last issue, Pacific Northwest city and nature routes are being offered as alternatives while park fees reshape U.S. West itineraries.",
+     "src": [
+      [
+       "TTL뉴스",
+       "2026.12.23",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3175161",
+       "오리건관광청, '와일드우드' 개봉 맞춰 오리건 필름 트레일 여행 코스 소개"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.23",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73133",
+       "오리건 배경 영화 '와일드우드' 1월 한국 개봉"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110647",
+       "오리건관광청, 영화 ‘와일드우드’ 국내 개봉 연계 촬영지 코스 소개"
+      ]
+     ],
+     "rg": [
+      "us-other"
+     ],
+     "note": "내용은 TTL뉴스 기준이며 트래블데일리·디스커버리뉴스는 제목만 확인했습니다. 한국인 방문객 수치는 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "san-francisco",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "CD-02",
+     "sec": "s7",
+     "tags": [
+      [
+       "하와이",
+       "acc"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "마리아나관광청, 로타 마라톤(2027-01-30)·사이판 마라톤(2-20) 한국 참가자 모집 — ‘런트립’으로 겨울 수요 공략",
+     "kop": "마리아나관광청은 2027년 1월 30일 로타 마라톤과 2월 20일 스케쳐스 사이판 마라톤(세계육상연맹·AIMS 공인)의 한국 참가자를 모집한다. 12월 31일까지 얼리버드 혜택을 주며, 사이판 대회 접수는 2월 17일 16시에 마감한다. 트래블데일리는 이를 ‘2027 첫 런트립’ 수요로 소개했고, 같은 주 교원투어도 몽골 울란바토르 마라톤 참가권을 넣은 런트립 상품을 냈다. 하와이와 겨울 휴양 수요를 나누는 사이판이 마라톤 대회를 앞세워 재방문·액티브 여행객을 끌어들이는 흐름이다.",
+     "enh": "Marianas Visitors Authority Recruits Korean Runners for the Rota Marathon (January 30, 2027) and Saipan Marathon (February 20) — Targeting Winter ‘Run-Trip’ Demand",
+     "enp": "The Marianas Visitors Authority is recruiting Korean runners for the Rota Marathon on January 30, 2027 and the Skechers Saipan Marathon on February 20, certified by World Athletics and AIMS, with early-bird benefits through December 31 and Saipan registration closing at 16:00 on February 17. Travel Daily framed the races as the first ‘run-trip’ of 2027, and Kyowon Tour launched an Ulaanbaatar marathon run-trip package the same week. Saipan, which competes with Hawaii for winter beach demand, is using races to attract repeat and active travelers.",
+     "src": [
+      [
+       "TTL뉴스",
+       "2026.12.23",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3175136",
+       "마리아나관광청, 2027년 1월 로타·2월 사이판 마라톤 참가자 모집"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.23",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73139",
+       "2027 첫 런트립 ‘사이판’에서"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110637",
+       "마리아나관광청, 2027년 ‘로타·사이판 마라톤’ 연속 개최 일정 발표"
+      ]
+     ],
+     "rg": [
+      "guam-saipan"
+     ],
+     "note": "참가자 수·한국인 방문객 수치는 기사에 없습니다. 트래블데일리·디스커버리뉴스는 제목만 확인했습니다. 교원투어 울란바토르 런트립(TTL뉴스·인사이트코리아 12/24)은 별도 기사로 싣지 않았습니다.",
+     "cl": [
+      {
+       "c": "hawaii",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "CD-03",
+     "sec": "s7",
+     "tags": [
+      [
+       "라스베가스",
+       "acc"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "마카오정부관광청×KB국민카드 ‘럭키 마카오’ — 해외 결제 10% 할인·클룩 최대 20%·디럭스 3박 시 1박 무료",
+     "kop": "마카오정부관광청은 KB국민카드와 여행 영상 ‘럭키 마카오’를 공개하고 단계별 할인 혜택을 내놨다. 트래블러스 체크카드로 마카오에서 결제하면 10% 할인(전월 20만 원 이상 사용, 월 최대 1만 원), 클룩 최대 20% 쿠폰(2027년 3월 31일까지), 쇼핑 최대 10% 캐시백(9월 30일까지)을 주고, 참여 호텔 디럭스 객실 3박 시 1박을 무료로 준다. 카드사와 손잡고 결제 단계 혜택으로 단거리 복합리조트 수요를 끌어들이는 방식으로, 홍콩과 묶여 팔리는 마카오가 독자 프로모션을 강화하고 있다. 복합리조트·공연형 목적지라는 점에서 라스베가스와, 같은 주강 삼각주 숙박 수요를 두고는 홍콩 호텔과 경쟁한다.",
+     "enh": "Macao Government Tourism Office and KB Kookmin Card Launch ‘Lucky Macao’ — 10% Off Card Spending, Up to 20% on Klook and a Free Night With Three Deluxe Nights",
+     "enp": "The Macao Government Tourism Office and KB Kookmin Card released a travel video, ‘Lucky Macao’, with tiered benefits: 10% off Travelers check-card spending in Macao (with KRW 200,000 prior-month use, capped at KRW 10,000 a month), Klook coupons of up to 20% through March 31, 2027, up to 10% shopping cashback through September 30, and a free night with three nights in a deluxe room at participating hotels. Partnering with a card issuer to add payment-stage incentives, Macao is promoting itself separately from Hong Kong, competing with Las Vegas as an integrated-resort destination and with Hong Kong hotels for Pearl River Delta stays.",
+     "src": [
+      [
+       "TTL뉴스",
+       "2026.12.22",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3174773",
+       "KB국민카드·마카오정부관광청, 여행 영상 '럭키 마카오' 공개…단계별 할인·캐시백"
+      ]
+     ],
+     "rg": [
+      "greater-china"
+     ],
+     "note": "단일 매체 출처입니다. 참여 호텔 명단과 마카오 한국인 방문객 수치는 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "regal-hk",
+       "s": "D"
+      },
+      {
+       "c": "las-vegas",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "CW-01",
+     "sec": "s8",
+     "tags": [
+      [
+       "타히티",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "에어 타히티 누이, 2027년 7~11월 나리타–파페에테 한시 운휴 — 연료비 급등 탓, 같은 기간 LA 노선은 주 11회→14회",
+     "kop": "에어 타히티 누이는 나리타–파페에테(TN087/088, B787-9) 노선을 나리타 출발 기준 2027년 7월 7일~11월 1일, 파페에테 출발 7월 5일~10월 30일 한시 운휴하고 11월 2일 재개한다. 해외 항공 매체들은 연료비 급등과 시장 여건을 사유로 들었고, 예약 승객에게는 수수료 없는 환불·일정 변경과 시드니·오클랜드·LA 경유 대체편을 안내한다. 같은 기간 파페에테–LA는 주 11회에서 14회(7월 8일~)로 늘었다가 9월 2일부터 13회로 운항해 2019년 수준을 회복한다. 2026년 9월 국내에 ‘2027년부터 연중 운항’으로 알려졌던 도쿄 노선이 다시 계절 운항으로 돌아가면서, 한국발 타히티 여행의 성수기(7~10월) 일본 경유 선택지가 사라진다. 2028년에는 운휴 기간이 4월 말~10월 말로 길어질 것이라는 보도도 있다.",
+     "enh": "Air Tahiti Nui to Suspend Narita–Papeete From July to November 2027 on Soaring Fuel Costs — Los Angeles Rises From 11 to 14 Weekly Flights",
+     "enp": "Air Tahiti Nui will suspend Narita–Papeete (TN087/088, Boeing 787-9) from July 7 to November 1, 2027 ex-Narita and July 5 to October 30 ex-Papeete, resuming on November 2; international aviation media cite soaring fuel costs and market conditions, and booked passengers are offered fee-free refunds or changes and alternatives via Sydney, Auckland or Los Angeles. Papeete–Los Angeles rises from 11 to 14 weekly flights from July 8 and runs 13 from September 2, back to 2019 levels. The Tokyo route, reported in Korea in September 2026 as going year-round from 2027, reverts to seasonal service, removing the Japan connection for Korean travelers in the July–October peak, and some reports say the 2028 suspension could run from late April to late October.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110661",
+       "에어 타히티 누이, 오는 2027년 7월~11월 나리타~파페에테 노선 한시 운휴"
+      ],
+      [
+       "AeroRoutes",
+       "2026.12.21",
+       "https://www.aeroroutes.com/eng/261221-tnns27",
+       "Air Tahiti Nui 2H27 Service Changes"
+      ],
+      [
+       "AeroTime",
+       "2026.12.22",
+       "https://www.aerotime.aero/articles/air-tahiti-nui-cuts-papeete-tokyo-to-seasonal-service-amid-spiraling-fuel-cost",
+       "Air Tahiti Nui cuts Papeete-Tokyo to seasonal service amid spiraling fuel cost"
+      ]
+     ],
+     "rg": [
+      "tahiti",
+      "japan"
+     ],
+     "note": "운휴 날짜는 디스커버리뉴스 기준이며 AeroRoutes는 예약 마감 구간을 08JUL27–30OCT27로 적어 하루이틀 다릅니다. 운휴 사유는 해외 매체 기준(디스커버리뉴스 기사에는 사유 없음)입니다. AeroTime은 검색 요약이며 날짜는 확인하지 못했습니다(12월 기사). 2028년 전망은 검색 요약 기준입니다.",
+     "cl": [
+      {
+       "c": "tahiti",
+       "s": "B"
+      }
+     ]
+    },
+    {
+     "code": "CW-02",
+     "sec": "s8",
+     "tags": [
+      [
+       "타히티",
+       "acc"
+      ],
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "Consumer / SNS",
+       "fn"
+      ]
+     ],
+     "koh": "보라보라, U.S. News 2027 세계 최고 신혼여행지 1위·타히티섬 10위 — 2025년 허니문 방문객 3만1,100명, 한국인 826명(+36.5%)",
+     "kop": "타히티관광청은 U.S. News & World Report의 ‘2027 Best Vacations’ 신혼여행지 순위에서 보라보라가 1위, 타히티섬이 10위(전년 11위)에 올랐다고 밝혔다. 순위는 1,600곳 이상을 편집진 평가와 독자 투표로 합산했으며, 같은 매체의 ‘세계 최고 여행지’에서 보라보라는 마추픽추에 이어 2위였다. 관광청 통계로 2025년 타히티 제도 허니문 방문객은 3만1,100명(평균 12.5일 체류, 1인 약 4,345달러 지출), 전체 방문객은 28만1,227명으로 역대 최고였고, 한국인은 826명으로 36.5% 늘었다. 2027년은 수상 방갈로 탄생 60주년(1967년 라이아테아)이어서, 직항이 없는 한국 시장에서는 몰디브와 겨루는 허니문 판매의 근거가 된다. 다만 같은 주 발표된 도쿄 노선 운휴(CW-01)로 성수기 경유 선택지는 줄었다.",
+     "enh": "Bora Bora Named World’s Best Honeymoon Destination for 2027 by U.S. News, Tahiti Island 10th — 31,100 Honeymooners in 2025; Korean Visitors 826 (+36.5%)",
+     "enp": "Tahiti Tourisme said Bora Bora ranked first and Tahiti island tenth (up from 11th) among honeymoon destinations in U.S. News & World Report's ‘2027 Best Vacations’, which combines editorial assessment and reader votes across more than 1,600 places; Bora Bora was also second, after Machu Picchu, in the outlet's World's Best Places to Visit. Its statistics show 31,100 honeymooners visited The Islands of Tahiti in 2025 (average 12.5-day stay, about USD 4,345 spent per person), total visitors hit a record 281,227, and Korean visitors rose 36.5% to 826. 2027 marks 60 years of the overwater bungalow (Raiatea, 1967), giving a sales hook against the Maldives in a market without nonstop flights, though this week's Tokyo route suspension (CW-01) narrows peak-season connections.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.24",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110811",
+       "[타히티관광청] 보라보라 세계 1위·타히티섬 10위… 남태평양 118개 섬이 다시 주목받는 이유"
+      ],
+      [
+       "TTL뉴스",
+       "2026.12.24",
+       "http://www.ttlnews.com/news/articleView.html?idxno=3175651",
+       "타히티 보라보라 2027 세계 최고의 신혼여행지 1위… 타히티섬도 10위"
+      ],
+      [
+       "트래비",
+       "2026.12.24",
+       "https://www.travie.com/news/articleView.html?idxno=56369",
+       "몰디브 아니라고? 2027 신혼여행지 세계 1위는 '이 섬'"
+      ]
+     ],
+     "rg": [
+      "tahiti"
+     ],
+     "note": "순위 기관과 통계는 디스커버리뉴스 기준입니다. 트래비 기사는 제목만 확인했습니다.",
+     "cl": [
+      {
+       "c": "tahiti",
+       "s": "E"
+      }
+     ]
+    },
+    {
+     "code": "CW-03",
+     "sec": "s8",
+     "tags": [
+      [
+       "두바이",
+       "acc"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "두바이관광청 2027 키워드 ‘재방문’ — 미래박물관 재개관·에어택시 상용화 예고, 외교부 하반기 정기 조정서 UAE 3단계 유지·대한항공 복항 미정",
+     "kop": "트래비는 두바이관광청(DET)이 12월 17일 미디어데이(직전 호 CW-01)에서 2027년 키워드로 ‘재방문’을 내세웠다며, 2026년 9월 휴관한 미래박물관의 2027년 1분기 재개관, 두바이 도로교통청(RTA) 에어택시의 2027년 상업 운항(DXB–마리나부터), 11월 26일 재개관한 알 파히디 요새 박물관 등을 소개했다. 두바이 방문객은 2025년 1,959만 명(3년 연속 최대)이었고 2026년 1~10월 968만 명(10월 115만 명, 2월 이후 최고)으로, 최대 시장은 서유럽(182만7,000명, 19%)이다. 그러나 외교부가 12월 22일 발표한 하반기 여행경보 정기 조정(12월 23일 시행)에 UAE는 포함되지 않아 전역 3단계(3월 8일~)가 유지됐고, 대한항공 인천–두바이 재개 공지와 에미레이트 부산 취항 소식도 이번 주 없었다. 역내에서는 에티하드가 아부다비–리야드·담맘 운항 중단을 2027년 1월 20일까지 늘렸고, 에미레이트는 베이루트 공항 도로 봉쇄로 12월 27~28일 일부 편을 결항해, 한국 수요 회복은 7월 정기 조정 이전의 수시 조정 여부에 달려 있다.",
+     "enh": "Dubai Tourism’s 2027 Keyword Is ‘Return Visits’ — Museum of the Future Reopening and Air Taxis Ahead; UAE Stays at Level 3 in Korea’s Regular Advisory Review, Korean Air Return Still Undated",
+     "enp": "Travie reported that Dubai's Department of Economy and Tourism (DET), at its December 17 media day, set ‘return visits’ as its 2027 theme, highlighting the Museum of the Future's reopening in Q1 2027 after closing in September 2026, RTA air taxis targeting commercial service in 2027 starting with DXB–Marina, and the Al Fahidi Fort museum reopened on November 26. Dubai drew 19.59 million visitors in 2025, a third straight record, and 9.68 million in January–October 2026 (1.15 million in October, the highest since February), with Western Europe the largest market (1.827 million, 19%). However, Korea's second-half regular travel advisory review, announced December 22 and effective December 23, left the UAE out, keeping the nationwide Level 3 in place since March 8, and there was no news this week of Korean Air resuming Incheon–Dubai or Emirates launching Busan. Regionally, Etihad extended its Abu Dhabi–Riyadh/Dammam suspension to January 20, 2027 and Emirates cancelled some Beirut flights on December 27–28 because of an airport road blockade, so a Korean recovery depends on an ad hoc review before the next regular one in July.",
+     "src": [
+      [
+       "트래비",
+       "2026.12.24",
+       "https://www.travie.com/news/articleView.html?idxno=56356",
+       "2027년 두바이가 여행자를 반기는 방법"
+      ],
+      [
+       "외교부 보도자료 (1차 출처)",
+       "2026.12.22",
+       "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377914",
+       "외교부, 2026년도 하반기 여행경보 정기 조정"
+      ],
+      [
+       "Khaleej Times",
+       "2026.11.24",
+       "https://www.khaleejtimes.com/uae/dubai-records-international-visitors-millions-despite-dip-tourism",
+       "Dubai records international visitors in millions despite dip in tourism"
+      ],
+      [
+       "Khaleej Times",
+       "2026.12.27",
+       "https://www.khaleejtimes.com/business/aviation/etihad-extends-flight-cancellations-riyadh-dammam-january-20",
+       "Etihad extends flight cancellations to Riyadh, Dammam until January 20"
+      ],
+      [
+       "Khaleej Times",
+       "2026.12.27",
+       "https://www.khaleejtimes.com/business/aviation/emirates-flights-beirut-suspended-blockade-december-27-28",
+       "Emirates cancels some flights to Beirut amid blockade, suspension of operations"
+      ]
+     ],
+     "rg": [
+      "dubai",
+      "middle-east"
+     ],
+     "note": "외교부 정기 조정 보도자료에 UAE 언급이 없어 ‘3단계 유지’로 적었습니다. Khaleej Times 방문객 기사(11/24, 기간 전 배경)는 검색 요약입니다. 이로운뉴스 「여행경보 3단계 속 두바이 몰디브 신혼여행 접수 61% 늘었다」(12/25, 구글뉴스 경유)는 원문을 찾지 못해 싣지 않았습니다. 「무한도전 런 인 두바이」(12/24 방송)는 두바이 런 측 초청으로 DET 관여가 확인되지 않아 싣지 않았습니다.",
+     "cl": [
+      {
+       "c": "dubai",
+       "s": "E"
+      },
+      {
+       "c": "dubai",
+       "s": "B"
+      }
+     ]
+    },
+    {
+     "code": "CW-04",
+     "sec": "s8",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "리갈 호텔, 예약 시스템 침해 공시 — 이름·전화·이메일, 일부 신분증·여권번호 유출 가능성, 사칭 사기 경고",
+     "kop": "홍콩 리갈 호텔은 12월 22일 홍콩거래소(HKEX) 자발 공시로 예약 시스템 침해 사실을 알렸다. 12월 12일 이상 활동을 발견해 시스템을 격리하고 로그인 정보를 재설정했으며, 외부 포렌식 업체에 조사를 맡겼다. 유출 가능 정보는 투숙객 이름·전화번호·이메일이고 소수 기록에는 신분증·여권번호가 포함됐으며, 비밀번호·카드·계좌 정보는 해당하지 않는다고 밝혔다(피해 인원 비공개). 회사는 홍콩 개인정보사무관공서(PCPD)에 신고했고, 호텔을 사칭한 결제 유도 사기를 경고했다. 한국에서도 같은 주 관세청·투어비스 유출(TT-02)이 겹쳐, 한국인 예약 고객 대상 안내와 사칭 주의 공지가 필요한 시점이다.",
+     "enh": "Regal Hotels Discloses Booking System Breach — Names, Phone Numbers and Emails, Plus Some ID and Passport Numbers, Possibly Exposed; Guests Warned of Impersonation Scams",
+     "enp": "Hong Kong's Regal Hotels disclosed a booking system breach in a voluntary HKEX filing on December 22. It detected unusual activity on December 12, isolated the system, reset login credentials and engaged external forensic investigators. Guest names, phone numbers and emails may have been exposed, along with ID or passport numbers in a small number of records, but not passwords, card or bank details (the number affected was not disclosed); the company reported to Hong Kong's privacy commissioner and warned of scams impersonating the hotels. With the Korea customs and Tourvis breaches the same week (TT-02), Korean guests may need notices and phishing warnings.",
+     "src": [
+      [
+       "The Standard",
+       "2026.12.23",
+       "https://www.thestandard.com.hk/news/article/352107/Regal-Hotels-reports-booking-system-breach-possible-data-leak",
+       "Regal Hotels reports booking system breach, possible data leak"
+      ],
+      [
+       "unwire.hk",
+       "2026.12.23",
+       "https://unwire.hk/2026/12/23/regal-hotels-booking-system-breach-scam-warning/tech-secure/",
+       "Regal Hotels booking system breach scam warning"
+      ],
+      [
+       "Sing Tao Headline",
+       "2026.12.23",
+       "https://www.stheadline.com/society/3650952/",
+       "Regal Hotels booking system breach"
+      ]
+     ],
+     "rg": [
+      "greater-china"
+     ],
+     "note": "The Standard는 접근이 막혀(403) 본문을 읽지 못했고, 내용은 unwire.hk·星島頭條 검색 요약 기준입니다. unwire.hk·星島頭條 기사 제목은 원문(중국어) 제목을 영어로 줄여 적었습니다. 한국인 고객 포함 여부는 공개되지 않았습니다.",
+     "cl": [
+      {
+       "c": "regal-hk",
+       "s": "E"
+      }
+     ]
+    },
+    {
+     "code": "CW-05",
+     "sec": "s8",
+     "tags": [
+      [
+       "스페인",
+       "acc"
+      ],
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "팜투어, 스페인 9일 집중 일주 vs 포르투갈 연계 13일 허니문 — 최대 4커플 프라이빗 투어",
+     "kop": "허니문 전문 여행사 팜투어는 스페인 신혼여행을 ‘이베리아반도의 두 가지 온도’로 나눠, 바르셀로나 2박·그라나다 1박·세비야 2박·마드리드 1박의 스페인 7박 9일 집중 일주와 포르투·리스본 각 2박을 더한 포르투갈 연계 11박 13일 상품을 내놨다. 두 상품 모두 최대 4커플이 함께하는 프라이빗 투어다(가격·항공사·출발일 비공개). 팜투어는 같은 주 EES 시행에 따른 유럽 입국 대기 증가(TT-04)를 짚으며 일정에 여유를 두는 허니문 설계를 권했다. 휴양지 대신 도시·문화형 허니문을 찾는 흐름(PK-01 뉴욕 허니문)에서 스페인은 포르투갈과 묶어 일정을 늘리는 방식으로 팔리고 있다.",
+     "enh": "Palm Tour Offers Two Spain Honeymoons — a Nine-Day Spain Circuit or a 13-Day Spain–Portugal Combination, Private Tours for Up to Four Couples",
+     "enp": "Honeymoon specialist Palm Tour split its Spain honeymoons into ‘two temperatures of Iberia’: a seven-night, nine-day Spain circuit (two nights in Barcelona, one in Granada, two in Seville, one in Madrid) and an 11-night, 13-day version adding two nights each in Porto and Lisbon, both run as private tours for up to four couples (prices, airlines and dates undisclosed). The same week Palm Tour flagged longer European entry queues under EES (TT-04) and recommended more relaxed itineraries. As couples look beyond beach honeymoons, Spain is being sold in combination with Portugal for longer stays.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.22",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110536",
+       "이베리아반도의 두 가지 온도… 팜투어, 스페인 9일 집중 일주 vs 포르투갈 연계 13일 여정"
+      ],
+      [
+       "디스커버리뉴스",
+       "2026.12.24",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110809",
+       "입국 대기 3시간, 오른 입장료… 팜투어, 변화하는 유럽 하늘길 앞 ‘신혼여행의 방식’을 묻다"
+      ]
+     ],
+     "rg": [
+      "spain",
+      "europe"
+     ],
+     "note": "출처가 같은 매체(디스커버리뉴스) 두 기사입니다. 가격·판매 실적은 공개되지 않았습니다.",
+     "cl": [
+      {
+       "c": "spain",
+       "s": "C"
+      }
+     ]
+    },
+    {
+     "code": "CW-06",
+     "sec": "s8",
+     "tags": [
+      [
+       "하와이",
+       "acc"
+      ],
+      [
+       "럭셔리",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "카 라이 와이키키 비치(힐튼 LXR), 현대카드 ‘the Black’ 회원 대상 2027년 투숙 제휴 — 2인 조식·객실 우대",
+     "kop": "와이키키의 힐튼 LXR 브랜드 호텔 카 라이 와이키키 비치는 현대카드 초프리미엄 카드 ‘the Black’ 회원을 대상으로 2027년 1월 1일~12월 31일(1월 1일·12월 23~31일 제외) 투숙 제휴를 맺었다. 회원에게는 블룸 카페 2인 조식을 매일 제공하고 객실을 우대하며, 다른 혜택과는 중복되지 않는다. 카드사 최상위 회원을 겨냥한 1년 단위 제휴로, 하와이 고급 숙박 수요가 카드사 프리미엄 채널을 통해 판매되는 사례다. 한진트래블×하와이관광청 패키지(직전 호 PK-01)에 이어 와이키키 호텔들이 한국 판매 채널을 넓히고 있어, 같은 지역 호텔 간 한국 VIP 고객 확보 경쟁이 커진다.",
+     "enh": "Ka La‘i Waikiki Beach (LXR Hotels by Hilton) Signs a 2027 Stay Partnership for Hyundai Card ‘the Black’ Members — Daily Breakfast for Two and Room Preference",
+     "enp": "Ka La‘i Waikiki Beach, an LXR Hotels & Resorts property by Hilton, signed a stay partnership for Hyundai Card's ultra-premium ‘the Black’ members valid January 1–December 31, 2027 (excluding January 1 and December 23–31), offering daily breakfast for two at Bloom Café and room preference, not combinable with other offers. The year-long tie-up with a card issuer's top tier shows high-end Hawaii stays being sold through premium card channels, and after last issue's Hanjin Travel–Hawaii Tourism packages, Waikiki hotels are widening Korean sales channels and competing for Korean VIP guests.",
+     "src": [
+      [
+       "디스커버리뉴스",
+       "2026.12.23",
+       "https://www.discoverynews.kr/news/articleView.html?idxno=1110646",
+       "카 라이 와이키키 비치, 현대카드 ‘the Black’ 회원 대상 2027년 투숙 제휴 체결"
+      ],
+      [
+       "트래블데일리",
+       "2026.12.23",
+       "https://www.traveldaily.co.kr/news/articleView.html?idxno=73135",
+       "‘카 라이 와이키키 비치’ 회원 투숙 제휴"
+      ]
+     ],
+     "rg": [
+      "hawaii"
+     ],
+     "note": "내용은 디스커버리뉴스 기준이며 트래블데일리 기사는 제목만 확인했습니다. 객실 수·이용 실적은 기사에 없습니다.",
+     "cl": [
+      {
+       "c": "hawaii",
+       "s": "C"
+      },
+      {
+       "c": "renaissance-honolulu",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "CW-07",
+     "sec": "s8",
+     "tags": [
+      [
+       "시장 전반",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "아메리칸항공, 맞바람 중량 제한에 DFW–상하이 승객 약 50명에 1인 최대 8,000달러 보상 — 조종사 노조는 ALPA 합병 투표",
+     "kop": "아메리칸항공은 12월 18일 댈러스포트워스(DFW)–상하이(AA127)편에서 태평양 강한 맞바람에 따른 이륙 중량 제한으로 좌석을 비워야 하자, 자원 하차 보상을 3,000달러에서 8,000달러(여행 크레딧)까지 올려 약 50명이 수락했다(총 약 40만 달러). 승객은 다음 날 편으로 다시 예약됐고, 이 노선은 약 일주일 동안 LA 급유 경유를 할 예정이었다. 한편 아메리칸항공 조종사 노조(APA)는 미국 최대 조종사 노조 ALPA와의 합병을 투표에 부치며, 가결되면 2027년 3월 31일 발효된다. 겨울철 태평양 횡단 장거리편에서 맞바람으로 좌석이 묶이는 사례로, DFW 경유 아시아 노선의 동계 좌석 운용과 보상 정책이 한국 판매 시에도 안내 사항이 된다.",
+     "enh": "American Airlines Pays Up to USD 8,000 Each to About 50 Passengers on a Weight-Restricted DFW–Shanghai Flight Amid Headwinds — Pilots to Vote on Joining ALPA",
+     "enp": "On December 18, strong Pacific headwinds forced weight restrictions on American Airlines' Dallas/Fort Worth–Shanghai flight AA127, and the airline raised volunteer compensation from USD 3,000 to USD 8,000 in travel credit, with about 50 passengers accepting (about USD 400,000 in total) and rebooking on the next day's flight; the route was set to make a fuel stop in Los Angeles for about a week. Separately, American's pilots' union APA will put a merger with ALPA, the largest U.S. pilots' union, to a vote that would take effect on March 31, 2027 if approved. The case shows winter headwinds constraining seats on transpacific flights, relevant when selling DFW-connected Asia itineraries in Korea.",
+     "src": [
+      [
+       "South China Morning Post",
+       "2026.12.23",
+       "https://scmp.com/economy/china-economy/article/3379133/american-airlines-offers-passengers-us8000-deplane-shanghai-bound-flight",
+       "American Airlines offers passengers US$8,000 to deplane Shanghai-bound flight"
+      ],
+      [
+       "One Mile at a Time",
+       "2026.12.22",
+       "https://onemileatatime.com/news/american-pays-passengers-bump-shanghai-flight/",
+       "American pays passengers to get bumped from Shanghai flight"
+      ],
+      [
+       "Honolulu Star-Advertiser",
+       "2026.12.24",
+       "https://www.staradvertiser.com/2026/12/24/breaking-news/american-airlines-pilots-might-abandon-their-union/",
+       "American Airlines pilots might abandon their union"
+      ]
+     ],
+     "rg": [
+      "us-other",
+      "greater-china"
+     ],
+     "note": "내용은 검색 요약 기준이며 SCMP·One Mile at a Time의 날짜와 제목은 검색 결과 기준으로 원문 대조가 필요합니다. 한국 노선 관련 발표는 이번 기간에 없었습니다.",
+     "cl": [
+      {
+       "c": "american-airlines",
+       "s": "E"
+      }
+     ]
+    },
+    {
+     "code": "AS-01",
+     "sec": "s10",
+     "tags": [
+      [
+       "남미",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "아줄, 2027년 카니발 기간 381편·약 5만7,000석 추가 — 34개 도시, 유럽행은 아줄·골 모두 TAP 좌석으로 판매",
+     "kop": "브라질 아줄은 2027년 카니발 기간(2월 5~14일)에 34개 도시를 잇는 381편, 약 5만7,000석을 추가 투입한다. 미나스제라이스주에 86편(약 1만2,700석), 헤시피에 28편(약 4,000석)을 넣는 등 국내 수요 지역에 집중했다. 한편 Latin Times는 12월 24~30일 TAP 포르투갈항공의 브라질–유럽 99편 중 85편에 아줄 또는 골의 편명이 붙어, 브라질 항공사의 유럽 노선 판매가 사실상 TAP 기재에 의존한다고 전했다(골–TAP 대서양 공동운항은 10월 시작). 에어프랑스·KLM 인터라인(직전 호 AS-01)에 이어 아줄의 유럽 연결이 늘면서, 한국발 브라질 여정은 미국 경유와 유럽 경유 모두에서 아줄 국내선 연결이 쉬워지고 있다.",
+     "enh": "Azul Adds 381 Flights and About 57,000 Seats for Carnival 2027 Across 34 Cities — Azul and GOL Both Sell Europe Seats on TAP Aircraft",
+     "enp": "Brazil's Azul will add 381 flights and about 57,000 seats linking 34 cities for Carnival 2027 (February 5–14), concentrating on domestic demand such as Minas Gerais (86 flights, about 12,700 seats) and Recife (28 flights, about 4,000 seats). Latin Times reported that 85 of TAP's 99 Brazil–Europe flights on December 24–30 carry Azul or GOL codes, showing Brazilian carriers' Europe sales rely on TAP aircraft (the GOL–TAP transatlantic codeshare began in October). Following last issue's Air France–KLM interline, Azul's European links keep widening, easing domestic connections for Korea–Brazil trips via either the U.S. or Europe.",
+     "src": [
+      [
+       "Latin Times",
+       "2026.12.21",
+       "https://www.latintimes.com/azul-carnival-2027-extra-flights-603175",
+       "Azul's Carnival 2027 plan adds 57,000 seats—but its own regional figures total 404 flights"
+      ],
+      [
+       "Brasilturis",
+       "2026.12.18",
+       "https://brasilturis.com.br/2026/12/18/azul-voos-extras-carnaval-2027/",
+       "Azul anuncia voos extras para o Carnaval 2027"
+      ],
+      [
+       "Latin Times",
+       "2026.12.25",
+       "https://www.latintimes.com/azul-gol-codeshare-tap-europe-flights-603400",
+       "Booked with Azul or GOL? Your Europe flight may actually be operated by TAP"
+      ]
+     ],
+     "rg": [
+      "latam",
+      "europe"
+     ],
+     "note": "Latin Times 제목대로 지역별 합계(404편)가 발표 총계(381편)와 다르며, 2026년 대비 비교치가 매체마다 달라 전년 비교는 쓰지 않았습니다. 내용은 검색 요약 기준이며 Brasilturis 제목은 원문 대조가 필요합니다.",
+     "cl": [
+      {
+       "c": "azul",
+       "s": "E"
+      }
+     ]
+    },
+    {
+     "code": "AS-02",
+     "sec": "s10",
+     "tags": [
+      [
+       "남미",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "LATAM, 부에노스아이레스발 4개 노선 신설(주 15회) — 아순시온 매일·쿠리치바·브라질리아·포르탈레자, 2027년 3월부터",
+     "kop": "LATAM은 부에노스아이레스발 4개 국제선을 주 15회로 신설해 판매를 시작했다(정부 승인 대기). 아순시온은 3월 28일부터 매일, 쿠리치바는 3월 29일부터 주 3회, 브라질리아는 4월 18일부터 주 4회, 포르탈레자는 6월 5일~10월 31일 주 1회 계절편(에세이사 출발)이며 모두 A320(174석)이 투입된다. 아르헨티나–브라질 간 직항이 늘면서 남미 역내 연결에서 LATAM이 아줄·골과 겨루는 범위가 넓어진다. 한국발 남미 일주 상품은 브라질·아르헨티나를 함께 도는 경우가 많아, 역내 구간 항공사 선택지가 늘어나는 흐름이다.",
+     "enh": "LATAM Adds Four Routes From Buenos Aires (15 Weekly Flights) — Daily Asunción, Plus Curitiba, Brasília and Fortaleza From March 2027",
+     "enp": "LATAM has put four new international routes from Buenos Aires on sale, totaling 15 weekly flights and pending government approval: Asunción daily from March 28, Curitiba three times weekly from March 29, Brasília four times weekly from April 18 and a seasonal weekly Fortaleza service from Ezeiza between June 5 and October 31, all on 174-seat A320s. More Argentina–Brazil nonstops widen LATAM's competition with Azul and GOL on intra-South America links, adding options for Korean multi-country South America tours.",
+     "src": [
+      [
+       "Rio Times Online",
+       "2026.12.25",
+       "https://www.riotimesonline.com/latam-adds-four-routes-from-buenos-aires-brazil-paraguay/",
+       "LATAM Adds Four Routes From Buenos Aires"
+      ]
+     ],
+     "rg": [
+      "latam"
+     ],
+     "note": "단일 매체 출처입니다. LATAM 보도자료 원문은 확인하지 않았습니다.",
+     "cl": [
+      {
+       "c": "azul",
+       "s": "D"
+      }
+     ]
+    },
+    {
+     "code": "AS-03",
+     "sec": "s10",
+     "tags": [
+      [
+       "아프리카",
+       "mkt"
+      ],
+      [
+       "남미",
+       "mkt"
+      ],
+      [
+       "B2B Trade",
+       "fn"
+      ]
+     ],
+     "koh": "외교부 하반기 여행경보 정기 조정 — 부르키나파소·니제르 일부 4단계(여행금지) 상향, 베네수엘라 13개 지역은 3→2단계 하향",
+     "kop": "외교부는 12월 22일 하반기 여행경보 정기 조정을 발표해 23일 0시부터 시행했다. 부르키나파소는 와가두구·보보디울라소를 뺀 전역을 3단계에서 4단계(여행금지)로, 니제르는 수도 니아메를 3단계에서 4단계로 올려 니제르 전역이 여행금지가 됐다. 콜롬비아 세사르주와 코트디부아르 일부는 2단계에서 3단계로 오른 반면, 베네수엘라 13개 지역과 캄보디아 시하누크빌·바벳은 3단계에서 2단계로 내려갔고, 포르투갈 전역에는 1단계(여행유의)가 새로 지정됐다. 기존 여행금지 지정(11개국·13개 지역)은 2027년 7월 31일까지 연장됐다. 남미에서는 베네수엘라 일부가 완화되고 콜롬비아 일부가 강화되는 등 지역별로 엇갈려, 남미 일주 상품은 경유 지역별 경보 단계를 다시 확인해야 한다.",
+     "enh": "Foreign Ministry’s Second-Half Advisory Review Raises Parts of Burkina Faso and Niger to Level 4 (Travel Ban) and Lowers 13 Venezuelan Regions From Level 3 to 2",
+     "enp": "Korea's foreign ministry announced its second-half regular travel advisory review on December 22, effective December 23. Burkina Faso, except Ouagadougou and Bobo-Dioulasso, rose from Level 3 to Level 4 (travel ban), and Niamey moved from Level 3 to 4, putting all of Niger under a ban. Colombia's Cesar department and parts of Côte d'Ivoire rose from Level 2 to 3, while 13 Venezuelan regions and Cambodia's Sihanoukville and Bavet dropped from Level 3 to 2 and Portugal received a new nationwide Level 1, with existing travel bans (11 countries and 13 regions) extended to July 31, 2027. Mixed changes across South America mean multi-country tours need to recheck advisory levels by region.",
+     "src": [
+      [
+       "외교부 보도자료 (1차 출처)",
+       "2026.12.22",
+       "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377914",
+       "외교부, 2026년도 하반기 여행경보 정기 조정"
+      ],
+      [
+       "뉴시스",
+       "2026.12.23",
+       "https://mobile.newsis.com/view/NISX20261223_0003920204",
+       "외교부, 하반기 여행경보 정기 조정"
+      ],
+      [
+       "연합뉴스",
+       "2026.12.22",
+       "https://www.yna.co.kr/view/AKR20261222185600504",
+       "정부, '테러 위협' 부르키나파소 일부·니제르 전역 여행금지"
+      ]
+     ],
+     "rg": [
+      "africa",
+      "latam",
+      "sea",
+      "europe"
+     ],
+     "note": "내용은 외교부 보도자료 기준이며 뉴시스는 검색 요약(제목은 요약 기준), 연합뉴스는 제목만 확인했습니다. 같은 조정에 UAE 변경은 없습니다(CW-03).",
+     "cl": [
+      {
+       "c": "azul",
+       "s": "A"
+      }
+     ]
+    }
+   ],
+   "clientNotes": {
+    "hawaii": {
+     "soDraft": "대한항공 Q등급 신설로 인천–호놀룰루 최저 운임이 평균 29.3% 낮아졌지만 일부 등급은 9.1~13.9% 올라(AL-01), 2027 상반기 공동 프로모션 운임표를 새 등급 기준으로 다시 맞출 필요.\n카 라이 와이키키가 현대카드 the Black과 1년 투숙 제휴를 맺는 등 와이키키 호텔의 카드사 VIP 채널이 열림(CW-06) — 관광청 차원의 프리미엄 카드·금융 채널 협업 검토.\n사이판이 마라톤으로 겨울 액티브 수요를 공략 중(CD-02) — 하와이 러닝·액티비티 이벤트 노출 점검."
+    },
+    "new-york": {
+     "soDraft": "노랑풍선이 휴양지 대신 뉴욕 도심 허니문 상품을 냄(PK-01) — 뉴욕 허니문 소재(포토·야경·뮤지컬)를 대상사에 확대 공급할 기회.\n대한항공 Q등급으로 뉴욕 왕복 최저 운임이 최대 60만 원 낮아짐(AL-01) — 2027년 5월 대한항공 뉴어크 취항 전 조기 발권 캠페인 시점 검토."
+    },
+    "san-francisco": {
+     "soDraft": "대한항공 Q등급 대상 7개 노선에 샌프란시스코가 포함돼 최저 운임이 평균 29.3% 낮아짐(AL-01) — 1월 유류할증료 인하와 함께 조기 발권 메시지 활용.\n하나투어 미서부 일주가 개런티 준수율 99.34%로 1위(PL-02)인 반면 오리건 등 서북부 관광청이 콘텐츠 홍보를 늘림(CD-01) — 미서부 상품 안 SF 체류일 확대 제안 필요."
+    },
+    "las-vegas": {
+     "soDraft": "하나투어 미서부 일주가 개런티 준수율 99.34%로 가장 안정적인 상품으로 평가됨(PL-02) — 국립공원 요금 시행(1/1) 뒤에도 라스베가스 체류형 일정으로 상품 유지 논리를 여행사에 제공할 시점.\n마카오관광청이 KB국민카드와 결제 할인·무료 숙박 프로모션을 시작(CD-03) — 복합리조트 경쟁 목적지의 카드사 제휴 방식 참고."
+    },
+    "spain": {
+     "soDraft": "팜투어가 스페인 9일·포르투갈 연계 13일 허니문을 냄(CW-05) — 스페인 단독·연계 허니문 일정 자료를 허니문 전문사에 공급할 기회.\nEES 시행으로 솅겐 입국 대기 60~90분, 일부 3시간(TT-04) — 마드리드·바르셀로나 입국 안내와 첫날 일정 여유 권고를 여행사 자료에 넣을 필요.\n호텔스컴바인 상반기 검색에서 스페인 +20%(CS-01) — 수요 신호를 업계 행사에 활용."
+    },
+    "tahiti": {
+     "soDraft": "에어 타히티 누이가 2027년 7~11월 나리타–파페에테를 운휴해(CW-01) 성수기 일본 경유가 막힘 — LA·오클랜드 경유 대체 일정과 항공 요금 비교 자료를 여행사에 먼저 배포할 필요.\n보라보라 U.S. News 2027 신혼여행지 1위·한국인 방문객 +36.5%(CW-02) — 수상 방갈로 60주년과 함께 허니문 판매 메시지로 활용."
+    },
+    "dubai": {
+     "watch": [
+      [
+       "TRAVEL ADVISORY",
+       "외교부 하반기 정기 조정(12/22 발표, 12/23 시행)에서 UAE 변경 없음 — 전역 3단계 유지, 다음 정기 조정은 7월(CW-03)"
+      ],
+      [
+       "KOREAN AIR",
+       "대한항공 인천–두바이 2026-02-28부터 운휴, 이번 주도 재개 공지 없음"
+      ],
+      [
+       "EMIRATES",
+       "에미레이트 인천–두바이 주 10회 단독 · 부산 취항 소식 없음 · 국토부 상반기 평가 B++→B(AL-04)"
+      ],
+      [
+       "DEMAND",
+       "두바이 1~10월 해외 방문객 968만 명 · 1~11월 DET 발표 대기(다음 달 하순)"
+      ],
+      [
+       "EVENTS",
+       "두바이 쇼핑 페스티벌 2026-12-04~2027-01-17 · 미래박물관 2027년 1분기 재개관 · 라마단 2027-02-08~03-14"
+      ]
+     ],
+     "soDraft": "외교부 하반기 정기 조정에서 UAE 3단계가 유지되고 대한항공 복항도 미정(CW-03) — 7월 정기 조정 전 수시 조정 가능성에 대비한 판매 재개 시나리오와 에미레이트 단독 공급 기반 상품 유지 방안 필요.\nDET 2027 키워드 ‘재방문’과 미래박물관 재개관·에어택시(CW-03) — 재방문객 대상 신규 콘텐츠 자료를 여행사에 공급할 시점.\n노랑풍선·한진트래블이 대한항공 카이로 직항 전세기로 이집트·요르단 상품을 내(PL-04) 두바이 경유 이집트 수요 이탈 가능성 확인 필요."
+    },
+    "utah": {
+     "watch": [
+      [
+       "UTAH",
+       "국립공원 상업 투어 요금(2027-01-01~) 시행 후 여행사 미서부·유타 상품 변경 · 델타 인천–솔트레이크 매일 운항 · Ski Utah 겨울 시즌 — 상시 모니터링 대상 · 이번 호 신규 없음"
+      ]
+     ],
+     "soDraft": "이번 호 유타 직결 기사 없음 — 1월 1일 국립공원 요금 시행 직후 여행사 미서부 상품의 일정 변경(요금 대상 아닌 아치스·캐니언랜즈·캐피톨리프 포함 여부)을 확인할 필요.\n하나투어 미서부 일주가 개런티 준수율 1위(PL-02)인 만큼 유타 연계 일정 편입 제안 검토."
+    },
+    "germany": {
+     "soDraft": "EES 시행으로 솅겐 공항 입국 대기가 60~90분, 일부 3시간을 넘음(TT-04) — 프랑크푸르트·뮌헨 입국 소요 시간과 환승 안내를 여행사 자료에 반영할 필요.\n이번 호 독일관광청·루프트한자 한국 신규 발표 없음 — 2027 상반기 업계 행사 일정 확인 필요."
+    },
+    "regal-hk": {
+     "soDraft": "리갈 호텔 예약 시스템 침해 공시(CW-04) — 한국인 예약 고객 포함 여부를 본사에 확인하고, 한국 여행사·고객 대상 사칭 사기 주의 안내를 준비할 필요.\n마카오관광청이 KB국민카드와 결제 할인·디럭스 3박 시 1박 무료를 내놔(CD-03) 주강 삼각주 숙박 경쟁이 커짐 — 홍콩 객실 프로모션의 카드사 제휴 검토."
+    },
+    "ascott-vietnam": {
+     "soDraft": "진에어가 12/24 인천–호찌민에 매일 취항(AL-03) — 호찌민 서머셋·시타딘 상용·장기 체류 수요를 한국 LCC 신규 노선과 연계해 제안할 기회.\n투어비스 상반기 예약에서 베트남 10.8%·나트랑·다낭이 상위(PL-03) — 레저 수요가 큰 휴양 도시와 상용 도시를 나눈 판매 자료 검토."
+    },
+    "ascott-indonesia": {
+     "watch": [
+      [
+       "ASCOTT INDONESIA",
+       "어스콧 인도네시아 신규 개관·한국 시장 활동 · 인천–자카르타·발리 공급 — 상시 모니터링 대상 · 이번 호 신규 없음(PajamASRun 2026 등 행사 소식만)"
+      ]
+     ],
+     "soDraft": "이번 호 어스콧 인도네시아 직결 기사 없음 — 호텔스컴바인 상반기 검색에서 발리가 29% 줄어(CS-01) 한국인 인도네시아 레저 수요 약세 신호를 확인하고, 자카르타 상용·장기 체류 중심 메시지 검토 필요."
+    },
+    "renaissance-honolulu": {
+     "soDraft": "와이키키 경쟁 호텔 카 라이가 현대카드 the Black 회원 1년 투숙 제휴를 맺음(CW-06) — 카드사·프리미엄 회원 채널 제휴 가능성 검토 필요.\n대한항공 Q등급으로 호놀룰루 최저 운임이 낮아짐(AL-01) — 항공+호텔 조기 예약 상품 구성 제안 시점."
+    },
+    "halekulani-okinawa": {
+     "watch": [
+      [
+       "HALEKULANI OKINAWA",
+       "할레쿨라니 오키나와 한국 시장 신규 발표 · 인천–오키나와 공급 — 상시 모니터링 대상 · 이번 호 신규 없음"
+      ]
+     ],
+     "soDraft": "이번 호 할레쿨라니 오키나와 직결 기사 없음 — 오키나와현 조사에서 한국인 72.7%가 렌터카를 쓰고 방문객이 28.8% 늘어(CS-02), 드라이브 여행객 대상 북부 리조트 접근 안내 자료 검토 필요."
+    },
+    "mandarin-oriental": {
+     "watch": [
+      [
+       "MANDARIN ORIENTAL",
+       "만다린 오리엔탈 마카티 마닐라(11/26 개관, 기간 전) · 윈터 팰리스 룩소르 2027년 7월 재개관 · 한국 시장 신규 활동 — 상시 모니터링 대상 · 이번 호 신규 없음"
+      ]
+     ],
+     "soDraft": "이번 호 만다린 오리엔탈 신규 기사 없음 — 노랑풍선·한진트래블 이집트 전세기 상품(PL-04)과 맞물려 룩소르 윈터 팰리스 2027년 7월 재개관 정보를 한국 럭셔리 여행사에 공급할지 확인 필요."
+    },
+    "american-airlines": {
+     "soDraft": "통합 대한항공이 미주 7개 노선에 Q등급을 신설해 최저 운임을 평균 29.3% 낮춤(AL-01) — 인천–DFW 연결 운임 경쟁력 재점검 필요.\n국토부 평가에서 미주 우수 외항사로 유나이티드가 꼽힘(AL-04) — 해외 OTA·NDC 유통 확대(TT-03)와 함께 한국 여행사 채널 지원 방안 검토.\nDFW–상하이 맞바람 중량 제한 사례(CW-07) — 동계 태평양편 운용 안내 준비."
+    },
+    "airlink": {
+     "watch": [
+      [
+       "AIRLINK",
+       "에어링크 이번 기간 신규 발표 없음(최근: 케이프타운–란세리아 12/4 취항) · 더반–케이프타운 하루 2회(2027-03-19~) — 상시 모니터링 대상 · 이번 호 신규 없음"
+      ]
+     ],
+     "soDraft": "이번 호 에어링크 신규 기사 없음 — 외교부 정기 조정(AS-03)에서 남부 아프리카 변경은 없었으나, 이집트 전세기 상품(PL-04) 등 아프리카 장거리 상품 수요가 남부 아프리카로 이어지는지 여행사 확인 필요."
+    },
+    "azul": {
+     "soDraft": "아줄이 카니발 기간 381편·약 5만7,000석을 추가(AS-01) — 2월 브라질 카니발 상품 국내선 연결 자료를 한국 여행사에 제공할 시점.\nLATAM의 부에노스아이레스발 4개 노선(AS-02)으로 남미 역내 경쟁이 커짐 — 아줄 브라질 국내선 연결 강점 정리 필요.\n베네수엘라 일부 하향·콜롬비아 일부 상향 등 외교부 경보 조정(AS-03) — 남미 일주 상품 안내에 반영."
+    }
+   },
+   "gap": {
+    "h": "이번 호 신규 없음 — 상시 모니터링 대상",
+    "p": "계정 좌석 공급과 직결되지만 12/21–12/28 구간에 신규 발표가 확인되지 않았거나 원문을 확보하지 못한 소스입니다. 관광청 본사·고객사 브랜드 발표는 WebSearch로 확인했고 신규 건은 위 수록분 외에 없었습니다.",
+    "rows": [
+     [
+      "HAWAII",
+      "하와이관광청 본사 신규 0건 · 통합 대한항공 2027 하계 인천–호놀룰루 공급 공지 대기"
+     ],
+     [
+      "TAHITI",
+      "에어 타히티 누이 도쿄 운휴(CW-01) 이후 한국 여행사 대체 경유 상품 · 2028년 운휴 기간 확정"
+     ],
+     [
+      "SPAIN / GERMANY",
+      "이베리아·루프트한자 한국 공급 · 독일관광청 2027 한국 계획 미확인 · 이데일리 독일 공항 EES 대기 기사 원문 미확인"
+     ],
+     [
+      "DUBAI",
+      "외교부 UAE 수시 조정 여부 · 대한항공 복항 · 에미레이트 부산 · DET 1~11월 방문객(다음 달 하순) · 두바이 신혼여행 접수 61% 증가 보도(원문 미확인)"
+     ],
+     [
+      "NY / SF / LAS / UTAH",
+      "NYC Tourism·SF Travel·LVCVA·Utah Office of Tourism 한국 신규 발표 없음 · 국립공원 요금 시행(1/1) 후 상품 변경"
+     ],
+     [
+      "HOTEL CLIENTS",
+      "르네상스 호놀룰루·할레쿨라니 오키나와·어스콧 인도네시아 신규 없음 · 리갈 유출 피해 규모 미공개 · 만다린 오리엔탈 한국 활동 없음"
+     ],
+     [
+      "AIRLINK / AA",
+      "에어링크 이번 기간 신규 없음 · 아메리칸항공 한국·아시아 노선 발표 없음 · 미국 항공사 라운지 경쟁 기사(연합 12/27) 본문 미확인"
+     ]
+    ]
+   },
+   "foot": "이번 호는 2026년 12월 21일 10:00부터 12월 28일 10:00 KST까지를 수집 구간으로 삼았습니다. 환율은 open.er-api.com 시장 중간환율(12월 28일 1,333.8원)을 썼고, 소비자심리지수는 한국은행 「2026년 12월 소비자동향조사 결과」(12월 24일 공표) 102.0으로 갱신했습니다. 출국자 지표는 관광공사 데이터랩 10월 값입니다. 유류할증료표는 유류할증료 탭의 12월 대한항공(KE) 값이며, 아시아나(OZ)는 10월 값을 이어 썼습니다. BSP 상위 여행사 동향(모두투어·하나투어·마이리얼트립·투어비스·노랑풍선·한진트래블)은 Section 06에 실었습니다. 고객사별 보고서는 공통 01–03과 고객사별 A–E 칸으로 배치했고, F칸 시사점은 Claude 초안(검수 전)이며 확정은 사람이 합니다."
   }
  ],
  "urls": [
@@ -22336,7 +24312,12 @@
   "대한항공 보도자료 (1차 출처)": "Korean Air notice (primary source)",
   "코리안센터": "Korean Center",
   "헤럴드경제": "Herald Business",
-  "뉴스토마토": "News Tomato"
+  "뉴스토마토": "News Tomato",
+  "SBS Biz": "SBS Biz",
+  "전자신문": "Electronic Times",
+  "머니투데이": "Money Today",
+  "나리타국제공항 보도자료 (1차 출처)": "Narita International Airport notice (primary source)",
+  "외교부 보도자료 (1차 출처)": "Ministry of Foreign Affairs press release (primary source)"
  },
  "regions": [
   {

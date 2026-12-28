@@ -1,0 +1,10 @@
+{
+ "model": "claude-opus-5-5",
+ "subtype": "success",
+ "is_error": false,
+ "stop_reason": "end_turn",
+ "num_turns": 17,
+ "total_cost_usd": 8.8140754,
+ "result": "01 2 · 02 2 · 03 3 · 04 4 · 05 4 · 06 4 · 07 2 · 08 3 · 09 7 · 10 3 — 총 34건",
+ "errors": null
+}
