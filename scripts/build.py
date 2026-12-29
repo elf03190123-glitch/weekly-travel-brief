@@ -28,6 +28,26 @@ SECS = {s['id'] for s in D['sections']}
 CLIENTS = {c['id'] for c in D.get('clients', [])}
 SLOTS = {s['id'] for s in D.get('clientSlots', [])}
 
+_gp = os.path.join(ROOT, 'data', 'board-guide.json')
+GUIDE = json.load(open(_gp, encoding='utf-8')) if os.path.exists(_gp) else {}
+NOTE_FROM = '2026-W52'  # 이 라벨부터 관광청 시사점 형식(2026-12-29 EJ 승인)을 검사
+
+def check_notes(E, e):
+    """관광청 soDraft: 첫 줄 [고정 지표], 그 뒤 [시사점 n] 사실(기사 코드) … → 할 일: …, 마지막 [확인 필요]."""
+    if not re.match(r'^\d{4}-W\d{2}$', str(E.get('label', ''))) or E['label'] < NOTE_FROM: return
+    codes = {i.get('code') for i in E.get('items', [])}
+    for bid in (k for k in GUIDE if not k.startswith('_') and k in CLIENTS):
+        lines = [x for x in str(((E.get('clientNotes') or {}).get(bid) or {}).get('soDraft', '')).split('\n') if x.strip()]
+        if not lines or not lines[0].startswith('[고정 지표] '): e(f'clientNotes.{bid}.soDraft: 첫 줄은 [고정 지표] (board-facts.json 의 line)'); continue
+        if not lines[-1].startswith('[확인 필요] '): e(f'clientNotes.{bid}.soDraft: 마지막 줄은 [확인 필요]')
+        for x in lines[1:-1]:
+            if not re.match(r'^\[시사점 \d\] ', x): e(f'clientNotes.{bid}.soDraft: 형식 오류 "{x[:30]}"'); continue
+            if '→ 할 일: ' not in x: e(f'clientNotes.{bid}.soDraft: 할 일 없음 "{x[:30]}"')
+            cur = re.findall(r'(?<![A-Z0-9-])(?<!W\d\d )([A-Z]{2}-\d{2})(?!\d)', x)
+            if not cur: e(f'clientNotes.{bid}.soDraft: 이번 호 근거 기사 코드 없음 "{x[:30]}"')
+            for c in cur:
+                if c not in codes: e(f'clientNotes.{bid}.soDraft: 없는 기사 코드 {c}')
+
 def check_edition(E):
     errs = []
     def e(msg): errs.append(f"[{E.get('key')}] {msg}")
@@ -89,6 +109,7 @@ def check_edition(E):
     for k, v in (E.get('clientNotes') or {}).items():
         if k not in CLIENTS: e(f'clientNotes: 알 수 없는 고객사 id {k}')
         if 'soDraft' in v and not isinstance(v['soDraft'], str): e(f'clientNotes.{k}.soDraft 는 문자열')
+    check_notes(E, e)
     if E.get('issue', {}).get('count') not in (None, len(E.get('items', []))):
         e(f"issue.count({E['issue']['count']}) ≠ 기사 수({len(E.get('items', []))})")
     return errs
