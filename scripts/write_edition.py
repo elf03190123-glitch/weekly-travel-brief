@@ -30,7 +30,7 @@ def prompt_for(label, start, end):
 - 편집 기준은 .claude/skills/korea-weekly-travel-report/SKILL.md 의 2~4단계와 고정 표기를 따른다. 그 문서의 산출물·발행 절은 무시한다.
 - runs/{label}/edition.json 을 쓰고, python3 -I scripts/add_edition.py runs/{label}/edition.json 으로 오류 0건까지 고친 뒤 python3 -I scripts/build.py 가 통과하는지 확인한다.
 - 고객사별 보고서(CLAUDE.md 「고객사별 보고서」): 01–03이 아닌 기사에 cl 배치, 0건 고객사는 clientNotes 워치리스트.
-- 고객사 18곳 모두 clientNotes.<id>.soDraft 에 시사점 초안을 쓴다. 확정본 so 는 쓰지 않는다. **관광청은 CLAUDE.md 「관광청 보고 기준」의 형식**(첫 줄 = runs/{label}/board-facts.json 의 line 그대로, [시사점 n] 사실(기사 코드)·비교·의미 → 할 일: …, 마지막 줄 [확인 필요])을 따르고 data/board-guide.json 의 질문에 답한다. 호텔·항공은 2~3문장, 문장마다 근거 기사 코드.
+- 고객사 18곳 모두 clientNotes.<id>.soDraft 에 시사점 초안을 쓴다. 확정본 so 는 쓰지 않는다. **관광청은 CLAUDE.md 「관광청 보고 기준」의 형식**(첫 줄 = runs/{label}/board-facts.json 의 line 그대로, 그 뒤 문단 1~3개 = 사실(기사 코드)·비교 수치 → 마지막 문장에 그 목적지에 주는 의미, ‘~했다’체 서술문)을 따르고 data/board-guide.json 의 질문에 답한다. **할 일·확인 요청 같은 업무 지시와 내부 메모는 쓰지 않는다.** 호텔·항공은 2~3문장, 문장마다 근거 기사 코드.
 - 본문을 연 기사만 출처(src)에 넣는다. 제목이나 검색 요약만 본 기사는 note 에 적고 src 에 넣지 않는다(근거 배지가 src 로 계산된다).
 - 관광청마다 한국인 대상 설문·검색·예약 자료를 매주 한 번 찾고, 경쟁 목적지는 clients.comp 와 board-guide.json 의 comp_extra 를 함께 본다.
 - 기사 카드 강화(CLAUDE.md 「주간 실행」 5단계 「기사 카드 강화」): kf(핵심 수치 상자)는 쓰지 않는다. 본문에 전년·전월 등 비교 맥락, 출처는 서로 다른 매체 2곳 이상 또는 `<기관명> 보도자료 (1차 출처)`. build.py 가 끝에 출력하는 「기사 카드」 줄(근거 수준 건수)을 report.md 에 옮긴다.
@@ -46,9 +46,9 @@ def prompt_for(label, start, end):
 
 def review_prompt(label):
     return f"""너는 이 주간 브리프를 쓰지 않은 검수자다. runs/{label}/edition.json 을 CLAUDE.md 「관광청 보고 기준」의 검수 항목으로 점검하고 직접 고쳐라.
-- 대상: 관광청 clientNotes.soDraft 의 모든 [시사점]과 거기 인용된 기사(이번 호 코드), 그리고 cl 에 관광청이 있는 기사.
+- 대상: 관광청 clientNotes.soDraft 의 모든 문단과 거기 인용된 기사(이번 호 코드), 그리고 cl 에 관광청이 있는 기사.
 - 인용된 기사는 출처 URL 을 WebFetch 로 열어 수치·용어를 원문과 대조한다. 특히 ① 평균·전체 수치를 한 노선·한 목적지 수치처럼 쓰지 않았는지 ② 지표 용어의 뜻(예: 개런티 준수율 ≠ 출발 확정률) ③ 원문에 없는 인과·전망을 사실처럼 쓰지 않았는지 ④ 기사에 있는데 빠진, 그 관광청에 중요한 수치(설문·만족도·한국인 방문객)가 있는지 본다.
-- 본문을 열지 못한 출처는 src 에서 빼고 note 에 적는다(그 기사의 출처가 하나뿐이면 남기고 note 에 적는다). 확인하지 못한 문장은 지우거나 [확인 필요] 줄로 옮긴다. 새 기사를 추가하지 않는다. [고정 지표] 줄은 고치지 않는다.
+- 본문을 열지 못한 출처는 src 에서 빼고 note 에 적는다(그 기사의 출처가 하나뿐이면 남기고 note 에 적는다). 확인하지 못한 문장은 지우고 review.md 에 적는다. 업무 지시(할 일·확인 요청)가 있으면 목적지에 주는 의미로 고쳐 쓴다. 새 기사를 추가하지 않는다. [고정 지표] 줄은 고치지 않는다.
 - 한국어를 고치면 영문(enh·enp)도 같이 고친다.
 - 끝나면 python3 -I scripts/add_edition.py runs/{label}/edition.json 이 오류 0건인지 확인하고, runs/{label}/review.md 에 「기사·관광청 | 고치기 전 | 고친 뒤 | 근거 URL」 표와 확인하지 못한 항목을 남긴다. 개인 메일 주소는 쓰지 않는다. git 은 쓰지 않는다.
 - 마지막 답은 고친 건수와 확인하지 못한 건수만 한 줄로 쓴다."""
